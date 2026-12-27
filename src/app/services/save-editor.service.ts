@@ -12,6 +12,8 @@ import {
 } from '../models/save-data.model';
 import { I18nService } from './i18n.service';
 
+const MAX_HISTORY_STEPS = 40;
+
 @Injectable({ providedIn: 'root' })
 export class SaveEditorService {
   private readonly i18n = inject(I18nService);
@@ -22,7 +24,16 @@ export class SaveEditorService {
   readonly selectedSlotIndex = signal<number | null>(null);
   readonly isDirty = signal<boolean>(false);
 
+  private readonly undoStack = signal<JanduSoftSlotData[]>([]);
+  private readonly redoStack = signal<JanduSoftSlotData[]>([]);
+  private batchSnapshot: JanduSoftSlotData | null = null;
+  private batchModified = false;
+
   readonly hasFile = computed(() => this.saveFile() !== null);
+  readonly canUndo = computed(() => this.undoStack().length > 0);
+  readonly canRedo = computed(() => this.redoStack().length > 0);
+  readonly undoCount = computed(() => this.undoStack().length);
+  readonly redoCount = computed(() => this.redoStack().length);
   readonly slots = computed(() => this.saveFile()?.gameData?.slotData ?? []);
   readonly activeSlot = computed<JanduSoftSlotData | null>(() => {
     const idx = this.selectedSlotIndex();
@@ -65,6 +76,7 @@ export class SaveEditorService {
           this.originalJson.set(content);
           this.saveFile.set(structuredClone(parsed));
           this.isDirty.set(false);
+          this.clearHistory();
 
           // Auto-select currentSlot if valid and hasData, else first slot with hasData
           const slots = parsed.gameData.slotData;
@@ -92,6 +104,9 @@ export class SaveEditorService {
   selectSlot(index: number): boolean {
     const slot = this.slots()[index];
     if (!slot || !slot.hasData) return false;
+    if (this.selectedSlotIndex() !== index) {
+      this.clearHistory();
+    }
     this.selectedSlotIndex.set(index);
     return true;
   }
@@ -102,6 +117,7 @@ export class SaveEditorService {
     const parsed = JSON.parse(orig) as FarlandsSaveFile;
     this.saveFile.set(structuredClone(parsed));
     this.isDirty.set(false);
+    this.clearHistory();
   }
 
   unloadFile(): void {
@@ -111,6 +127,90 @@ export class SaveEditorService {
     this.saveFile.set(null);
     this.selectedSlotIndex.set(null);
     this.isDirty.set(false);
+    this.clearHistory();
+  }
+
+  clearHistory(): void {
+    this.undoStack.set([]);
+    this.redoStack.set([]);
+    this.batchSnapshot = null;
+    this.batchModified = false;
+  }
+
+  /** Group drag-paint strokes into a single Undo step. */
+  beginHistoryBatch(): void {
+    const active = this.activeSlot();
+    if (!active || this.batchSnapshot) return;
+    this.batchSnapshot = structuredClone(active);
+    this.batchModified = false;
+  }
+
+  endHistoryBatch(): void {
+    if (!this.batchSnapshot) return;
+    if (this.batchModified) {
+      this.pushUndoSnapshot(this.batchSnapshot);
+      this.redoStack.set([]);
+    }
+    this.batchSnapshot = null;
+    this.batchModified = false;
+  }
+
+  undo(): boolean {
+    const stack = this.undoStack();
+    const save = this.saveFile();
+    const idx = this.selectedSlotIndex();
+    if (stack.length === 0 || !save || idx === null || !save.gameData.slotData[idx]) {
+      return false;
+    }
+
+    const currentSnapshot = structuredClone(save.gameData.slotData[idx]);
+    const previous = stack[stack.length - 1];
+    this.undoStack.set(stack.slice(0, -1));
+    this.redoStack.update((r) => [...r.slice(-(MAX_HISTORY_STEPS - 1)), currentSnapshot]);
+
+    const nextSlots = [...save.gameData.slotData];
+    nextSlots[idx] = structuredClone(previous);
+    this.saveFile.set({
+      ...save,
+      gameData: {
+        ...save.gameData,
+        slotData: nextSlots,
+        currentSlot: idx,
+      },
+    });
+    this.isDirty.set(true);
+    return true;
+  }
+
+  redo(): boolean {
+    const stack = this.redoStack();
+    const save = this.saveFile();
+    const idx = this.selectedSlotIndex();
+    if (stack.length === 0 || !save || idx === null || !save.gameData.slotData[idx]) {
+      return false;
+    }
+
+    const currentSnapshot = structuredClone(save.gameData.slotData[idx]);
+    const next = stack[stack.length - 1];
+    this.redoStack.set(stack.slice(0, -1));
+    this.pushUndoSnapshot(currentSnapshot);
+
+    const nextSlots = [...save.gameData.slotData];
+    nextSlots[idx] = structuredClone(next);
+    this.saveFile.set({
+      ...save,
+      gameData: {
+        ...save.gameData,
+        slotData: nextSlots,
+        currentSlot: idx,
+      },
+    });
+    this.isDirty.set(true);
+    return true;
+  }
+
+  private pushUndoSnapshot(snapshot: JanduSoftSlotData): void {
+    this.undoStack.update((prev) => [...prev.slice(-(MAX_HISTORY_STEPS - 1)), snapshot]);
   }
 
   updateActiveSlot(mutator: (slot: JanduSoftSlotData) => void): void {
@@ -118,7 +218,15 @@ export class SaveEditorService {
     const idx = this.selectedSlotIndex();
     if (!save || idx === null || !save.gameData.slotData[idx]) return;
 
-    const nextSlot = structuredClone(save.gameData.slotData[idx]);
+    const prevSlot = save.gameData.slotData[idx];
+    if (this.batchSnapshot) {
+      this.batchModified = true;
+    } else {
+      this.pushUndoSnapshot(structuredClone(prevSlot));
+      this.redoStack.set([]);
+    }
+
+    const nextSlot = structuredClone(prevSlot);
     mutator(nextSlot);
 
     const nextSlots = [...save.gameData.slotData];

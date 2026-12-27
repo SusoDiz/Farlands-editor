@@ -39,6 +39,61 @@ export interface PlantSaveData {
   z: number;
 }
 
+export interface FarmTileSaveData {
+  hasPlant: boolean;
+  x: number;
+  y: number;
+  z: number;
+}
+
+export interface PlaceableObjectSaveData {
+  itemID: number;
+  uniqueID: number;
+  x: number;
+  y: number;
+  z: number;
+  side: number;
+}
+
+export interface ProcessingMachineSaveData {
+  furnitureID: number;
+  x: number;
+  y: number;
+  z: number;
+  storedItemIDs: number[];
+  storedItemAmounts: number[];
+  outputItemID: number;
+  outputAmount: number;
+  hasOutput: boolean;
+  isActivated: boolean;
+  outputReadyDay: number;
+  gamblingLevelReached: number;
+}
+
+export interface WorldResourceSmallSaveData {
+  worldResourceID: number;
+  x: number;
+  y: number;
+  z: number;
+  spriteIndex: number;
+}
+
+export interface WorldTreeSaveData {
+  resourceID: number;
+  currentPR: number;
+  treeStage: number;
+  x: number;
+  y: number;
+  z: number;
+}
+
+export interface LevelTreeSaveGroup {
+  levelName: string;
+  resourceID: number;
+  worldTreeSaves: WorldTreeSaveData[];
+  stumpsSaves: WorldResourceSmallSaveData[];
+}
+
 export interface NPCSavedData {
   currentNPCLevel: number;
   currentNPCRP: number;
@@ -114,8 +169,15 @@ export interface JanduSoftSlotData {
   chestSlots?: ChestSlotSave[];
 
   // Farm & Mines
+  farmTiles?: FarmTileSaveData[];
+  wateredTiles?: FarmTileSaveData[];
   plantSaves?: PlantSaveData[];
   sprinklerPlantSaves?: PlantSaveData[];
+  placeableItems?: PlaceableObjectSaveData[];
+  processingMachineData?: ProcessingMachineSaveData[];
+  savedTreeData?: LevelTreeSaveGroup[];
+  granjaSmallResources?: WorldResourceSmallSaveData[];
+  granjaBigResources?: WorldResourceSmallSaveData[];
   bohrTPStatus?: boolean[];
   hafnirTPStatus?: boolean[];
   barnData?: BarnSaveData[];

@@ -18,14 +18,15 @@
 - **Estética fiel al juego**: paleta pixel-art extraída de las interfaces de Farlands 1.3.0, tipografía *Pixelify Sans* combinada con *Plus Jakarta Sans* para máxima legibilidad, iconos pixel-art 16×16 y retratos/sprites oficiales.
 - **Tema claro y oscuro**: modo claro retro caqui y modo oscuro pizarra espacial, respetando automáticamente la preferencia del sistema con conmutador manual.
 - **Enciclopedia completa de Farlands 1.3.0 (`/wiki`)**: explorador visual bilingüe con aviso previo de spoilers, logros ocultos difuminados hasta hacer clic y 15 categorías (642 ítems, 28 habitantes y regalos, 24 cultivos, 20 recetas de cocina, 149 de fabricación, 52 de máquinas, 39 peces, 30 insectos con zonas/probabilidades, 14 tiendas, El Arca con 140 donaciones y 20 recompensas, 72 Robeets, 50 logros, 61 misiones, mejoras y los 8 planetas). Si cargas una partida, resalta automáticamente tu progreso.
-- **Edición organizada en 7 secciones**:
+- **Edición organizada en 8 secciones**:
   1. **General y Apariencia**: nombre del jugador, granja y robot, créditos, créditos acumulados, energía (1–10), día/año/clima (`Templado / Cálido / Frío`), Speeder, escena actual (solo lectura segura) y paleta de 6 colores del personaje.
   2. **Herramientas**: niveles `0` (Base) a `4` (Mitrilo / Mythril) con sincronización opcional del ítem correspondiente en la mochila.
   3. **Inventario y Cofres**: los 27 huecos del jugador (con desbloqueo de huecos `isLocked`) y edición de cofres colocados en el mundo.
   4. **Granja y Minas**: nivel de mejora de la casa, regado y revivido masivo de cultivos, teletransportadores de las minas de Bohr (5 pisos) y Hafnir (10 pisos), y gestión de establos y animales.
-  5. **Nave espacial**: energía procesada, células de combustible (2–10), las 6 mejoras de la nave (sincronizando automáticamente los 18 huecos de carga según la Bahía de carga) e inventario de nave.
-  6. **Relaciones NPC**: los 8 habitantes principales con sus retratos oficiales, nivel de amistad/romance, puntos RP, regalos favoritos y pareja/matrimonio.
-  7. **Progreso**: 140 ítems del Museo del Arca, 72 Robeets (con actualización de `totalRobeetCount`), 50 logros e inspector JSON avanzado del slot activo.
+  5. **Mapa visual (Granja y Casa)**: editor interactivo en `<canvas>` pixel-art con los mapas oficiales de la **Granja (3 climas + casa y nave dinámicas según tus mejoras)** y el **Interior de la Casa (4 niveles + 8 habitaciones de pareja)**. Incluye zoom/paneo, cuadrícula, filtros de capas, inspector por casilla, selección de áreas, herramienta para mover y rotar objetos/cofres/cultivos/árboles, paleta de colocación con los 24 cultivos y 244 colocables, limpieza masiva por categoría (*Obstáculos, Cultivos, Objetos, Árboles*) e historial **Deshacer / Rehacer** (`Ctrl+Z` / `Ctrl+Y`).
+  6. **Nave espacial**: energía procesada, células de combustible (2–10), las 6 mejoras de la nave (sincronizando automáticamente los 18 huecos de carga según la Bahía de carga) e inventario de nave.
+  7. **Relaciones NPC**: los 8 habitantes principales con sus retratos oficiales, nivel de amistad/romance, puntos RP, regalos favoritos y pareja/matrimonio.
+  8. **Progreso**: 140 ítems del Museo del Arca, 72 Robeets (con actualización de `totalRobeetCount`), 50 logros e inspector JSON avanzado del slot activo.
 - **Accesibilidad, responsive y RGPD / LSSI-CE**: diseño adaptable desde `320px`, menú nativo `popover`, modales `<dialog>`, aviso y panel de configuración de cookies y páginas legales (`/aviso-legal`, `/privacidad`, `/cookies`).
 
 ---
@@ -78,20 +79,20 @@ Los archivos estáticos de [public/](public/) se copian automáticamente a la ra
 
 ```text
 assets/
-  data/         # items.json, game-catalog.json y wiki-data.json (ES/EN)
+  data/         # items.json, game-catalog.json, wiki-data.json y map-meta.json (ES/EN)
   favicons/     # Iconos PWA y site.webmanifest
-  game/         # Arte oficial (logo, planeta, nave, 28 retratos NPC, 8 planetas y 9 Robeets)
+  game/         # Arte oficial (logo, planeta, nave, mapas/atlas del editor visual, 28 retratos NPC, 8 planetas y 9 Robeets)
   items/        # Sprites Item_1.png .. Item_642.png
 public/         # _redirects, _headers, robots.txt, sitemap.xml
 src/app/
-  components/   # Header (con selector ES/EN y tema), Footer, CookieBanner, ItemPickerDialog, Icon, Toast
+  components/   # Header (ES/EN y tema), Footer, CookieBanner, ItemPickerDialog, AtlasSprite, Icon, Toast
   i18n/         # Diccionarios completos ES / EN
-  models/       # Tipos y metadatos del formato de guardado y Enciclopedia Farlands 1.3.0
+  models/       # Tipos y metadatos del formato de guardado, mapa visual y Enciclopedia Farlands 1.3.0
   pages/
-    editor/     # Página principal y las 7 pestañas del editor
+    editor/     # Página principal y las 8 pestañas del editor (incluido el mapa visual lazy-loaded)
     wiki/       # Enciclopedia interactiva (/wiki) con aviso de spoilers y 15 categorías
     legal/      # Aviso Legal, Política de Privacidad y Política de Cookies (bilingües)
-  services/     # SaveEditorService, CatalogService, WikiService, I18nService, ThemeService, ConsentService, SeoService, ToastService
+  services/     # SaveEditorService (con Undo/Redo), MapAssetsService, CatalogService, WikiService, I18nService, ThemeService, ConsentService, SeoService, ToastService
 ```
 
 ---

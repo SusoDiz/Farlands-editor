@@ -39,7 +39,24 @@ export type IconName =
   | 'home'
   | 'alert'
   | 'eye'
-  | 'eye-off';
+  | 'eye-off'
+  | 'map'
+  | 'cursor'
+  | 'move'
+  | 'brush'
+  | 'eraser'
+  | 'hand'
+  | 'undo'
+  | 'redo'
+  | 'zoom-in'
+  | 'zoom-out'
+  | 'fit'
+  | 'grid'
+  | 'rotate'
+  | 'trash'
+  | 'layers'
+  | 'tree'
+  | 'chest';
 
 /**
  * 16x16 pixel-art SVG icons (shape-rendering="crispEdges") matching Farlands'
@@ -176,6 +193,57 @@ export type IconName =
         }
         @case ('eye-off') {
           <path d="M2 2h2v2h2v1h5v1h2v1h1v2h-1v1h-1v1h2v2h-2v-2h-1v1H5v-1H3v-1H2V9H1V7h1V6h2V4H2V2zm4 4v1h1v1h2v1h1V7H9V6H6z" />
+        }
+        @case ('map') {
+          <path d="M2 3h4v1h4V3h4v10h-4v1H6v-1H2V3zm2 2v6h2V5H4zm4 1v6h2V6H8zm3-1v6h1V5h-1z" />
+        }
+        @case ('cursor') {
+          <path d="M3 2h2v1h2v1h2v1h2v1h2v2h-3v1h1v2h1v2h-2v-2H9V9H7v2H5v2H3V2zm2 3v5h1V9h2V7h2V6H8V5H5z" />
+        }
+        @case ('move') {
+          <path d="M7 1h2v2h1v1H9v3h3V6h1v1h2v2h-2v1h-1V9H9v3h1v1H9v2H7v-2H6v-1h1V9H4v1H3V9H1V7h2V6h1v1h3V4H6V3h1V1z" />
+        }
+        @case ('brush') {
+          <path d="M11 2h3v3h-1v1h-1v1h-1v1h-1v1H8V7h1V6h1V5h1V2zM5 8h3v3H7v2H5v1H2v-2h1v-1h1V9h1V8z" />
+        }
+        @case ('eraser') {
+          <path d="M7 3h5v1h1v1h1v3h-1v1h-1v1h-1v1H9v1H4v-1H3v-1H2V7h1V6h1V5h1V4h2V3zm0 2v1H6v1H5v2h3v1h2V9h1V7h1V5H7zm-3 8h10v2H4v-2z" />
+        }
+        @case ('hand') {
+          <path d="M7 2h2v5h1V3h2v5h1V5h2v6h-1v2h-2v1H5v-1H4v-2H3V8H2V6h2v2h1V3h2v4h0V2z" />
+        }
+        @case ('undo') {
+          <path d="M5 3h2v2h4v1h2v2h1v4h-2V9h-1V8H7v2H5V9H4V8H3V7H2V6h1V5h1V4h1V3z" />
+        }
+        @case ('redo') {
+          <path d="M9 3h2v1h1v1h1v1h1v1h-1v1h-1v1h-1v1H9V8H5v1H4v3H2V8h1V6h2V5h4V3z" />
+        }
+        @case ('zoom-in') {
+          <path d="M4 2h5v1h2v2h1v4h-1v1l3 3-1 1-3-3H9v1H4v-1H2V9H1V5h1V3h2V2zm0 2v1H3v4h1v1h5V9h1V5H9V4H4zm2 1h1v1h1v1H7v1H6V7H5V6h1V5z" />
+        }
+        @case ('zoom-out') {
+          <path d="M4 2h5v1h2v2h1v4h-1v1l3 3-1 1-3-3H9v1H4v-1H2V9H1V5h1V3h2V2zm0 2v1H3v4h1v1h5V9h1V5H9V4H4zm1 2h3v1H5V6z" />
+        }
+        @case ('fit') {
+          <path d="M2 2h4v2H4v2H2V2zm8 0h4v4h-2V4h-2V2zM2 10h2v2h2v2H2v-4zm10 0h2v4h-4v-2h2v-2zM6 6h4v4H6V6z" />
+        }
+        @case ('grid') {
+          <path d="M2 2h12v12H2V2zm2 2v3h3V4H4zm5 0v3h3V4H9zM4 9v3h3V9H4zm5 0v3h3V9H9z" />
+        }
+        @case ('rotate') {
+          <path d="M5 2h6v1h2v2h1v3h-2V5h-1V4H5v1H4v6h1v1h6v-1h1v2h-1v1H5v-1H3v-2H2V5h1V3h2V2zm6 5h4v4h-1v-1h-2V9h-1V7z" />
+        }
+        @case ('trash') {
+          <path d="M5 2h6v1h3v2H2V3h3V2zM3 6h10v8H3V6zm2 2v4h2V8H5zm4 0v4h2V8H9z" />
+        }
+        @case ('layers') {
+          <path d="M7 2h2v1h2v1h2v1h1v2h-1v1h-2v1H9v1H7V9H5V8H3V7H2V5h1V4h2V3h2V2zm-5 8h2v1h2v1h4v-1h2v-1h2v2h-2v1h-2v1H6v-1H4v-1H2v-2z" />
+        }
+        @case ('tree') {
+          <path d="M7 1h2v2h2v2h1v2h-1v1h2v2h-2v1H9v4H7v-4H5v-1H3V8h2V7H4V5h1V3h2V1z" />
+        }
+        @case ('chest') {
+          <path d="M2 4h12v9H2V4zm2 2v2h3V7h2v1h3V6H4zm0 3v2h8V9H9v1H7V9H4z" />
         }
       }
     </svg>

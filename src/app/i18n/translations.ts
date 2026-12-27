@@ -135,6 +135,7 @@ export interface TranslationDict {
       tools: string;
       inventory: string;
       farm: string;
+      map: string;
       ship: string;
       npcs: string;
       progress: string;
@@ -442,6 +443,123 @@ export interface TranslationDict {
       none: string;
     };
   };
+  mapTab: {
+    title: string;
+    locationLabel: string;
+    locFarm: string;
+    locHouse: string;
+    seasonPreviewLabel: string;
+    seasonSaveDefault: string;
+    houseTierBadge: string;
+    spouseRoomBadge: string;
+    loadingAssets: string;
+    loadError: string;
+    retryBtn: string;
+    tileCoord: string;
+    selectionSize: string;
+    clearSelection: string;
+    undoBtn: string;
+    redoBtn: string;
+    toolsToolbarAria: string;
+    zoomToolbarAria: string;
+    toolSelect: string;
+    toolMove: string;
+    toolPaint: string;
+    toolErase: string;
+    toolPan: string;
+    zoomIn: string;
+    zoomOut: string;
+    zoomFit: string;
+    toggleGrid: string;
+    layersLabel: string;
+    layerCrops: string;
+    layerObjects: string;
+    layerContainers: string;
+    layerTrees: string;
+    layerObstacles: string;
+    layerCollisions: string;
+    shortcutsSummary: string;
+    shortcutsList: string;
+    inspectorTitle: string;
+    emptyTileHint: string;
+    selectPromptHint: string;
+    selectionSummary: string;
+    movingBanner: string;
+    movingHint: string;
+    rotateBtn: string;
+    cancelMoveBtn: string;
+    stageLabel: string;
+    wateredLabel: string;
+    deadLabel: string;
+    sideLabel: string;
+    chestSlotsInfo: string;
+    deleteEntityBtn: string;
+    moveEntityBtn: string;
+    paintTitle: string;
+    paintSoil: string;
+    paintCrop: string;
+    paintTree: string;
+    paintPlaceable: string;
+    soilDryBtn: string;
+    soilWateredBtn: string;
+    cropSearchPlaceholder: string;
+    placeableSearchPlaceholder: string;
+    cropStageLabel: string;
+    cropWateredCheck: string;
+    treeTypeFarm: string;
+    treeTypeGalean: string;
+    treeStageLabel: string;
+    placeableAll: string;
+    placeableFurniture: string;
+    placeableFlooring: string;
+    placeableFence: string;
+    placeableSprinkler: string;
+    placeableChest: string;
+    placeableMachine: string;
+    placeableBed: string;
+    placeableBarn: string;
+    placeableFootprint: string;
+    houseOnlyPaintNote: string;
+    bulkTitle: string;
+    bulkScopeSelection: string;
+    bulkScopeWholeMap: string;
+    bulkCatObstacles: string;
+    bulkCatCrops: string;
+    bulkCatObjects: string;
+    bulkCatTrees: string;
+    presetRocks: string;
+    presetBigRocks: string;
+    presetGrass: string;
+    presetWood: string;
+    presetBrokenFences: string;
+    presetScrap: string;
+    clearSelectedPresetsBtn: string;
+    clearAllObstaclesBtn: string;
+    bulkWaterCropsBtn: string;
+    bulkGrowCropsBtn: string;
+    bulkReviveCropsBtn: string;
+    bulkRemoveDeadCropsBtn: string;
+    bulkRemoveCropsBtn: string;
+    bulkRemoveEmptySoilBtn: string;
+    bulkRemoveFlooringBtn: string;
+    bulkRemoveFencesBtn: string;
+    bulkRemoveDecorBtn: string;
+    bulkRemoveHouseDecorBtn: string;
+    bulkGrowTreesBtn: string;
+    bulkRemoveTreesBtn: string;
+    bulkRemoveStumpsBtn: string;
+    nothingMatches: string;
+    toasts: {
+      undone: string;
+      redone: string;
+      moved: string;
+      placed: string;
+      erased: string;
+      bulkRemoved: string;
+      bulkUpdated: string;
+      blockedWarning: string;
+    };
+  };
 }
 
 const ES: TranslationDict = {
@@ -611,6 +729,7 @@ const ES: TranslationDict = {
       tools: 'Herramientas',
       inventory: 'Inventario',
       farm: 'Granja y Minas',
+      map: 'Mapa visual',
       ship: 'Nave espacial',
       npcs: 'Relaciones',
       progress: 'Progreso',
@@ -922,6 +1041,125 @@ const ES: TranslationDict = {
       none: 'Ninguno',
     },
   },
+  mapTab: {
+    title: 'Editor visual de mapa',
+    locationLabel: 'Ubicación',
+    locFarm: 'Granja (Exterior)',
+    locHouse: 'Casa del jugador (Interior)',
+    seasonPreviewLabel: 'Vista estacional',
+    seasonSaveDefault: 'Estación de la partida ({season})',
+    houseTierBadge: 'Nivel {lvl}',
+    spouseRoomBadge: 'Habitación de {name}',
+    loadingAssets: 'Cargando mapas y sprites oficiales de Farlands 1.3.0...',
+    loadError: 'No se pudieron cargar los recursos del mapa.',
+    retryBtn: 'Reintentar',
+    tileCoord: 'Casilla {x}, {y}',
+    selectionSize: '{w} × {h}',
+    clearSelection: 'Limpiar',
+    undoBtn: 'Deshacer',
+    redoBtn: 'Rehacer',
+    toolsToolbarAria: 'Herramientas del editor de mapa',
+    zoomToolbarAria: 'Controles de zoom y cuadrícula',
+    toolSelect: 'Seleccionar e inspeccionar (V)',
+    toolMove: 'Mover objeto (M)',
+    toolPaint: 'Colocar y pintar (B)',
+    toolErase: 'Borrar (E)',
+    toolPan: 'Desplazar cámara (H / Espacio)',
+    zoomIn: 'Acercar',
+    zoomOut: 'Alejar',
+    zoomFit: 'Ajustar al lienzo',
+    toggleGrid: 'Mostrar u ocultar cuadrícula',
+    layersLabel: 'Capas',
+    layerCrops: 'Cultivos',
+    layerObjects: 'Objetos',
+    layerContainers: 'Cofres y máq.',
+    layerTrees: 'Árboles',
+    layerObstacles: 'Obstáculos',
+    layerCollisions: 'Colisiones',
+    shortcutsSummary: 'Atajos de teclado y controles',
+    shortcutsList:
+      'Rueda: zoom · Espacio + arrastrar (o botón central/derecho): mover mapa · Arrastrar con Seleccionar: área rectangular · R: rotar objeto · Supr: borrar en área · Ctrl+Z / Ctrl+Y: deshacer y rehacer · Esc: cancelar.',
+    inspectorTitle: 'Inspector de casilla',
+    emptyTileHint: 'Casilla vacía. Usa «Colocar» para añadir cultivos, suelos, árboles o mobiliario.',
+    selectPromptHint:
+      'Haz clic en una casilla para inspeccionarla o arrastra para seleccionar un área y aplicar acciones en lote.',
+    selectionSummary: 'Área seleccionada: {tiles} casillas ({w}×{h})',
+    movingBanner: 'Moviendo: {name}',
+    movingHint: 'Haz clic en una casilla de destino para colocarlo. Pulsa R para rotar o Esc para cancelar.',
+    rotateBtn: 'Rotar (R)',
+    cancelMoveBtn: 'Cancelar',
+    stageLabel: 'Etapa',
+    wateredLabel: 'Regado',
+    deadLabel: 'Marchito',
+    sideLabel: 'Orientación',
+    chestSlotsInfo: '{used}/{total} huecos ocupados',
+    deleteEntityBtn: 'Eliminar',
+    moveEntityBtn: 'Mover',
+    paintTitle: 'Paleta de colocación',
+    paintSoil: 'Suelo',
+    paintCrop: 'Cultivos',
+    paintTree: 'Árboles',
+    paintPlaceable: 'Objetos',
+    soilDryBtn: 'Suelo arado',
+    soilWateredBtn: 'Suelo regado',
+    cropSearchPlaceholder: 'Buscar cultivo...',
+    placeableSearchPlaceholder: 'Buscar mueble, valla, cofre, aspersor...',
+    cropStageLabel: 'Etapa inicial',
+    cropWateredCheck: 'Colocar ya regado',
+    treeTypeFarm: 'Árbol de granja',
+    treeTypeGalean: 'Árbol galeano',
+    treeStageLabel: 'Crecimiento del árbol',
+    placeableAll: 'Todos',
+    placeableFurniture: 'Muebles',
+    placeableFlooring: 'Suelos',
+    placeableFence: 'Vallas',
+    placeableSprinkler: 'Aspersores',
+    placeableChest: 'Cofres',
+    placeableMachine: 'Máquinas',
+    placeableBed: 'Camas',
+    placeableBarn: 'Establos',
+    placeableFootprint: '{w}×{h} casillas',
+    houseOnlyPaintNote: 'En el interior de la casa se muestran muebles, cofres, camas y máquinas compatibles.',
+    bulkTitle: 'Acciones por lote',
+    bulkScopeSelection: 'Selección actual',
+    bulkScopeWholeMap: 'Todo el mapa',
+    bulkCatObstacles: 'Obstáculos',
+    bulkCatCrops: 'Cultivos',
+    bulkCatObjects: 'Objetos',
+    bulkCatTrees: 'Árboles',
+    presetRocks: 'Rocas',
+    presetBigRocks: 'Rocas grandes',
+    presetGrass: 'Hierba',
+    presetWood: 'Troncos y tocones',
+    presetBrokenFences: 'Vallas rotas',
+    presetScrap: 'Chatarra',
+    clearSelectedPresetsBtn: 'Limpiar marcados ({count})',
+    clearAllObstaclesBtn: 'Despejar todos los obstáculos ({count})',
+    bulkWaterCropsBtn: 'Regar cultivos ({count})',
+    bulkGrowCropsBtn: 'Madurar al máximo ({count})',
+    bulkReviveCropsBtn: 'Revivir marchitos ({count})',
+    bulkRemoveDeadCropsBtn: 'Quitar marchitos ({count})',
+    bulkRemoveCropsBtn: 'Quitar cultivos ({count})',
+    bulkRemoveEmptySoilBtn: 'Quitar tierra vacía ({count})',
+    bulkRemoveFlooringBtn: 'Quitar suelos y caminos ({count})',
+    bulkRemoveFencesBtn: 'Quitar vallas ({count})',
+    bulkRemoveDecorBtn: 'Quitar muebles/decoración ({count})',
+    bulkRemoveHouseDecorBtn: 'Vaciar muebles de la casa ({count})',
+    bulkGrowTreesBtn: 'Crecer árboles al máximo ({count})',
+    bulkRemoveTreesBtn: 'Quitar árboles ({count})',
+    bulkRemoveStumpsBtn: 'Quitar tocones ({count})',
+    nothingMatches: 'No hay elementos en este ámbito.',
+    toasts: {
+      undone: 'Último cambio deshecho.',
+      redone: 'Cambio rehecho.',
+      moved: 'Elemento movido a ({x}, {y}).',
+      placed: 'Colocado en ({x}, {y}).',
+      erased: 'Elemento eliminado.',
+      bulkRemoved: 'Se eliminaron {count} elementos.',
+      bulkUpdated: 'Se actualizaron {count} elementos.',
+      blockedWarning: 'Aviso: esta casilla está marcada como bloqueada en el mapa del juego.',
+    },
+  },
 };
 
 const EN: TranslationDict = {
@@ -1091,6 +1329,7 @@ const EN: TranslationDict = {
       tools: 'Tools',
       inventory: 'Inventory',
       farm: 'Farm & Mines',
+      map: 'Visual Map',
       ship: 'Spaceship',
       npcs: 'Relationships',
       progress: 'Progress',
@@ -1399,6 +1638,125 @@ const EN: TranslationDict = {
       fishOnPlanet: 'Available fish',
       insectsOnPlanet: 'Available insects',
       none: 'None',
+    },
+  },
+  mapTab: {
+    title: 'Visual Map Editor',
+    locationLabel: 'Location',
+    locFarm: 'Farm (Exterior)',
+    locHouse: 'Player House (Interior)',
+    seasonPreviewLabel: 'Season preview',
+    seasonSaveDefault: 'Save season ({season})',
+    houseTierBadge: 'Level {lvl}',
+    spouseRoomBadge: "{name}'s room",
+    loadingAssets: 'Loading official Farlands 1.3.0 maps and sprites...',
+    loadError: 'Could not load map assets.',
+    retryBtn: 'Retry',
+    tileCoord: 'Tile {x}, {y}',
+    selectionSize: '{w} × {h}',
+    clearSelection: 'Clear',
+    undoBtn: 'Undo',
+    redoBtn: 'Redo',
+    toolsToolbarAria: 'Map editor tools',
+    zoomToolbarAria: 'Zoom and grid controls',
+    toolSelect: 'Select & inspect (V)',
+    toolMove: 'Move object (M)',
+    toolPaint: 'Place & paint (B)',
+    toolErase: 'Erase (E)',
+    toolPan: 'Pan camera (H / Space)',
+    zoomIn: 'Zoom in',
+    zoomOut: 'Zoom out',
+    zoomFit: 'Fit to view',
+    toggleGrid: 'Toggle tile grid',
+    layersLabel: 'Layers',
+    layerCrops: 'Crops',
+    layerObjects: 'Objects',
+    layerContainers: 'Chests & mach.',
+    layerTrees: 'Trees',
+    layerObstacles: 'Obstacles',
+    layerCollisions: 'Collisions',
+    shortcutsSummary: 'Keyboard shortcuts & controls',
+    shortcutsList:
+      'Wheel: zoom · Space + drag (or middle/right drag): pan · Drag with Select: rectangle area · R: rotate object · Del: erase area · Ctrl+Z / Ctrl+Y: undo & redo · Esc: cancel.',
+    inspectorTitle: 'Tile inspector',
+    emptyTileHint: 'Empty tile. Switch to "Place" to paint soil, crops, trees, or furniture.',
+    selectPromptHint:
+      'Click any tile to inspect its entities, or drag a rectangle to run bulk actions on that area.',
+    selectionSummary: 'Selected area: {tiles} tiles ({w}×{h})',
+    movingBanner: 'Moving: {name}',
+    movingHint: 'Click a destination tile to drop it. Press R to rotate or Esc to cancel.',
+    rotateBtn: 'Rotate (R)',
+    cancelMoveBtn: 'Cancel',
+    stageLabel: 'Stage',
+    wateredLabel: 'Watered',
+    deadLabel: 'Withered',
+    sideLabel: 'Facing',
+    chestSlotsInfo: '{used}/{total} slots used',
+    deleteEntityBtn: 'Delete',
+    moveEntityBtn: 'Move',
+    paintTitle: 'Placement palette',
+    paintSoil: 'Soil',
+    paintCrop: 'Crops',
+    paintTree: 'Trees',
+    paintPlaceable: 'Objects',
+    soilDryBtn: 'Tilled soil',
+    soilWateredBtn: 'Watered soil',
+    cropSearchPlaceholder: 'Search crop...',
+    placeableSearchPlaceholder: 'Search furniture, fence, chest, sprinkler...',
+    cropStageLabel: 'Initial stage',
+    cropWateredCheck: 'Place watered',
+    treeTypeFarm: 'Farm Tree',
+    treeTypeGalean: 'Galean Tree',
+    treeStageLabel: 'Tree growth stage',
+    placeableAll: 'All',
+    placeableFurniture: 'Furniture',
+    placeableFlooring: 'Flooring',
+    placeableFence: 'Fences',
+    placeableSprinkler: 'Sprinklers',
+    placeableChest: 'Chests',
+    placeableMachine: 'Machines',
+    placeableBed: 'Beds',
+    placeableBarn: 'Barns',
+    placeableFootprint: '{w}×{h} tiles',
+    houseOnlyPaintNote: 'Inside the house, compatible indoor furniture, chests, beds, and machines are shown.',
+    bulkTitle: 'Bulk actions',
+    bulkScopeSelection: 'Current selection',
+    bulkScopeWholeMap: 'Whole map',
+    bulkCatObstacles: 'Obstacles',
+    bulkCatCrops: 'Crops',
+    bulkCatObjects: 'Objects',
+    bulkCatTrees: 'Trees',
+    presetRocks: 'Rocks',
+    presetBigRocks: 'Boulders',
+    presetGrass: 'Weeds',
+    presetWood: 'Logs & stumps',
+    presetBrokenFences: 'Broken fences',
+    presetScrap: 'Scrap',
+    clearSelectedPresetsBtn: 'Clear selected ({count})',
+    clearAllObstaclesBtn: 'Clear all obstacles ({count})',
+    bulkWaterCropsBtn: 'Water crops ({count})',
+    bulkGrowCropsBtn: 'Grow to max stage ({count})',
+    bulkReviveCropsBtn: 'Revive withered ({count})',
+    bulkRemoveDeadCropsBtn: 'Remove withered ({count})',
+    bulkRemoveCropsBtn: 'Remove crops ({count})',
+    bulkRemoveEmptySoilBtn: 'Remove empty soil ({count})',
+    bulkRemoveFlooringBtn: 'Remove flooring ({count})',
+    bulkRemoveFencesBtn: 'Remove fences ({count})',
+    bulkRemoveDecorBtn: 'Remove furniture/decor ({count})',
+    bulkRemoveHouseDecorBtn: 'Clear house furniture ({count})',
+    bulkGrowTreesBtn: 'Grow trees to full ({count})',
+    bulkRemoveTreesBtn: 'Remove trees ({count})',
+    bulkRemoveStumpsBtn: 'Remove stumps ({count})',
+    nothingMatches: 'Nothing removable matches this scope.',
+    toasts: {
+      undone: 'Last change undone.',
+      redone: 'Change redone.',
+      moved: 'Moved to ({x}, {y}).',
+      placed: 'Placed at ({x}, {y}).',
+      erased: 'Entity removed.',
+      bulkRemoved: 'Removed {count} items.',
+      bulkUpdated: 'Updated {count} items.',
+      blockedWarning: 'Note: this tile is marked as blocked on the game collision map.',
     },
   },
 };

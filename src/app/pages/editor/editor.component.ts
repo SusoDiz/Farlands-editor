@@ -10,11 +10,12 @@ import { GeneralTabComponent } from './tabs/general-tab.component';
 import { ToolsTabComponent } from './tabs/tools-tab.component';
 import { InventoryTabComponent, PickerTarget } from './tabs/inventory-tab.component';
 import { FarmTabComponent } from './tabs/farm-tab.component';
+import { MapEditorTabComponent } from './tabs/map-editor-tab.component';
 import { ShipTabComponent } from './tabs/ship-tab.component';
 import { NpcsTabComponent } from './tabs/npcs-tab.component';
 import { ProgressTabComponent } from './tabs/progress-tab.component';
 
-type EditorTabId = 'general' | 'tools' | 'inventory' | 'farm' | 'ship' | 'npcs' | 'progress';
+type EditorTabId = 'general' | 'tools' | 'inventory' | 'farm' | 'map' | 'ship' | 'npcs' | 'progress';
 
 interface TabDef {
   id: EditorTabId;
@@ -31,6 +32,7 @@ interface TabDef {
     ToolsTabComponent,
     InventoryTabComponent,
     FarmTabComponent,
+    MapEditorTabComponent,
     ShipTabComponent,
     NpcsTabComponent,
     ProgressTabComponent,
@@ -266,6 +268,13 @@ interface TabDef {
                 }
                 @case ('farm') {
                   <app-farm-tab />
+                }
+                @case ('map') {
+                  @defer (on immediate) {
+                    <app-map-editor-tab />
+                  } @placeholder {
+                    <p class="fl-hint">{{ i18n.d().mapTab.loadingAssets }}</p>
+                  }
                 }
                 @case ('ship') {
                   <app-ship-tab (requestShipPicker)="openPickerFromShip($event)" />
@@ -666,6 +675,7 @@ export class EditorPageComponent implements OnInit {
     { id: 'tools', icon: 'pickaxe' },
     { id: 'inventory', icon: 'backpack' },
     { id: 'farm', icon: 'sprout' },
+    { id: 'map', icon: 'map' },
     { id: 'ship', icon: 'rocket' },
     { id: 'npcs', icon: 'users' },
     { id: 'progress', icon: 'trophy' },
