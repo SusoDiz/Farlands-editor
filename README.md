@@ -1,87 +1,109 @@
-> [!CAUTION]
-> **Aviso importante: Bloqueos de LaLiga**  
-> El acceso a la web de [Farlands Editor](https://farlands-editor.susodiz.com) podría verse afectado por los **bloqueos** masivos de IP que LaLiga está solicitando a los proveedores de internet en España.  
-> 
-> Esto se debe a la **_Sentencia de 18 de diciembre de 2024, dictada por el Juzgado de lo Mercantil nº 6 de Barcelona del procedimiento ordinario (Materia mercantil art. 249.1.4)-1005/2024-H instado por la Liga Nacional de Fútbol Profesional y por Telefónica Audiovisual Digital, S.L.U._**
-> 
-> Si experimentas problemas de inaccesibilidad, te recomendamos intentar acceder mediante una **VPN**, usar **redes alternativas** o ejecutar el editor **localmente**.  
->
-> Más información:  
-> - [LaLiga - Nota Informativa](https://www.laliga.com/noticias/nota-informativa-en-relacion-con-el-bloqueo-de-ips-durante-las-ultimas-jornadas-de-laliga-ea-sports-vinculadas-a-las-practicas-ilegales-de-cloudflare)
-> - [AS: LaLiga ordena bloqueos que afectan a webs y apps legítimas](https://as.com/meristation/betech/ni-steam-ni-x-twitter-laliga-ordena-bloqueos-que-afectan-aleatoriamente-a-webs-y-aplicaciones-n/)
-> - [hayahora.futbol - Monitor de bloqueos de LaLiga](https://hayahora.futbol)
+# Farlands Editor (v1.3.0)
 
-> [!WARNING]
-> - El desarrollo del editor es muy lento actualmente por falta de tiempo hasta que pueda dedicarle el tiempo que merece.
+![Banner de Farlands Editor](./assets/readme/farlands-banner.jpg)
 
-# Farlands Editor
+## Acerca del proyecto
 
-![Logo de Farlands Editor](./assets/readme/farlands-banner.jpg)
+**Farlands Editor** es una aplicación web comunitaria (no oficial) reescrita en **Angular 21** con estética pixel-art inspirada directamente en los menús de **Farlands 1.3.0**. Permite editar tus archivos de guardado (`gamedata.dat`) directamente en el navegador, **100% en local**, sin subir ningún archivo a servidores externos.
 
-## 🚀 Acerca del Proyecto
-
-**Farlands Editor** es una herramienta web que te permite modificar tus partidas guardadas del juego Farlands. Con esta aplicación podrás editar diversos aspectos de tu progreso en el juego sin necesidad de usar herramientas complejas o editar archivos manualmente.
-
-## ✨ Características Principales
-
-- 💾 **Carga y guarda** archivos de partidas (.dat) fácilmente con arrastrar y soltar
-- 🎮 **Edita múltiples partidas** en un mismo archivo
-- 👤 **Modifica datos del jugador** como nombre del personaje y nombre de la granja
-- 💰 **Ajusta recursos** como créditos y nivel de energía
-- 📈 **Cambia niveles, días y años** de tu partida
-- 🌤️ **Altera el clima/estación** del juego
-- 🔨 **Mejora el nivel de tus herramientas** (hacha, pico, hoz, azada, regadera)
-- 🚀 **Gestiona tu nave espacial** - energía, celdas y progreso de construcción
-- 🎒 **Edita tu inventario** - modifica IDs y cantidades de objetos
-
-## ⚠️ Precauciones
-
-- **SIEMPRE haz una copia de seguridad** de tus archivos de guardado antes de modificarlos.
-- Algunas modificaciones podrían causar inestabilidad en el juego si se establecen valores inválidos.
-- Este editor no es una herramienta oficial y se proporciona "tal cual".
-
-## 🛠️ Guía de Uso
-
-1. **Carga tu archivo de guardado**:
-   - Haz clic en el área de carga o arrastra y suelta tu archivo `.dat` de Farlands.
-   - El editor validará que el archivo tenga el formato correcto.
-
-2. **Selecciona una partida**:
-   - Si el archivo contiene múltiples partidas, selecciona la que quieras editar.
-   - Solo podrás editar partidas que ya hayan sido iniciadas en el juego.
-
-3. **Edita tus datos**:
-   - Navega entre las diferentes pestañas para editar distintos aspectos del juego.
-   - Puedes modificar características básicas, niveles de herramientas, datos de la nave y tu inventario.
-
-4. **Guarda tus cambios**:
-   - Haz clic en "Guardar Cambios" para aplicar las modificaciones.
-   - Usa "Descargar Archivo" para obtener el archivo modificado.
-
-5. **Reemplaza tu archivo original**:
-   - Sustituye tu archivo de guardado original por el modificado.
-   - ¡Inicia el juego y disfruta de tus cambios!
-
-## 🔄 Tema Claro/Oscuro
-
-El editor incluye un selector de tema que te permite cambiar entre modo claro y oscuro según tus preferencias. El tema se guardará en tu navegador para futuras sesiones.
-
-## 🧑‍💻 Desarrollo
-
-Este proyecto está desarrollado con tecnologías web estándar:
-- HTML5
-- CSS3
-- JavaScript (Vanilla)
-
-No requiere ninguna dependencia externa ni proceso de compilación.
-
-## 📝 Licencia
-
-Este proyecto está bajo la **GNU General Public License v3.0** - ver el archivo [LICENSE](LICENSE) para más detalles.
+- **Web en producción:** [farlands-editor.susodiz.com](https://farlands-editor.susodiz.com)
+- **Tabla oficial de ítems (v1.3.0):** [Google Sheets (642 ítems + sprites)](https://docs.google.com/spreadsheets/d/15reWPHZkrPr34OjQt4jRrPiqW9fmDadvvbx33Y6ojQ8/edit?usp=sharing)
 
 ---
 
-<div align="center">
-  <p>Desarrollado con ❤️ para la comunidad de Farlands</p>
-  <a href="https://susodiz.com/">☄️SusoDiz™</a>
-</div>
+## Características principales
+
+- **100% local y edición no destructiva**: procesa `gamedata.dat` exclusivamente en la memoria del navegador (`FileReader` + `Blob`), conservando intactos todos los campos que no modifiques y permitiendo descargar una copia original en un clic.
+- **Interfaz bilingüe (Español / English)**: selector `ES | EN` en la cabecera con detección automática del idioma del navegador, traducciones oficiales extraídas del juego (642 ítems, 72 Robeets, 50 logros) y actualización dinámica de metadatos SEO.
+- **Estética fiel al juego**: paleta pixel-art extraída de las interfaces de Farlands 1.3.0, tipografía *Pixelify Sans* combinada con *Plus Jakarta Sans* para máxima legibilidad, iconos pixel-art 16×16 y retratos/sprites oficiales.
+- **Tema claro y oscuro**: modo claro retro caqui y modo oscuro pizarra espacial, respetando automáticamente la preferencia del sistema con conmutador manual.
+- **Catálogo completo de Farlands 1.3.0 (642 ítems)**: buscador visual por nombre en español, inglés, categoría o ID con todos los sprites pixel-art.
+- **Edición organizada en 7 secciones**:
+  1. **General y Apariencia**: nombre del jugador, granja y robot, créditos, créditos acumulados, energía (1–10), día/año/clima (`Templado / Cálido / Frío`), Speeder, escena actual (solo lectura segura) y paleta de 6 colores del personaje.
+  2. **Herramientas**: niveles `0` (Base) a `4` (Mitrilo / Mythril) con sincronización opcional del ítem correspondiente en la mochila.
+  3. **Inventario y Cofres**: los 27 huecos del jugador (con desbloqueo de huecos `isLocked`) y edición de cofres colocados en el mundo.
+  4. **Granja y Minas**: nivel de mejora de la casa, regado y revivido masivo de cultivos, teletransportadores de las minas de Bohr (5 pisos) y Hafnir (10 pisos), y gestión de establos y animales.
+  5. **Nave espacial**: energía procesada, células de combustible (2–10), las 6 mejoras de la nave (sincronizando automáticamente los 18 huecos de carga según la Bahía de carga) e inventario de nave.
+  6. **Relaciones NPC**: los 8 habitantes principales con sus retratos oficiales, nivel de amistad/romance, puntos RP, regalos favoritos y pareja/matrimonio.
+  7. **Progreso**: 140 ítems del Museo del Arca, 72 Robeets (con actualización de `totalRobeetCount`), 50 logros e inspector JSON avanzado del slot activo.
+- **Accesibilidad, responsive y RGPD / LSSI-CE**: diseño adaptable desde `320px`, menú nativo `popover`, modales `<dialog>`, aviso y panel de configuración de cookies y páginas legales (`/aviso-legal`, `/privacidad`, `/cookies`).
+
+---
+
+## ¿Dónde está mi archivo `gamedata.dat`?
+
+- **Windows (Steam):**
+  `%USERPROFILE%\AppData\LocalLow\Jandusoft\Farlands\gamedata.dat`
+- **Linux / Steam Deck (Proton):**
+  `~/.steam/steam/steamapps/compatdata/2252680/pfx/drive_c/users/steamuser/AppData/LocalLow/Jandusoft/Farlands/gamedata.dat`
+
+---
+
+## Desarrollo local
+
+Requisitos: **Node.js 22+** y **npm 10+**.
+
+```bash
+npm install
+npm start
+```
+
+Abre `http://localhost:4200/` en tu navegador.
+
+### Compilación para producción
+
+```bash
+npm run build
+```
+
+La salida lista para desplegar se genera en `dist/farlands-editor/browser/`.
+
+---
+
+## Despliegue en Cloudflare Pages
+
+Configura el proyecto en Cloudflare Pages con:
+
+- **Build command:** `npm run build`
+- **Build output directory:** `dist/farlands-editor/browser`
+
+Los archivos estáticos de [public/](public/) se copian automáticamente a la raíz del build:
+- `public/_redirects`: redirige `/*` a `/index.html` (`200`) para el enrutado SPA (`/aviso-legal`, `/privacidad`, `/cookies`).
+- `public/_headers`: cabeceras de seguridad (`X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`) y caché optimizada para sprites y catálogos.
+- `public/robots.txt` y `public/sitemap.xml`.
+
+---
+
+## Estructura del proyecto
+
+```text
+assets/
+  data/         # items.json (642 ítems ES/EN) y game-catalog.json (NPCs, Arca, Robeets, logros)
+  favicons/     # Iconos PWA y site.webmanifest
+  game/         # Arte oficial del juego (logo, planeta, nave, retratos NPC y Robeets)
+  items/        # Sprites Item_1.png .. Item_642.png
+public/         # _redirects, _headers, robots.txt, sitemap.xml
+src/app/
+  components/   # Header (con selector ES/EN y tema), Footer, CookieBanner, ItemPickerDialog, Icon, Toast
+  i18n/         # Diccionarios completos ES / EN
+  models/       # Tipos y metadatos del formato de guardado Farlands 1.3.0
+  pages/
+    editor/     # Página principal y las 7 pestañas del editor
+    legal/      # Aviso Legal, Política de Privacidad y Política de Cookies (bilingües)
+  services/     # SaveEditorService, CatalogService, I18nService, ThemeService, ConsentService, SeoService, ToastService
+```
+
+---
+
+## Precauciones y aviso legal
+
+- **Haz siempre una copia de seguridad** de tu `gamedata.dat` antes de sobrescribirlo (el editor incluye un botón de *Copia original*).
+- Herramienta comunitaria **no oficial**, no afiliada ni respaldada por [JanduSoft](https://www.jandusoft.com) ni por los creadores de Farlands. Los sprites y recursos gráficos del juego pertenecen a sus respectivos titulares.
+
+## Licencia
+
+Distribuido bajo **GNU General Public License v3.0** — consulta [LICENSE](LICENSE).
+
+---
+
+Desarrollado por [SusoDiz](https://susodiz.com/) · [Tabla de ítems 1.3.0](https://docs.google.com/spreadsheets/d/15reWPHZkrPr34OjQt4jRrPiqW9fmDadvvbx33Y6ojQ8/edit?usp=sharing)

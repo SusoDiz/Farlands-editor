@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var s = localStorage.getItem('color-scheme');
+        if (s === 'light' || s === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = s;
+        }
+        var l = localStorage.getItem('farlands_lang');
+        if (l === 'es' || l === 'en') {
+          document.documentElement.lang = l;
+        }
+      } catch (e) {}
+    </script>
+
+    <title>Farlands Editor — Editor de Guardado (v1.3.0)</title>
+    <base href="/" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Pixelify+Sans:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="/assets/game/farlands-logo.png" fetchpriority="high" />
+    <link rel="preload" as="image" href="/assets/game/planet-farm.png" fetchpriority="high" />
+
+    <link rel="icon" type="image/png" href="/assets/favicons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon.svg" />
+    <link rel="shortcut icon" href="/assets/favicons/favicon.ico" />
+    <link rel="manifest" href="/assets/favicons/site.webmanifest" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png" />
+    <link rel="canonical" href="https://farlands-editor.susodiz.com/" />
+
+    <meta name="theme-color" content="#110329" />
+    <meta
+      name="description"
+      content="Editor web no oficial para archivos de guardado (gamedata.dat) de Farlands 1.3.0. Edita inventario, herramientas, nave, granja, relaciones NPC, Arca, Robeets y logros 100% en local."
+    />
+    <meta
+      name="keywords"
+      content="Farlands, editor de guardado, save editor, gamedata.dat, Farlands 1.3.0, SusoDiz"
+    />
+    <meta name="author" content="SusoDiz" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:title" content="Farlands Editor — Editor de Guardado (v1.3.0)" />
+    <meta
+      property="og:description"
+      content="Edita tus partidas guardadas de Farlands 1.3.0 desde el navegador, 100% en local y sin subir archivos."
+    />
+    <meta
+      property="og:image"
+      content="https://farlands-editor.susodiz.com/assets/readme/farlands-banner.jpg"
+    />
+    <meta property="og:image:alt" content="Farlands Editor — Editor web de partidas guardadas" />
+    <meta property="og:url" content="https://farlands-editor.susodiz.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Farlands Editor" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Farlands Editor — Editor de Guardado (v1.3.0)" />
+    <meta
+      name="twitter:description"
+      content="Edita tus partidas guardadas de Farlands 1.3.0 desde el navegador, 100% en local."
+    />
+    <meta
+      name="twitter:image"
+      content="https://farlands-editor.susodiz.com/assets/readme/farlands-banner.jpg"
+    />
+    <meta name="twitter:image:alt" content="Farlands Editor — Editor web de partidas guardadas" />
+    <meta name="twitter:site" content="@SusoDiz" />
+    <meta name="twitter:creator" content="@SusoDiz" />
+    <meta name="apple-mobile-web-app-title" content="Farlands Editor" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Farlands Editor",
+        "url": "https://farlands-editor.susodiz.com/",
+        "description": "Editor web no oficial y gratuito para modificar localmente archivos de guardado (gamedata.dat) de Farlands 1.3.0 directamente en el navegador.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web Browser",
+        "inLanguage": ["es", "en"],
+        "isAccessibleForFree": true,
+        "softwareVersion": "2.0.0",
+        "image": "https://farlands-editor.susodiz.com/assets/readme/farlands-banner.jpg",
+        "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "author": {
+          "@type": "Person",
+          "name": "SusoDiz",
+          "url": "https://susodiz.com/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <app-root></app-root>
+    <noscript>
+      <div style="max-width:640px;margin:2rem auto;padding:1.5rem;font-family:system-ui,sans-serif;line-height:1.6;">
+        <h1>Farlands Editor requiere JavaScript</h1>
+        <p>
+          Esta herramienta procesa tu archivo <code>gamedata.dat</code> íntegramente en local dentro de tu
+          navegador sin subir nada a servidores externos, por lo que necesita JavaScript habilitado para funcionar.
+        </p>
+        <p>
+          Puedes consultar el <a href="https://github.com/SusoDiz/Farlands-editor">código fuente en GitHub</a> o la
+          <a href="https://docs.google.com/spreadsheets/d/15reWPHZkrPr34OjQt4jRrPiqW9fmDadvvbx33Y6ojQ8/edit?usp=sharing">tabla de ítems de Farlands 1.3.0</a>.
+        </p>
+      </div>
+    </noscript>
+  </body>
+</html>

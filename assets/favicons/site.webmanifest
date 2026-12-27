@@ -1,6 +1,6 @@
 {
-  "name": "Editor de Guardado - Farlands",
-  "short_name": "Farlands - Editor de Guardado",
+  "name": "Farlands Editor",
+  "short_name": "Farlands Editor",
   "icons": [
     {
       "src": "/assets/favicons/web-app-manifest-192x192.png",
@@ -15,7 +15,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#5c6bc0",
-  "background_color": "#5c6bc0",
+  "theme_color": "#110329",
+  "background_color": "#0a0b1e",
   "display": "standalone"
 }

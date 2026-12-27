@@ -1,0 +1,14 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+
+/assets/items/*
+  Cache-Control: public, max-age=2592000
+
+/assets/game/*
+  Cache-Control: public, max-age=2592000
+
+/assets/data/*
+  Cache-Control: public, max-age=3600

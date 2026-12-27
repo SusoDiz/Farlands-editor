@@ -1,0 +1,530 @@
+/* ==========================================================================
+   Farlands Editor — Authentic In-Game Pixel-Art Console Design System
+   Colors sampled directly from Farlands 1.3.0 UI spritesheets:
+   UI, UI2, UI5, UI7, UI8 & Tileset_Menu
+   - Ink outline:      #110329 / #16092f
+   - Khaki hardware:   #bcb777 (highlight #f6f3d7, shadow #7c7120 / #58511c)
+   - Slate panel:      #282936 / #44455c / #4d4d5b (bevel #9aa3ce / #54547c)
+   - Signature cyan:   #00c2b5 / #008877 / #007b82 / #002a39 / #0c2e3b
+   - Nebula purple:    #773c90 / #9a5db4
+   ========================================================================== */
+
+:root {
+  /* Light mode — Retro Khaki Hardware Console (UI2 / UI8) */
+  --fl-bg-light: #cfc996;
+  --fl-surface-light: #ebe6c6;
+  --fl-surface-alt-light: #dcd6a8;
+  --fl-surface-elevated-light: #f6f3d7;
+  --fl-text-light: #110329;
+  --fl-text-muted-light: #433c26;
+  --fl-border-light: #110329;
+  --fl-bevel-hi-light: #ffffff;
+  --fl-bevel-lo-light: #9e9658;
+  --fl-pixel-shadow-light: #58511c;
+
+  --fl-slot-bg-light: #007b82;
+  --fl-slot-bg-hover-light: #008877;
+  --fl-slot-empty-light: #0c2e3b;
+
+  --fl-accent-light: #007b82;
+  --fl-accent-hover-light: #006066;
+  --fl-accent-fg-light: #ffffff;
+  --fl-accent-soft-light: #c5ece8;
+
+  --fl-violet-light: #773c90;
+  --fl-violet-soft-light: #e7d8f0;
+  --fl-gold-light: #7c5c00;
+  --fl-success-light: #0d7a3e;
+  --fl-warning-light: #9a5200;
+  --fl-danger-light: #b82538;
+
+  --fl-scroll-track-light: #c4be88;
+  --fl-scroll-thumb-light: #58511c;
+
+  /* Dark mode — Orbital Terminal & Space Slate Console (UI5 / UI7 / MainMenu) */
+  --fl-bg-dark: #0a0b1e;
+  --fl-surface-dark: #282936;
+  --fl-surface-alt-dark: #1d1e2b;
+  --fl-surface-elevated-dark: #34364a;
+  --fl-text-dark: #f6f3d7;
+  --fl-text-muted-dark: #aeb5d4;
+  --fl-border-dark: #110329;
+  --fl-bevel-hi-dark: #545675;
+  --fl-bevel-lo-dark: #161724;
+  --fl-pixel-shadow-dark: #05020f;
+
+  --fl-slot-bg-dark: #0c4850;
+  --fl-slot-bg-hover-dark: #007b82;
+  --fl-slot-empty-dark: #002a39;
+
+  --fl-accent-dark: #00c2b5;
+  --fl-accent-hover-dark: #2ee0d4;
+  --fl-accent-fg-dark: #071f22;
+  --fl-accent-soft-dark: #0d3a42;
+
+  --fl-violet-dark: #b67cd4;
+  --fl-violet-soft-dark: #341d47;
+  --fl-gold-dark: #e6d884;
+  --fl-success-dark: #3cd87a;
+  --fl-warning-dark: #f5b449;
+  --fl-danger-dark: #f26373;
+
+  --fl-scroll-track-dark: #110f24;
+  --fl-scroll-thumb-dark: #54547c;
+
+  /* Default (light) fallback before light-dark() / dark media query */
+  --fl-bg: var(--fl-bg-light);
+  --fl-surface: var(--fl-surface-light);
+  --fl-surface-alt: var(--fl-surface-alt-light);
+  --fl-surface-elevated: var(--fl-surface-elevated-light);
+  --fl-text: var(--fl-text-light);
+  --fl-text-muted: var(--fl-text-muted-light);
+  --fl-border: var(--fl-border-light);
+  --fl-bevel-hi: var(--fl-bevel-hi-light);
+  --fl-bevel-lo: var(--fl-bevel-lo-light);
+  --fl-pixel-shadow: var(--fl-pixel-shadow-light);
+  --fl-slot-bg: var(--fl-slot-bg-light);
+  --fl-slot-bg-hover: var(--fl-slot-bg-hover-light);
+  --fl-slot-empty: var(--fl-slot-empty-light);
+  --fl-accent: var(--fl-accent-light);
+  --fl-accent-hover: var(--fl-accent-hover-light);
+  --fl-accent-fg: var(--fl-accent-fg-light);
+  --fl-accent-soft: var(--fl-accent-soft-light);
+  --fl-violet: var(--fl-violet-light);
+  --fl-violet-soft: var(--fl-violet-soft-light);
+  --fl-gold: var(--fl-gold-light);
+  --fl-success: var(--fl-success-light);
+  --fl-warning: var(--fl-warning-light);
+  --fl-danger: var(--fl-danger-light);
+  --fl-scroll-track: var(--fl-scroll-track-light);
+  --fl-scroll-thumb: var(--fl-scroll-thumb-light);
+
+  @media (prefers-color-scheme: dark) {
+    --fl-bg: var(--fl-bg-dark);
+    --fl-surface: var(--fl-surface-dark);
+    --fl-surface-alt: var(--fl-surface-alt-dark);
+    --fl-surface-elevated: var(--fl-surface-elevated-dark);
+    --fl-text: var(--fl-text-dark);
+    --fl-text-muted: var(--fl-text-muted-dark);
+    --fl-border: var(--fl-border-dark);
+    --fl-bevel-hi: var(--fl-bevel-hi-dark);
+    --fl-bevel-lo: var(--fl-bevel-lo-dark);
+    --fl-pixel-shadow: var(--fl-pixel-shadow-dark);
+    --fl-slot-bg: var(--fl-slot-bg-dark);
+    --fl-slot-bg-hover: var(--fl-slot-bg-hover-dark);
+    --fl-slot-empty: var(--fl-slot-empty-dark);
+    --fl-accent: var(--fl-accent-dark);
+    --fl-accent-hover: var(--fl-accent-hover-dark);
+    --fl-accent-fg: var(--fl-accent-fg-dark);
+    --fl-accent-soft: var(--fl-accent-soft-dark);
+    --fl-violet: var(--fl-violet-dark);
+    --fl-violet-soft: var(--fl-violet-soft-dark);
+    --fl-gold: var(--fl-gold-dark);
+    --fl-success: var(--fl-success-dark);
+    --fl-warning: var(--fl-warning-dark);
+    --fl-danger: var(--fl-danger-dark);
+    --fl-scroll-track: var(--fl-scroll-track-dark);
+    --fl-scroll-thumb: var(--fl-scroll-thumb-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --fl-bg: light-dark(var(--fl-bg-light), var(--fl-bg-dark));
+    --fl-surface: light-dark(var(--fl-surface-light), var(--fl-surface-dark));
+    --fl-surface-alt: light-dark(var(--fl-surface-alt-light), var(--fl-surface-alt-dark));
+    --fl-surface-elevated: light-dark(var(--fl-surface-elevated-light), var(--fl-surface-elevated-dark));
+    --fl-text: light-dark(var(--fl-text-light), var(--fl-text-dark));
+    --fl-text-muted: light-dark(var(--fl-text-muted-light), var(--fl-text-muted-dark));
+    --fl-border: light-dark(var(--fl-border-light), var(--fl-border-dark));
+    --fl-bevel-hi: light-dark(var(--fl-bevel-hi-light), var(--fl-bevel-hi-dark));
+    --fl-bevel-lo: light-dark(var(--fl-bevel-lo-light), var(--fl-bevel-lo-dark));
+    --fl-pixel-shadow: light-dark(var(--fl-pixel-shadow-light), var(--fl-pixel-shadow-dark));
+    --fl-slot-bg: light-dark(var(--fl-slot-bg-light), var(--fl-slot-bg-dark));
+    --fl-slot-bg-hover: light-dark(var(--fl-slot-bg-hover-light), var(--fl-slot-bg-hover-dark));
+    --fl-slot-empty: light-dark(var(--fl-slot-empty-light), var(--fl-slot-empty-dark));
+    --fl-accent: light-dark(var(--fl-accent-light), var(--fl-accent-dark));
+    --fl-accent-hover: light-dark(var(--fl-accent-hover-light), var(--fl-accent-hover-dark));
+    --fl-accent-fg: light-dark(var(--fl-accent-fg-light), var(--fl-accent-fg-dark));
+    --fl-accent-soft: light-dark(var(--fl-accent-soft-light), var(--fl-accent-soft-dark));
+    --fl-violet: light-dark(var(--fl-violet-light), var(--fl-violet-dark));
+    --fl-violet-soft: light-dark(var(--fl-violet-soft-light), var(--fl-violet-soft-dark));
+    --fl-gold: light-dark(var(--fl-gold-light), var(--fl-gold-dark));
+    --fl-success: light-dark(var(--fl-success-light), var(--fl-success-dark));
+    --fl-warning: light-dark(var(--fl-warning-light), var(--fl-warning-dark));
+    --fl-danger: light-dark(var(--fl-danger-light), var(--fl-danger-dark));
+    --fl-scroll-track: light-dark(var(--fl-scroll-track-light), var(--fl-scroll-track-dark));
+    --fl-scroll-thumb: light-dark(var(--fl-scroll-thumb-light), var(--fl-scroll-thumb-dark));
+  }
+
+  /* Typography & pixel geometry tokens */
+  --fl-font-display: 'Pixelify Sans', 'Courier New', monospace;
+  --fl-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --fl-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Crisp squared pixel corners (2px max, no round SaaS pills!) */
+  --fl-radius-sm: 2px;
+  --fl-radius-md: 2px;
+  --fl-radius-lg: 2px;
+  --fl-radius-pill: 2px;
+  --fl-target-size: 24px;
+
+  /* Classic hard pixel-art shadow + hardware bevel */
+  --fl-shadow: 4px 4px 0 var(--fl-pixel-shadow);
+  --fl-panel-bevel:
+    inset 2px 2px 0 var(--fl-bevel-hi),
+    inset -2px -2px 0 var(--fl-bevel-lo),
+    4px 4px 0 var(--fl-pixel-shadow);
+
+  color-scheme: light dark;
+  accent-color: var(--fl-accent);
+  scrollbar-color: var(--fl-scroll-thumb) var(--fl-scroll-track);
+
+  &:has(> head > meta[name='color-scheme'][content='dark']) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name='color-scheme'][content='light']) {
+    color-scheme: light;
+  }
+}
+
+@media (pointer: coarse) {
+  :root {
+    --fl-target-size: 44px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(4.75rem + env(safe-area-inset-top, 0px));
+  scroll-padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+  @media (prefers-reduced-motion: reduce) {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: var(--fl-font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: var(--fl-bg);
+  color: var(--fl-text);
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+}
+
+img,
+video {
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+:where(a, code) {
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--fl-font-display);
+  line-height: 1.2;
+  margin-block: 0;
+  letter-spacing: 0.01em;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  margin-block: 0;
+  text-wrap: pretty;
+}
+
+li {
+  text-wrap: pretty;
+}
+
+:where(button, select, textarea, input:not([type='checkbox'], [type='radio']), [role='button']) {
+  min-block-size: var(--fl-target-size);
+  min-inline-size: var(--fl-target-size);
+}
+
+a {
+  color: var(--fl-accent);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--fl-accent-hover);
+}
+
+/* Crisp pixel art sprites */
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* High-contrast pixel focus outline */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--fl-accent);
+  outline-offset: 2px;
+}
+
+/* Visually hidden utility */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 9999;
+  padding: 0.65rem 1.1rem;
+  font-family: var(--fl-font-display);
+  background: var(--fl-accent);
+  color: var(--fl-accent-fg);
+  border: 2px solid #110329;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 3px 3px 0 #110329;
+}
+
+/* Native <dialog> — Farlands hardware window frame */
+dialog:modal {
+  overscroll-behavior: contain;
+  color: var(--fl-text);
+  background: var(--fl-surface);
+  border: 2px solid var(--fl-border);
+  border-radius: var(--fl-radius-lg);
+  box-shadow:
+    inset 2px 2px 0 var(--fl-bevel-hi),
+    inset -2px -2px 0 var(--fl-bevel-lo),
+    6px 6px 0 #110329;
+  padding: 0;
+  max-inline-size: min(94dvw, 820px);
+  max-block-size: min(88dvh, 760px);
+  margin: auto;
+}
+
+dialog::backdrop {
+  background: rgba(10, 8, 28, 0.78);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Shared form controls — recessed terminal inputs */
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+.fl-input,
+.fl-select,
+.fl-textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.8rem;
+  font-size: max(1rem, 0.95rem);
+  color: var(--fl-text);
+  background: var(--fl-surface-elevated);
+  border: 2px solid var(--fl-border);
+  border-radius: var(--fl-radius-sm);
+  box-shadow: inset 2px 2px 0 var(--fl-bevel-lo);
+  transition: border-color 0.14s ease;
+}
+
+.fl-input:focus,
+.fl-select:focus,
+.fl-textarea:focus {
+  border-color: var(--fl-accent);
+}
+
+.fl-input:user-invalid,
+.fl-select:user-invalid {
+  border-color: var(--fl-danger);
+}
+
+/* Tactile pixel-art console buttons */
+.fl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.5rem 1.05rem;
+  font-family: var(--fl-font-display);
+  border-radius: var(--fl-radius-sm);
+  border: 2px solid #110329;
+  font-weight: 600;
+  font-size: 0.98rem;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow:
+    inset 2px 2px 0 rgba(255, 255, 255, 0.28),
+    inset -2px -2px 0 rgba(17, 3, 41, 0.28),
+    2px 2px 0 #110329;
+  transition: transform 0.08s steps(2), background-color 0.12s ease, box-shadow 0.08s steps(2);
+}
+
+.fl-btn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.fl-btn:not(:disabled):active {
+  transform: translate(2px, 2px);
+  box-shadow:
+    inset 2px 2px 0 rgba(17, 3, 41, 0.25),
+    0 0 0 #110329;
+}
+
+.fl-btn-primary {
+  background: var(--fl-accent);
+  color: var(--fl-accent-fg);
+}
+
+.fl-btn-primary:not(:disabled):hover {
+  background: var(--fl-accent-hover);
+}
+
+.fl-btn-secondary {
+  background: var(--fl-violet);
+  color: #ffffff;
+}
+
+.fl-btn-secondary:not(:disabled):hover {
+  filter: brightness(1.08);
+}
+
+.fl-btn-ghost {
+  background: var(--fl-surface-elevated);
+  color: var(--fl-text);
+  border-color: var(--fl-border);
+}
+
+.fl-btn-ghost:not(:disabled):hover {
+  background: var(--fl-accent-soft);
+  color: var(--fl-text);
+}
+
+.fl-btn-danger {
+  background: var(--fl-surface-elevated);
+  color: var(--fl-danger);
+  border-color: var(--fl-danger);
+}
+
+.fl-btn-danger:not(:disabled):hover {
+  background: var(--fl-danger);
+  color: #ffffff;
+}
+
+.fl-btn-sm {
+  min-height: 36px;
+  padding: 0.32rem 0.78rem;
+  font-family: var(--fl-font-body);
+  font-weight: 700;
+  font-size: 0.84rem;
+  letter-spacing: 0.01em;
+}
+
+/* Farlands hardware panel card */
+.fl-card {
+  background: var(--fl-surface);
+  border: 2px solid var(--fl-border);
+  border-radius: var(--fl-radius-md);
+  box-shadow: var(--fl-panel-bevel);
+}
+
+.fl-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.18rem 0.55rem;
+  font-family: var(--fl-font-body);
+  border-radius: var(--fl-radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: var(--fl-accent-soft);
+  color: var(--fl-accent);
+  border: 1.5px solid var(--fl-accent);
+}
+
+.fl-badge-violet {
+  background: var(--fl-violet-soft);
+  color: var(--fl-violet);
+  border-color: var(--fl-violet);
+}
+
+.fl-container {
+  inline-size: 100%;
+  max-inline-size: 1280px;
+  margin-inline: auto;
+  padding-inline-start: max(clamp(0.85rem, 3vw, 2rem), env(safe-area-inset-left, 0px));
+  padding-inline-end: max(clamp(0.85rem, 3vw, 2rem), env(safe-area-inset-right, 0px));
+}
+
+.fl-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.fl-field label {
+  font-family: var(--fl-font-body);
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--fl-text);
+}
+
+.fl-hint {
+  font-size: 0.82rem;
+  color: var(--fl-text-muted);
+}
+
+/* Legacy scrollbar fallback when scrollbar-color is unsupported */
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--fl-scroll-track);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--fl-scroll-thumb);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

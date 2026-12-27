@@ -1,0 +1,1427 @@
+{
+  "version": "1.3.0",
+  "npcs": [
+    {
+      "index": 0,
+      "internalName": "Layla",
+      "name": "Layla",
+      "likes": [
+        37,
+        48,
+        50,
+        52,
+        79,
+        71,
+        328,
+        315,
+        303,
+        312
+      ],
+      "portrait": "game/npcs/layla.png"
+    },
+    {
+      "index": 1,
+      "internalName": "Siona",
+      "name": "Siona",
+      "likes": [
+        300,
+        302,
+        303,
+        305,
+        307,
+        308,
+        313,
+        315,
+        317,
+        312
+      ],
+      "portrait": "game/npcs/siona.png"
+    },
+    {
+      "index": 2,
+      "internalName": "Zoe",
+      "name": "Zoe",
+      "likes": [
+        19,
+        42,
+        41,
+        43,
+        131,
+        48,
+        50,
+        144,
+        151,
+        312
+      ],
+      "portrait": "game/npcs/zoe.png"
+    },
+    {
+      "index": 3,
+      "internalName": "TeRigh",
+      "name": "Te'Righ",
+      "likes": [
+        70,
+        60,
+        77,
+        85,
+        100,
+        111,
+        313,
+        318,
+        325,
+        312
+      ],
+      "portrait": "game/npcs/terigh.png"
+    },
+    {
+      "index": 4,
+      "internalName": "Alisha",
+      "name": "Alisha",
+      "likes": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        142,
+        141,
+        303,
+        307,
+        312
+      ],
+      "portrait": "game/npcs/alisha.png"
+    },
+    {
+      "index": 5,
+      "internalName": "Elliot",
+      "name": "Elliot",
+      "likes": [
+        162,
+        160,
+        158,
+        153,
+        148,
+        147,
+        145,
+        302,
+        313,
+        312
+      ],
+      "portrait": "game/npcs/elliot.png"
+    },
+    {
+      "index": 6,
+      "internalName": "Eddy",
+      "name": "Eddy",
+      "likes": [
+        87,
+        88,
+        90,
+        98,
+        104,
+        105,
+        107,
+        112,
+        114,
+        312
+      ],
+      "portrait": "game/npcs/eddy.png"
+    },
+    {
+      "index": 7,
+      "internalName": "Spike",
+      "name": "Spike",
+      "likes": [
+        87,
+        88,
+        92,
+        93,
+        101,
+        104,
+        105,
+        107,
+        114,
+        312
+      ],
+      "portrait": "game/npcs/spike.png"
+    }
+  ],
+  "arca": {
+    "resources": [
+      10,
+      124,
+      14,
+      118,
+      9,
+      126,
+      122,
+      119,
+      123,
+      120,
+      210,
+      208,
+      8,
+      209,
+      125,
+      116,
+      121,
+      207,
+      7,
+      117
+    ],
+    "vegetables": [
+      190,
+      192,
+      196,
+      200,
+      16,
+      198,
+      178,
+      176,
+      180,
+      186,
+      30,
+      184,
+      188,
+      174,
+      27,
+      166,
+      170,
+      164,
+      168,
+      172,
+      29
+    ],
+    "minerals": [
+      34,
+      38,
+      35,
+      12,
+      49,
+      53,
+      131,
+      54,
+      37,
+      36,
+      33,
+      41,
+      55,
+      40,
+      38,
+      48,
+      47,
+      45,
+      44,
+      52,
+      51,
+      50,
+      18,
+      19,
+      42,
+      46
+    ],
+    "artifacts": [
+      143,
+      144,
+      145,
+      154,
+      160,
+      151,
+      138,
+      147,
+      152,
+      155,
+      156,
+      139,
+      140,
+      141,
+      142
+    ],
+    "insects": [
+      102,
+      104,
+      111,
+      105,
+      107,
+      88,
+      101,
+      100,
+      99,
+      115,
+      86,
+      106,
+      97,
+      114,
+      113,
+      112,
+      89,
+      92,
+      95,
+      94,
+      93,
+      90,
+      103,
+      87,
+      110,
+      108,
+      91,
+      96
+    ],
+    "fish": [
+      57,
+      61,
+      62,
+      80,
+      74,
+      68,
+      76,
+      82,
+      83,
+      60,
+      72,
+      63,
+      64,
+      65,
+      69,
+      75,
+      84,
+      79,
+      85,
+      67,
+      56,
+      58,
+      59,
+      66,
+      73,
+      81,
+      77,
+      78,
+      71,
+      70
+    ]
+  },
+  "robeets": [
+    {
+      "id": 1,
+      "type": 0,
+      "colorName": "Cian",
+      "colorHex": "#2cd4c4",
+      "description": "Por haber regado 50 cultivos.",
+      "icon": "game/robeets/robeet_0.png",
+      "colorNameEn": "Cyan",
+      "descriptionEn": "For having watered 50 crops."
+    },
+    {
+      "id": 2,
+      "type": 0,
+      "colorName": "Cian",
+      "colorHex": "#2cd4c4",
+      "description": "Por haber regado 100 cultivos.",
+      "icon": "game/robeets/robeet_0.png",
+      "colorNameEn": "Cyan",
+      "descriptionEn": "For having watered 100 crops."
+    },
+    {
+      "id": 3,
+      "type": 0,
+      "colorName": "Cian",
+      "colorHex": "#2cd4c4",
+      "description": "Por haber regado 1.000 cultivos.",
+      "icon": "game/robeets/robeet_0.png",
+      "colorNameEn": "Cyan",
+      "descriptionEn": "For having watered 1,000 crops."
+    },
+    {
+      "id": 4,
+      "type": 0,
+      "colorName": "Cian",
+      "colorHex": "#2cd4c4",
+      "description": "Por haber regado 2.000 cultivos.",
+      "icon": "game/robeets/robeet_0.png",
+      "colorNameEn": "Cyan",
+      "descriptionEn": "For having watered 2,000 crops."
+    },
+    {
+      "id": 5,
+      "type": 0,
+      "colorName": "Cian",
+      "colorHex": "#2cd4c4",
+      "description": "Por haber regado 3.000 cultivos.",
+      "icon": "game/robeets/robeet_0.png",
+      "colorNameEn": "Cyan",
+      "descriptionEn": "For having watered 3,000 crops."
+    },
+    {
+      "id": 6,
+      "type": 0,
+      "colorName": "Cian",
+      "colorHex": "#2cd4c4",
+      "description": "Por haber regado un cultivo de cada.",
+      "icon": "game/robeets/robeet_0.png",
+      "colorNameEn": "Cyan",
+      "descriptionEn": "For having watered one of each crops."
+    },
+    {
+      "id": 7,
+      "type": 0,
+      "colorName": "Cian",
+      "colorHex": "#2cd4c4",
+      "description": "Por haber dejado que un cultivo se marchitara.",
+      "icon": "game/robeets/robeet_0.png",
+      "colorNameEn": "Cyan",
+      "descriptionEn": "For having allowed a crop to wither."
+    },
+    {
+      "id": 8,
+      "type": 0,
+      "colorName": "Cian",
+      "colorHex": "#2cd4c4",
+      "description": "Por haber mejorado la regadera al máximo.",
+      "icon": "game/robeets/robeet_0.png",
+      "colorNameEn": "Cyan",
+      "descriptionEn": "For having improved the shower to the maximum."
+    },
+    {
+      "id": 9,
+      "type": 1,
+      "colorName": "Amarillo",
+      "colorHex": "#f4d35e",
+      "description": "Por haber recogido 50 cultivos.",
+      "icon": "game/robeets/robeet_1.png",
+      "colorNameEn": "Yellow",
+      "descriptionEn": "For having collected 50 crops."
+    },
+    {
+      "id": 10,
+      "type": 1,
+      "colorName": "Amarillo",
+      "colorHex": "#f4d35e",
+      "description": "Por haber recogido 100 cultivos.",
+      "icon": "game/robeets/robeet_1.png",
+      "colorNameEn": "Yellow",
+      "descriptionEn": "For having collected 100 crops."
+    },
+    {
+      "id": 11,
+      "type": 1,
+      "colorName": "Amarillo",
+      "colorHex": "#f4d35e",
+      "description": "Por haber recogido 1.000 cultivos.",
+      "icon": "game/robeets/robeet_1.png",
+      "colorNameEn": "Yellow",
+      "descriptionEn": "For having collected 1,000 crops."
+    },
+    {
+      "id": 12,
+      "type": 1,
+      "colorName": "Amarillo",
+      "colorHex": "#f4d35e",
+      "description": "Por haber recogido 2.000 cultivos.",
+      "icon": "game/robeets/robeet_1.png",
+      "colorNameEn": "Yellow",
+      "descriptionEn": "For having collected 2,000 crops."
+    },
+    {
+      "id": 13,
+      "type": 1,
+      "colorName": "Amarillo",
+      "colorHex": "#f4d35e",
+      "description": "Por haber recogido 3.000 cultivos.",
+      "icon": "game/robeets/robeet_1.png",
+      "colorNameEn": "Yellow",
+      "descriptionEn": "For having collected 3,000 crops."
+    },
+    {
+      "id": 14,
+      "type": 1,
+      "colorName": "Amarillo",
+      "colorHex": "#f4d35e",
+      "description": "Por haber recogido un cultivo de cada.",
+      "icon": "game/robeets/robeet_1.png",
+      "colorNameEn": "Yellow",
+      "descriptionEn": "For having collected one crop of each."
+    },
+    {
+      "id": 15,
+      "type": 1,
+      "colorName": "Amarillo",
+      "colorHex": "#f4d35e",
+      "description": "Por haber conseguido 10.000 créditos vendiendo cultivos.",
+      "icon": "game/robeets/robeet_1.png",
+      "colorNameEn": "Yellow",
+      "descriptionEn": "For having obtained 10,000 credits selling crops."
+    },
+    {
+      "id": 16,
+      "type": 1,
+      "colorName": "Amarillo",
+      "colorHex": "#f4d35e",
+      "description": "Por haber mejorado la hoz al máximo.",
+      "icon": "game/robeets/robeet_1.png",
+      "colorNameEn": "Yellow",
+      "descriptionEn": "For having improved the sickle to the maximum."
+    },
+    {
+      "id": 17,
+      "type": 2,
+      "colorName": "Rojo",
+      "colorHex": "#e65f5c",
+      "description": "Por haber obtenido 10 frutas de Caracol.",
+      "icon": "game/robeets/robeet_2.png",
+      "colorNameEn": "Red",
+      "descriptionEn": "For having obtained 10 Snail fruits."
+    },
+    {
+      "id": 18,
+      "type": 2,
+      "colorName": "Rojo",
+      "colorHex": "#e65f5c",
+      "description": "Por haber obtenido 50 frutas de Caracol.",
+      "icon": "game/robeets/robeet_2.png",
+      "colorNameEn": "Red",
+      "descriptionEn": "For having obtained 50 Snail fruits."
+    },
+    {
+      "id": 19,
+      "type": 2,
+      "colorName": "Rojo",
+      "colorHex": "#e65f5c",
+      "description": "Por haber obtenido 10 lanas de Conejo.",
+      "icon": "game/robeets/robeet_2.png",
+      "colorNameEn": "Red",
+      "descriptionEn": "For having obtained 10 Rabbit wool."
+    },
+    {
+      "id": 20,
+      "type": 2,
+      "colorName": "Rojo",
+      "colorHex": "#e65f5c",
+      "description": "Por haber obtenido 50 lanas de Conejo.",
+      "icon": "game/robeets/robeet_2.png",
+      "colorNameEn": "Red",
+      "descriptionEn": "For having obtained 50 Rabbit wool."
+    },
+    {
+      "id": 21,
+      "type": 2,
+      "colorName": "Rojo",
+      "colorHex": "#e65f5c",
+      "description": "Por haber obtenido 10 huevos de Squicken.",
+      "icon": "game/robeets/robeet_2.png",
+      "colorNameEn": "Red",
+      "descriptionEn": "For having obtained 10 Squicken eggs."
+    },
+    {
+      "id": 22,
+      "type": 2,
+      "colorName": "Rojo",
+      "colorHex": "#e65f5c",
+      "description": "Por haber obtenido 50 huevos de Squicken.",
+      "icon": "game/robeets/robeet_2.png",
+      "colorNameEn": "Red",
+      "descriptionEn": "For having obtained 50 Squicken eggs."
+    },
+    {
+      "id": 23,
+      "type": 2,
+      "colorName": "Rojo",
+      "colorHex": "#e65f5c",
+      "description": "Por haber obtenido 1 recurso de cada animal.",
+      "icon": "game/robeets/robeet_2.png",
+      "colorNameEn": "Red",
+      "descriptionEn": "For having obtained 1 resource from each animal."
+    },
+    {
+      "id": 24,
+      "type": 2,
+      "colorName": "Rojo",
+      "colorHex": "#e65f5c",
+      "description": "Por haber obtenido 25 recursos de cada animal.",
+      "icon": "game/robeets/robeet_2.png",
+      "colorNameEn": "Red",
+      "descriptionEn": "For having obtained 25 resources from each animal."
+    },
+    {
+      "id": 25,
+      "type": 3,
+      "colorName": "Azul oscuro",
+      "colorHex": "#4a6fe3",
+      "description": "Por haber pescado 1 pez.",
+      "icon": "game/robeets/robeet_3.png",
+      "colorNameEn": "Dark Blue",
+      "descriptionEn": "For having caught 1 fish."
+    },
+    {
+      "id": 26,
+      "type": 3,
+      "colorName": "Azul oscuro",
+      "colorHex": "#4a6fe3",
+      "description": "Por haber pescado 10 peces.",
+      "icon": "game/robeets/robeet_3.png",
+      "colorNameEn": "Dark Blue",
+      "descriptionEn": "For having caught 10 fish."
+    },
+    {
+      "id": 27,
+      "type": 3,
+      "colorName": "Azul oscuro",
+      "colorHex": "#4a6fe3",
+      "description": "Por haber pescado 50 peces.",
+      "icon": "game/robeets/robeet_3.png",
+      "colorNameEn": "Dark Blue",
+      "descriptionEn": "For having caught 50 fish."
+    },
+    {
+      "id": 28,
+      "type": 3,
+      "colorName": "Azul oscuro",
+      "colorHex": "#4a6fe3",
+      "description": "Por haber pescado 100 peces.",
+      "icon": "game/robeets/robeet_3.png",
+      "colorNameEn": "Dark Blue",
+      "descriptionEn": "For having caught 100 fish."
+    },
+    {
+      "id": 29,
+      "type": 3,
+      "colorName": "Azul oscuro",
+      "colorHex": "#4a6fe3",
+      "description": "Por haber usado por primera vez la caña intermedia.",
+      "icon": "game/robeets/robeet_3.png",
+      "colorNameEn": "Dark Blue",
+      "descriptionEn": "For having used the intermediate rod for the first time."
+    },
+    {
+      "id": 30,
+      "type": 3,
+      "colorName": "Azul oscuro",
+      "colorHex": "#4a6fe3",
+      "description": "Por haber usado por primera vez la mejor de las cañas.",
+      "icon": "game/robeets/robeet_3.png",
+      "colorNameEn": "Dark Blue",
+      "descriptionEn": "For having used the best of the rods for the first time."
+    },
+    {
+      "id": 31,
+      "type": 3,
+      "colorName": "Azul oscuro",
+      "colorHex": "#4a6fe3",
+      "description": "Por haber fallado 10 veces pescando.",
+      "icon": "game/robeets/robeet_3.png",
+      "colorNameEn": "Dark Blue",
+      "descriptionEn": "For having failed fishing 10 times."
+    },
+    {
+      "id": 32,
+      "type": 3,
+      "colorName": "Azul oscuro",
+      "colorHex": "#4a6fe3",
+      "description": "Por haber pescado todos los peces.",
+      "icon": "game/robeets/robeet_3.png",
+      "colorNameEn": "Dark Blue",
+      "descriptionEn": "For having caught all the fish."
+    },
+    {
+      "id": 33,
+      "type": 4,
+      "colorName": "Naranja",
+      "colorHex": "#f59342",
+      "description": "Por haber capturado 1 insecto.",
+      "icon": "game/robeets/robeet_4.png",
+      "colorNameEn": "Orange",
+      "descriptionEn": "For having captured 1 insect."
+    },
+    {
+      "id": 34,
+      "type": 4,
+      "colorName": "Naranja",
+      "colorHex": "#f59342",
+      "description": "Por haber capturado 10 insectos.",
+      "icon": "game/robeets/robeet_4.png",
+      "colorNameEn": "Orange",
+      "descriptionEn": "For having captured 10 insects."
+    },
+    {
+      "id": 35,
+      "type": 4,
+      "colorName": "Naranja",
+      "colorHex": "#f59342",
+      "description": "Por haber capturado 50 insectos.",
+      "icon": "game/robeets/robeet_4.png",
+      "colorNameEn": "Orange",
+      "descriptionEn": "For having captured 50 insects."
+    },
+    {
+      "id": 36,
+      "type": 4,
+      "colorName": "Naranja",
+      "colorHex": "#f59342",
+      "description": "Por haber capturado 100 insectos.",
+      "icon": "game/robeets/robeet_4.png",
+      "colorNameEn": "Orange",
+      "descriptionEn": "For having captured 100 insects."
+    },
+    {
+      "id": 37,
+      "type": 4,
+      "colorName": "Naranja",
+      "colorHex": "#f59342",
+      "description": "Por haber usado por primera vez la red intermedia.",
+      "icon": "game/robeets/robeet_4.png",
+      "colorNameEn": "Orange",
+      "descriptionEn": "For having used the intermediate net for the first time."
+    },
+    {
+      "id": 38,
+      "type": 4,
+      "colorName": "Naranja",
+      "colorHex": "#f59342",
+      "description": "Por haber usado por primera vez la mejor de las redes.",
+      "icon": "game/robeets/robeet_4.png",
+      "colorNameEn": "Orange",
+      "descriptionEn": "For having used the best of net for the first time."
+    },
+    {
+      "id": 39,
+      "type": 4,
+      "colorName": "Naranja",
+      "colorHex": "#f59342",
+      "description": "Por haber capturado todos los insectos.",
+      "icon": "game/robeets/robeet_4.png",
+      "colorNameEn": "Orange",
+      "descriptionEn": "For having captured all the insects."
+    },
+    {
+      "id": 40,
+      "type": 4,
+      "colorName": "Naranja",
+      "colorHex": "#f59342",
+      "description": "Por haber fallado una captura 10 veces.",
+      "icon": "game/robeets/robeet_4.png",
+      "colorNameEn": "Orange",
+      "descriptionEn": "For having missed a catch 10 times."
+    },
+    {
+      "id": 41,
+      "type": 5,
+      "colorName": "Verde",
+      "colorHex": "#4cc97a",
+      "description": "Por haber roto 1 rama.",
+      "icon": "game/robeets/robeet_5.png",
+      "colorNameEn": "Green",
+      "descriptionEn": "For having broken 1 branch."
+    },
+    {
+      "id": 42,
+      "type": 5,
+      "colorName": "Verde",
+      "colorHex": "#4cc97a",
+      "description": "Por haber roto 50 ramas.",
+      "icon": "game/robeets/robeet_5.png",
+      "colorNameEn": "Green",
+      "descriptionEn": "For having broken 50 branches."
+    },
+    {
+      "id": 43,
+      "type": 5,
+      "colorName": "Verde",
+      "colorHex": "#4cc97a",
+      "description": "Por haber roto 100 ramas.",
+      "icon": "game/robeets/robeet_5.png",
+      "colorNameEn": "Green",
+      "descriptionEn": "For having broken 100 branches."
+    },
+    {
+      "id": 44,
+      "type": 5,
+      "colorName": "Verde",
+      "colorHex": "#4cc97a",
+      "description": "Por haber talado 1 árbol.",
+      "icon": "game/robeets/robeet_5.png",
+      "colorNameEn": "Green",
+      "descriptionEn": "For having cut down 1 tree."
+    },
+    {
+      "id": 45,
+      "type": 5,
+      "colorName": "Verde",
+      "colorHex": "#4cc97a",
+      "description": "Por haber talado 50 árboles.",
+      "icon": "game/robeets/robeet_5.png",
+      "colorNameEn": "Green",
+      "descriptionEn": "For having cut down 50 trees."
+    },
+    {
+      "id": 46,
+      "type": 5,
+      "colorName": "Verde",
+      "colorHex": "#4cc97a",
+      "description": "Por haber talado 100 árboles.",
+      "icon": "game/robeets/robeet_5.png",
+      "colorNameEn": "Green",
+      "descriptionEn": "For having cut down 100 trees."
+    },
+    {
+      "id": 47,
+      "type": 5,
+      "colorName": "Verde",
+      "colorHex": "#4cc97a",
+      "description": "Por haber mejorado la casa.",
+      "icon": "game/robeets/robeet_5.png",
+      "colorNameEn": "Green",
+      "descriptionEn": "For having improved the house."
+    },
+    {
+      "id": 48,
+      "type": 5,
+      "colorName": "Verde",
+      "colorHex": "#4cc97a",
+      "description": "Por haber mejorado el hacha al máximo.",
+      "icon": "game/robeets/robeet_5.png",
+      "colorNameEn": "Green",
+      "descriptionEn": "For having improved the ax to the maximum."
+    },
+    {
+      "id": 49,
+      "type": 6,
+      "colorName": "Negro",
+      "colorHex": "#52586b",
+      "description": "Por haber roto 1 piedra.",
+      "icon": "game/robeets/robeet_6.png",
+      "colorNameEn": "Black",
+      "descriptionEn": "For having broken 1 stone."
+    },
+    {
+      "id": 50,
+      "type": 6,
+      "colorName": "Negro",
+      "colorHex": "#52586b",
+      "description": "Por haber roto 100 piedras.",
+      "icon": "game/robeets/robeet_6.png",
+      "colorNameEn": "Black",
+      "descriptionEn": "For having broken 100 stones."
+    },
+    {
+      "id": 51,
+      "type": 6,
+      "colorName": "Negro",
+      "colorHex": "#52586b",
+      "description": "Por haber roto 250 piedras.",
+      "icon": "game/robeets/robeet_6.png",
+      "colorNameEn": "Black",
+      "descriptionEn": "For having broken 250 stones."
+    },
+    {
+      "id": 52,
+      "type": 6,
+      "colorName": "Negro",
+      "colorHex": "#52586b",
+      "description": "Por haber roto 1.000 piedras.",
+      "icon": "game/robeets/robeet_6.png",
+      "colorNameEn": "Black",
+      "descriptionEn": "For having broken 1,000 stones."
+    },
+    {
+      "id": 53,
+      "type": 6,
+      "colorName": "Negro",
+      "colorHex": "#52586b",
+      "description": "Por haber roto 2.500 piedras.",
+      "icon": "game/robeets/robeet_6.png",
+      "colorNameEn": "Black",
+      "descriptionEn": "For having broken 2,500 stones."
+    },
+    {
+      "id": 54,
+      "type": 6,
+      "colorName": "Negro",
+      "colorHex": "#52586b",
+      "description": "Por haber roto 1 roca grande.",
+      "icon": "game/robeets/robeet_6.png",
+      "colorNameEn": "Black",
+      "descriptionEn": "For having broken 1 large rock."
+    },
+    {
+      "id": 55,
+      "type": 6,
+      "colorName": "Negro",
+      "colorHex": "#52586b",
+      "description": "Por haber roto 10 rocas grandes.",
+      "icon": "game/robeets/robeet_6.png",
+      "colorNameEn": "Black",
+      "descriptionEn": "For having broken 10 large rocks."
+    },
+    {
+      "id": 56,
+      "type": 6,
+      "colorName": "Negro",
+      "colorHex": "#52586b",
+      "description": "Por haber mejorado el pico al máximo.",
+      "icon": "game/robeets/robeet_6.png",
+      "colorNameEn": "Black",
+      "descriptionEn": "For having upgraded the pickaxe to the maximum."
+    },
+    {
+      "id": 57,
+      "type": 7,
+      "colorName": "Morado",
+      "colorHex": "#a76bf2",
+      "description": "Por haber roto 1 mena de mineral.",
+      "icon": "game/robeets/robeet_7.png",
+      "colorNameEn": "Purple",
+      "descriptionEn": "For having broken 1 mineral ore."
+    },
+    {
+      "id": 58,
+      "type": 7,
+      "colorName": "Morado",
+      "colorHex": "#a76bf2",
+      "description": "Por haber roto 50 menas de mineral.",
+      "icon": "game/robeets/robeet_7.png",
+      "colorNameEn": "Purple",
+      "descriptionEn": "For having broken 50 mineral ores."
+    },
+    {
+      "id": 59,
+      "type": 7,
+      "colorName": "Morado",
+      "colorHex": "#a76bf2",
+      "description": "Por haber roto 100 menas de mineral.",
+      "icon": "game/robeets/robeet_7.png",
+      "colorNameEn": "Purple",
+      "descriptionEn": "For having broken 100 ore ores."
+    },
+    {
+      "id": 60,
+      "type": 7,
+      "colorName": "Morado",
+      "colorHex": "#a76bf2",
+      "description": "Por haber roto 1 mena de piedra preciosa.",
+      "icon": "game/robeets/robeet_7.png",
+      "colorNameEn": "Purple",
+      "descriptionEn": "For breaking 1 precious stone ore."
+    },
+    {
+      "id": 61,
+      "type": 7,
+      "colorName": "Morado",
+      "colorHex": "#a76bf2",
+      "description": "Por haber roto 100 menas de piedras preciosas.",
+      "icon": "game/robeets/robeet_7.png",
+      "colorNameEn": "Purple",
+      "descriptionEn": "For having broken 100 ores of precious stones."
+    },
+    {
+      "id": 62,
+      "type": 7,
+      "colorName": "Morado",
+      "colorHex": "#a76bf2",
+      "description": "Por haber llegado al fondo de la mina de Bohr.",
+      "icon": "game/robeets/robeet_7.png",
+      "colorNameEn": "Purple",
+      "descriptionEn": "For having reached the bottom of Bohr's mine."
+    },
+    {
+      "id": 63,
+      "type": 7,
+      "colorName": "Morado",
+      "colorHex": "#a76bf2",
+      "description": "Por haber llegado al fondo de la mina de Hafnir.",
+      "icon": "game/robeets/robeet_7.png",
+      "colorNameEn": "Purple",
+      "descriptionEn": "For having reached the bottom of the Hafnir mine."
+    },
+    {
+      "id": 64,
+      "type": 7,
+      "colorName": "Morado",
+      "colorHex": "#a76bf2",
+      "description": "Por haber llegado al fondo de la mina de Darmstad.",
+      "icon": "game/robeets/robeet_7.png",
+      "colorNameEn": "Purple",
+      "descriptionEn": "For having reached the bottom of the Darmstad mine."
+    },
+    {
+      "id": 65,
+      "type": 8,
+      "colorName": "Rosa",
+      "colorHex": "#f279b8",
+      "description": "Por haber explorado tu granja.",
+      "icon": "game/robeets/robeet_8.png",
+      "colorNameEn": "Pink",
+      "descriptionEn": "For having explored your farm."
+    },
+    {
+      "id": 66,
+      "type": 8,
+      "colorName": "Rosa",
+      "colorHex": "#f279b8",
+      "description": "Por haber explorado Bohr.",
+      "icon": "game/robeets/robeet_8.png",
+      "colorNameEn": "Pink",
+      "descriptionEn": "For having explored Bohr."
+    },
+    {
+      "id": 67,
+      "type": 8,
+      "colorName": "Rosa",
+      "colorHex": "#f279b8",
+      "description": "Por haber explorado Terbin.",
+      "icon": "game/robeets/robeet_8.png",
+      "colorNameEn": "Pink",
+      "descriptionEn": "For having explored Terbin."
+    },
+    {
+      "id": 68,
+      "type": 8,
+      "colorName": "Rosa",
+      "colorHex": "#f279b8",
+      "description": "Por haber explorado Galea.",
+      "icon": "game/robeets/robeet_8.png",
+      "colorNameEn": "Pink",
+      "descriptionEn": "For having explored Galea."
+    },
+    {
+      "id": 69,
+      "type": 8,
+      "colorName": "Rosa",
+      "colorHex": "#f279b8",
+      "description": "Por haber explorado Goddol.",
+      "icon": "game/robeets/robeet_8.png",
+      "colorNameEn": "Pink",
+      "descriptionEn": "For having explored Goddol."
+    },
+    {
+      "id": 70,
+      "type": 8,
+      "colorName": "Rosa",
+      "colorHex": "#f279b8",
+      "description": "Por haber explorado Hafnir.",
+      "icon": "game/robeets/robeet_8.png",
+      "colorNameEn": "Pink",
+      "descriptionEn": "For having explored Hafnir."
+    },
+    {
+      "id": 71,
+      "type": 8,
+      "colorName": "Rosa",
+      "colorHex": "#f279b8",
+      "description": "Por haber explorado Darmstad.",
+      "icon": "game/robeets/robeet_8.png",
+      "colorNameEn": "Pink",
+      "descriptionEn": "For having explored Darmstad."
+    },
+    {
+      "id": 72,
+      "type": 8,
+      "colorName": "Rosa",
+      "colorHex": "#f279b8",
+      "description": "Por haber explorado Vanadian.",
+      "icon": "game/robeets/robeet_8.png",
+      "colorNameEn": "Pink",
+      "descriptionEn": "For having explored Vanadian."
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "name": "Bienvenido a Farlands",
+      "description": "Compra tu propio planeta",
+      "hidden": false,
+      "nameEn": "Welcome to Farlands",
+      "descriptionEn": "Buy your own planet"
+    },
+    {
+      "id": 2,
+      "name": "Mecánico Espacial",
+      "description": "Arregla el droide",
+      "hidden": false,
+      "nameEn": "Space Mechanic",
+      "descriptionEn": "Fix the droid"
+    },
+    {
+      "id": 3,
+      "name": "¿Qué pasó?",
+      "description": "Desmayarse por primera vez",
+      "hidden": true,
+      "nameEn": "What happened?",
+      "descriptionEn": "Faint for the first time"
+    },
+    {
+      "id": 4,
+      "name": "Millonario",
+      "description": "Consigue un millón de créditos",
+      "hidden": false,
+      "nameEn": "Millionaire",
+      "descriptionEn": "Get one million credits"
+    },
+    {
+      "id": 5,
+      "name": "Un ajuste o dos",
+      "description": "Mejora tu nave una vez",
+      "hidden": false,
+      "nameEn": "A tweak or two",
+      "descriptionEn": "Upgrade your ship once"
+    },
+    {
+      "id": 6,
+      "name": "Supernave",
+      "description": "Mejora tu nave al máximo",
+      "hidden": false,
+      "nameEn": "Super-Ship",
+      "descriptionEn": "Upgrade your ship to the max"
+    },
+    {
+      "id": 7,
+      "name": "Totalmente equipado",
+      "description": "Coge la red y la caña de pescar.",
+      "hidden": false,
+      "nameEn": "Fully equipped",
+      "descriptionEn": "Get the net and the fishing rod"
+    },
+    {
+      "id": 8,
+      "name": "Cazador de Bichos",
+      "description": "Atrapa 100 insectos",
+      "hidden": false,
+      "nameEn": "Bug hunter",
+      "descriptionEn": "Catch 100 insects"
+    },
+    {
+      "id": 9,
+      "name": "Coleccionista de insectos",
+      "description": "Atrapa todos los insectos",
+      "hidden": false,
+      "nameEn": "Insect collector",
+      "descriptionEn": "Catch every insect"
+    },
+    {
+      "id": 10,
+      "name": "Pescador",
+      "description": "Captura 100 peces",
+      "hidden": false,
+      "nameEn": "Fisherman",
+      "descriptionEn": "Catch 100 fish"
+    },
+    {
+      "id": 11,
+      "name": "Coleccionista de peces",
+      "description": "Pesca todos los peces",
+      "hidden": false,
+      "nameEn": "Fish collector",
+      "descriptionEn": "Catch every fish"
+    },
+    {
+      "id": 12,
+      "name": "¡Monstruo!",
+      "description": "Pon un ser vivo en la máquina de combustible.",
+      "hidden": true,
+      "nameEn": "Monster!",
+      "descriptionEn": "Put a living creature in the fuel machine"
+    },
+    {
+      "id": 13,
+      "name": "Agricultor nato",
+      "description": "Cultiva cada verdura",
+      "hidden": false,
+      "nameEn": "Natural born farmer",
+      "descriptionEn": "Grow every vegetable"
+    },
+    {
+      "id": 14,
+      "name": "Ganadero especializado",
+      "description": "Construye un granero de cada tipo.",
+      "hidden": false,
+      "nameEn": "Specialized livestock farmer",
+      "descriptionEn": "Build a barn of each type"
+    },
+    {
+      "id": 15,
+      "name": "tu propia mansión",
+      "description": "Mejora tu casa al máximo",
+      "hidden": false,
+      "nameEn": "Your own mansion",
+      "descriptionEn": "Upgrade your house to the maximum"
+    },
+    {
+      "id": 16,
+      "name": "Cocinero",
+      "description": "Cocina cada plato",
+      "hidden": false,
+      "nameEn": "Chef",
+      "descriptionEn": "Cook every dish"
+    },
+    {
+      "id": 17,
+      "name": "artesano profesional",
+      "description": "Desbloquea todos los chips de memoria",
+      "hidden": false,
+      "nameEn": "Professional crafter",
+      "descriptionEn": "Unlock every memory chip"
+    },
+    {
+      "id": 18,
+      "name": "turista experimentado",
+      "description": "Visita cada planeta",
+      "hidden": false,
+      "nameEn": "Experienced tourist",
+      "descriptionEn": "Visit every planet"
+    },
+    {
+      "id": 19,
+      "name": "Minero aficionado",
+      "description": "Llega al fondo de la mina de Bohr.",
+      "hidden": true,
+      "nameEn": "Amateur miner",
+      "descriptionEn": "Reach the bottom of Bohr's mine"
+    },
+    {
+      "id": 20,
+      "name": "Minero Experimentado",
+      "description": "Llega al fondo de la mina Hafnir.",
+      "hidden": true,
+      "nameEn": "Experienced miner",
+      "descriptionEn": "Reach the bottom of Hafnir Mine"
+    },
+    {
+      "id": 21,
+      "name": "El minero definitivo",
+      "description": "Accede a la mina de Darmstad.",
+      "hidden": true,
+      "nameEn": "The ultimate miner",
+      "descriptionEn": "Enter the Darmstad mine."
+    },
+    {
+      "id": 22,
+      "name": "Conocidos",
+      "description": "Mejora a un candidato al nivel de amistad 1",
+      "hidden": false,
+      "nameEn": "Acquaintances",
+      "descriptionEn": "Upgrade a candidate to friendship level 1"
+    },
+    {
+      "id": 23,
+      "name": "Amigos",
+      "description": "Mejora a un candidato al nivel de amistad 2",
+      "hidden": false,
+      "nameEn": "Friends",
+      "descriptionEn": "Upgrade a candidate to friendship level 2"
+    },
+    {
+      "id": 24,
+      "name": "Buenos Amigos",
+      "description": "Mejora a un candidato al nivel de amistad 3",
+      "hidden": false,
+      "nameEn": "Good friends",
+      "descriptionEn": "Upgrade a candidate to friendship level 3"
+    },
+    {
+      "id": 25,
+      "name": "amigos especiales",
+      "description": "Mejora a un candidato al nivel de amistad 4",
+      "hidden": false,
+      "nameEn": "Special friends",
+      "descriptionEn": "Upgrade a candidate to friendship level 4"
+    },
+    {
+      "id": 26,
+      "name": "¿Más que solo amistad?",
+      "description": "Mejora a un candidato al nivel de amistad 5",
+      "hidden": false,
+      "nameEn": "More than just friendship?",
+      "descriptionEn": "Upgrade a candidate to friendship level 5"
+    },
+    {
+      "id": 27,
+      "name": "Recién Casados",
+      "description": "Cásate",
+      "hidden": false,
+      "nameEn": "Newlyweds",
+      "descriptionEn": "Get married"
+    },
+    {
+      "id": 28,
+      "name": "Ligón",
+      "description": "Mejora a todos los candidatos al nivel máximo de amistad.",
+      "hidden": false,
+      "nameEn": "Pickup Artist",
+      "descriptionEn": "Upgrade all candidates to maximum friendship level"
+    },
+    {
+      "id": 29,
+      "name": "Maestro del agua",
+      "description": "Consigue cada Robeet azul claro",
+      "hidden": true,
+      "nameEn": "Water master",
+      "descriptionEn": "Get every light blue Robeet"
+    },
+    {
+      "id": 30,
+      "name": "Maestro Granjero",
+      "description": "Consigue cada Robeet amarillo",
+      "hidden": true,
+      "nameEn": "Master farmer",
+      "descriptionEn": "Get every yellow Robeet"
+    },
+    {
+      "id": 31,
+      "name": "Maestro Pastor",
+      "description": "Consigue cada Robeet rojo",
+      "hidden": true,
+      "nameEn": "Master herdsman",
+      "descriptionEn": "Get every red Robeet"
+    },
+    {
+      "id": 32,
+      "name": "Maestro Pescador",
+      "description": "Consigue cada Robeet azul",
+      "hidden": true,
+      "nameEn": "Master fisherman",
+      "descriptionEn": "Get every blue Robeet"
+    },
+    {
+      "id": 33,
+      "name": "Maestro cazador de bichos",
+      "description": "Consigue cada Robeet naranja",
+      "hidden": true,
+      "nameEn": "Master bug hunter",
+      "descriptionEn": "Get every orange Robeet"
+    },
+    {
+      "id": 34,
+      "name": "Maestro Leñador",
+      "description": "Consigue cada Robeet verde",
+      "hidden": true,
+      "nameEn": "Master lumberjack",
+      "descriptionEn": "Get every green Robeet"
+    },
+    {
+      "id": 35,
+      "name": "Maestro Cantero",
+      "description": "Consigue cada Robeet negro",
+      "hidden": true,
+      "nameEn": "Master stonemason",
+      "descriptionEn": "Get every black Robeet"
+    },
+    {
+      "id": 36,
+      "name": "Maestro Minero",
+      "description": "Consigue cada Robeet morado",
+      "hidden": true,
+      "nameEn": "Master miner",
+      "descriptionEn": "Get every purple Robeet"
+    },
+    {
+      "id": 37,
+      "name": "Maestro Explorador",
+      "description": "Consigue cada Robeet rosa",
+      "hidden": true,
+      "nameEn": "Master explorer",
+      "descriptionEn": "Get every pink Robeet"
+    },
+    {
+      "id": 38,
+      "name": "Maestro de Maestros",
+      "description": "Consigue cada Robeet",
+      "hidden": true,
+      "nameEn": "Master of masters",
+      "descriptionEn": "Get every Robeet"
+    },
+    {
+      "id": 39,
+      "name": "10 %",
+      "description": "Alcanza el 10% en el Arca",
+      "hidden": false,
+      "nameEn": "10 %",
+      "descriptionEn": "Reach 10% on the Ark"
+    },
+    {
+      "id": 40,
+      "name": "20 %",
+      "description": "Alcanza el 20% en el Arca",
+      "hidden": false,
+      "nameEn": "20 %",
+      "descriptionEn": "Reach 20% on the Ark"
+    },
+    {
+      "id": 41,
+      "name": "30 %",
+      "description": "Alcanza el 30% en el Arca",
+      "hidden": false,
+      "nameEn": "30 %",
+      "descriptionEn": "Reach 30% in the Ark"
+    },
+    {
+      "id": 42,
+      "name": "40 %",
+      "description": "Llega al 40% en el Arca.",
+      "hidden": false,
+      "nameEn": "40 %",
+      "descriptionEn": "Reach 40% in the Ark"
+    },
+    {
+      "id": 43,
+      "name": "50 %",
+      "description": "Llega al 50% en el Arca",
+      "hidden": false,
+      "nameEn": "50 %",
+      "descriptionEn": "Reach 50% in the Ark"
+    },
+    {
+      "id": 44,
+      "name": "60 %",
+      "description": "Llega al 60% en el Arca.",
+      "hidden": false,
+      "nameEn": "60 %",
+      "descriptionEn": "Reach 60% in the Ark"
+    },
+    {
+      "id": 45,
+      "name": "70 %",
+      "description": "Llega al 70% en el Arca.",
+      "hidden": false,
+      "nameEn": "70 %",
+      "descriptionEn": "Reach 70% in the Ark"
+    },
+    {
+      "id": 46,
+      "name": "Salvador de SR755",
+      "description": "Completa la historia",
+      "hidden": true,
+      "nameEn": "SR755 Savior",
+      "descriptionEn": "Complete the story"
+    },
+    {
+      "id": 47,
+      "name": "80 %",
+      "description": "Llega al 80% en el Arca.",
+      "hidden": false,
+      "nameEn": "80 %",
+      "descriptionEn": "Reach 80% in the Ark"
+    },
+    {
+      "id": 48,
+      "name": "90 %",
+      "description": "Llega al 90% en el Arca.",
+      "hidden": false,
+      "nameEn": "90 %",
+      "descriptionEn": "Reach 90% in the Ark"
+    },
+    {
+      "id": 49,
+      "name": "Completista",
+      "description": "Completa el Arca",
+      "hidden": false,
+      "nameEn": "Completionist",
+      "descriptionEn": "Complete the Ark"
+    },
+    {
+      "id": 50,
+      "name": "???",
+      "description": "Resuelve el misterio de la pirámide.",
+      "hidden": true,
+      "nameEn": "???",
+      "descriptionEn": "Solve the mystery of the pyramid"
+    }
+  ]
+}

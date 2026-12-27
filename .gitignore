@@ -1,1 +1,22 @@
+# Angular / Node
+/dist
+/tmp
+/out-tsc
+/bazel-out
+/node_modules
+/.angular/cache
+npm-debug.log
+yarn-error.log
+
+# IDEs & OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Local game saves & spreadsheet exports
 gamedata.dat
+farlands-items-1.3.0.xlsx
