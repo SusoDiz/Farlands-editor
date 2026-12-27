@@ -72,15 +72,13 @@ import { IconComponent } from '../icon/icon.component';
               </li>
               <li>
                 <a
-                  href="https://docs.google.com/spreadsheets/d/15reWPHZkrPr34OjQt4jRrPiqW9fmDadvvbx33Y6ojQ8/edit?usp=sharing"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  routerLink="/wiki"
+                  routerLinkActive="active"
+                  ariaCurrentWhenActive="page"
                   class="nav-link"
                   (click)="closeMenuIfPopover()"
                 >
-                  {{ i18n.d().header.itemsSheet }}
-                  <app-icon name="external" [size]="13" class="ext-icon" />
-                  <span class="visually-hidden">{{ i18n.d().header.opensNewTab }}</span>
+                  {{ i18n.d().header.wiki }}
                 </a>
               </li>
               <li>

@@ -7,7 +7,7 @@
 **Farlands Editor** es una aplicación web comunitaria (no oficial) reescrita en **Angular 21** con estética pixel-art inspirada directamente en los menús de **Farlands 1.3.0**. Permite editar tus archivos de guardado (`gamedata.dat`) directamente en el navegador, **100% en local**, sin subir ningún archivo a servidores externos.
 
 - **Web en producción:** [farlands-editor.susodiz.com](https://farlands-editor.susodiz.com)
-- **Tabla oficial de ítems (v1.3.0):** [Google Sheets (642 ítems + sprites)](https://docs.google.com/spreadsheets/d/15reWPHZkrPr34OjQt4jRrPiqW9fmDadvvbx33Y6ojQ8/edit?usp=sharing)
+- **Enciclopedia integrada (`/wiki`):** [farlands-editor.susodiz.com/wiki](https://farlands-editor.susodiz.com/wiki)
 
 ---
 
@@ -17,7 +17,7 @@
 - **Interfaz bilingüe (Español / English)**: selector `ES | EN` en la cabecera con detección automática del idioma del navegador, traducciones oficiales extraídas del juego (642 ítems, 72 Robeets, 50 logros) y actualización dinámica de metadatos SEO.
 - **Estética fiel al juego**: paleta pixel-art extraída de las interfaces de Farlands 1.3.0, tipografía *Pixelify Sans* combinada con *Plus Jakarta Sans* para máxima legibilidad, iconos pixel-art 16×16 y retratos/sprites oficiales.
 - **Tema claro y oscuro**: modo claro retro caqui y modo oscuro pizarra espacial, respetando automáticamente la preferencia del sistema con conmutador manual.
-- **Catálogo completo de Farlands 1.3.0 (642 ítems)**: buscador visual por nombre en español, inglés, categoría o ID con todos los sprites pixel-art.
+- **Enciclopedia completa de Farlands 1.3.0 (`/wiki`)**: explorador visual bilingüe con aviso previo de spoilers, logros ocultos difuminados hasta hacer clic y 15 categorías (642 ítems, 28 habitantes y regalos, 24 cultivos, 20 recetas de cocina, 149 de fabricación, 52 de máquinas, 39 peces, 30 insectos con zonas/probabilidades, 14 tiendas, El Arca con 140 donaciones y 20 recompensas, 72 Robeets, 50 logros, 61 misiones, mejoras y los 8 planetas). Si cargas una partida, resalta automáticamente tu progreso.
 - **Edición organizada en 7 secciones**:
   1. **General y Apariencia**: nombre del jugador, granja y robot, créditos, créditos acumulados, energía (1–10), día/año/clima (`Templado / Cálido / Frío`), Speeder, escena actual (solo lectura segura) y paleta de 6 colores del personaje.
   2. **Herramientas**: niveles `0` (Base) a `4` (Mitrilo / Mythril) con sincronización opcional del ítem correspondiente en la mochila.
@@ -68,7 +68,7 @@ Configura el proyecto en Cloudflare Pages con:
 - **Build output directory:** `dist/farlands-editor/browser`
 
 Los archivos estáticos de [public/](public/) se copian automáticamente a la raíz del build:
-- `public/_redirects`: redirige `/*` a `/index.html` (`200`) para el enrutado SPA (`/aviso-legal`, `/privacidad`, `/cookies`).
+- `public/_redirects`: redirige `/*` a `/index.html` (`200`) para el enrutado SPA (`/wiki`, `/aviso-legal`, `/privacidad`, `/cookies`).
 - `public/_headers`: cabeceras de seguridad (`X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`) y caché optimizada para sprites y catálogos.
 - `public/robots.txt` y `public/sitemap.xml`.
 
@@ -78,19 +78,20 @@ Los archivos estáticos de [public/](public/) se copian automáticamente a la ra
 
 ```text
 assets/
-  data/         # items.json (642 ítems ES/EN) y game-catalog.json (NPCs, Arca, Robeets, logros)
+  data/         # items.json, game-catalog.json y wiki-data.json (ES/EN)
   favicons/     # Iconos PWA y site.webmanifest
-  game/         # Arte oficial del juego (logo, planeta, nave, retratos NPC y Robeets)
+  game/         # Arte oficial (logo, planeta, nave, 28 retratos NPC, 8 planetas y 9 Robeets)
   items/        # Sprites Item_1.png .. Item_642.png
 public/         # _redirects, _headers, robots.txt, sitemap.xml
 src/app/
   components/   # Header (con selector ES/EN y tema), Footer, CookieBanner, ItemPickerDialog, Icon, Toast
   i18n/         # Diccionarios completos ES / EN
-  models/       # Tipos y metadatos del formato de guardado Farlands 1.3.0
+  models/       # Tipos y metadatos del formato de guardado y Enciclopedia Farlands 1.3.0
   pages/
     editor/     # Página principal y las 7 pestañas del editor
+    wiki/       # Enciclopedia interactiva (/wiki) con aviso de spoilers y 15 categorías
     legal/      # Aviso Legal, Política de Privacidad y Política de Cookies (bilingües)
-  services/     # SaveEditorService, CatalogService, I18nService, ThemeService, ConsentService, SeoService, ToastService
+  services/     # SaveEditorService, CatalogService, WikiService, I18nService, ThemeService, ConsentService, SeoService, ToastService
 ```
 
 ---
@@ -106,4 +107,4 @@ Distribuido bajo **GNU General Public License v3.0** — consulta [LICENSE](LICE
 
 ---
 
-Desarrollado por [SusoDiz](https://susodiz.com/) · [Tabla de ítems 1.3.0](https://docs.google.com/spreadsheets/d/15reWPHZkrPr34OjQt4jRrPiqW9fmDadvvbx33Y6ojQ8/edit?usp=sharing)
+Desarrollado por [SusoDiz](https://susodiz.com/) · [Enciclopedia 1.3.0](https://farlands-editor.susodiz.com/wiki)

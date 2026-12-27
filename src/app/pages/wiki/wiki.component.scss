@@ -1,0 +1,678 @@
+.wiki-page {
+  padding-block: 1.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Spoiler Warning Gate */
+.spoiler-gate {
+  max-inline-size: 640px;
+  inline-size: 100%;
+  margin-inline: auto;
+  margin-block: clamp(1rem, 4vw, 2.5rem);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.9rem;
+}
+
+.spoiler-icon-wrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 2px;
+  border: 2px solid #110329;
+  background: var(--fl-violet-soft);
+  color: var(--fl-violet);
+  box-shadow: 3px 3px 0 var(--fl-pixel-shadow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spoiler-title {
+  font-size: clamp(1.4rem, 1.1rem + 1.4vw, 1.95rem);
+}
+
+.spoiler-lead {
+  font-size: 0.98rem;
+  color: var(--fl-text);
+  max-width: 54ch;
+}
+
+.spoiler-detail {
+  max-width: 54ch;
+}
+
+.spoiler-actions {
+  margin-top: 0.45rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+/* Hero Banner */
+.wiki-hero {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.wiki-title {
+  font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.25rem);
+}
+
+.wiki-lead {
+  color: var(--fl-text-muted);
+  font-size: 0.98rem;
+  max-width: 72ch;
+}
+
+.sync-banner {
+  margin-top: 0.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 2px;
+  border: 1.5px solid var(--fl-accent);
+  background: var(--fl-accent-soft);
+  color: var(--fl-text);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+/* Loading & Error */
+.state-card {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+/* Main Explorer Shell */
+.wiki-shell {
+  overflow: hidden;
+}
+
+/* Category Tabs Grid */
+.cat-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0.85rem 1rem;
+  border-bottom: 2px solid var(--fl-border);
+  background: var(--fl-surface-alt);
+}
+
+.cat-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-block-size: 38px;
+  padding: 0.36rem 0.72rem;
+  font-family: var(--fl-font-body);
+  font-size: 0.83rem;
+  font-weight: 700;
+  border-radius: 2px;
+  border: 2px solid var(--fl-border);
+  background: var(--fl-surface-elevated);
+  color: var(--fl-text-muted);
+  cursor: pointer;
+  transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+
+.cat-tab:hover {
+  border-color: var(--fl-accent);
+  color: var(--fl-text);
+}
+
+.cat-tab.active {
+  background: var(--fl-accent);
+  color: var(--fl-accent-fg);
+  border-color: #110329;
+  box-shadow: 2px 2px 0 var(--fl-pixel-shadow);
+}
+
+.cat-count {
+  font-family: var(--fl-font-mono);
+  font-size: 0.72rem;
+  opacity: 0.85;
+}
+
+/* Search & Filter Toolbar */
+.wiki-toolbar {
+  padding: 0.9rem 1.15rem;
+  border-bottom: 2px solid var(--fl-border);
+  background: var(--fl-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.search-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.search-box {
+  position: relative;
+  flex: 1 1 260px;
+  min-inline-size: 0;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  inset-inline-start: 0.75rem;
+  color: var(--fl-text-muted);
+  pointer-events: none;
+}
+
+.search-input {
+  padding-inline-start: 2.3rem;
+}
+
+.count-text {
+  font-size: 0.84rem;
+  color: var(--fl-text-muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.subfilters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+}
+
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.68rem;
+  min-block-size: 32px;
+  font-family: var(--fl-font-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 2px;
+  border: 2px solid var(--fl-border);
+  background: var(--fl-surface-elevated);
+  color: var(--fl-text-muted);
+  cursor: pointer;
+}
+
+.pill-btn:hover {
+  border-color: var(--fl-accent);
+  color: var(--fl-text);
+}
+
+.pill-btn.active {
+  background: var(--fl-accent);
+  color: var(--fl-accent-fg);
+  border-color: #110329;
+}
+
+.color-dot {
+  width: 10px;
+  height: 10px;
+  border: 1px solid #110329;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* Body Content */
+.wiki-body {
+  padding: clamp(1rem, 2.5vw, 1.4rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: var(--fl-text-muted);
+}
+
+.load-more-row {
+  display: flex;
+  justify-content: center;
+  padding-top: 0.5rem;
+}
+
+/* Reusable Grids */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  grid-auto-rows: max-content;
+  gap: 0.9rem;
+}
+
+.cards-grid.wide-cards {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+}
+
+.cards-grid.compact-cards {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 0.75rem;
+}
+
+/* Reusable Wiki Card */
+.w-card {
+  padding: 0.95rem 1rem;
+  border-radius: var(--fl-radius-md);
+  border: 2px solid var(--fl-border);
+  background: var(--fl-surface-alt);
+  box-shadow: inset 2px 2px 0 var(--fl-bevel-hi), inset -2px -2px 0 var(--fl-bevel-lo);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-inline-size: 0;
+}
+
+.w-card.is-owned {
+  border-color: var(--fl-accent);
+  background: var(--fl-accent-soft);
+}
+
+/* Hidden Achievements Blur & Reveal */
+.ach-secret-btn {
+  width: 100%;
+  text-align: left;
+  color: var(--fl-text);
+  cursor: pointer;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.ach-secret-btn:hover {
+  border-color: var(--fl-violet);
+}
+
+.reveal-pill {
+  margin-inline-start: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.14rem 0.45rem;
+  border-radius: 2px;
+  border: 1.5px solid var(--fl-border);
+  background: var(--fl-surface-elevated);
+  color: var(--fl-text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.ach-secret-btn:hover .reveal-pill {
+  border-color: var(--fl-violet);
+  color: var(--fl-violet);
+}
+
+.ach-secret-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  transition: filter 0.18s ease, opacity 0.18s ease;
+}
+
+.ach-secret-body h4 {
+  font-size: 1.05rem;
+  line-height: 1.22;
+}
+
+.ach-secret-body.blurred {
+  filter: blur(7px);
+  opacity: 0.72;
+  user-select: none;
+  pointer-events: none;
+}
+
+.w-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-inline-size: 0;
+}
+
+.w-title-wrap {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.w-title-wrap h3,
+.w-title-wrap h4 {
+  font-size: 1.05rem;
+  line-height: 1.22;
+}
+
+.w-sub {
+  font-size: 0.78rem;
+  color: var(--fl-text-muted);
+}
+
+.w-desc {
+  font-size: 0.85rem;
+  color: var(--fl-text-muted);
+  line-height: 1.48;
+}
+
+/* Recessed Farlands Sprite Frame */
+.sprite-box {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  padding: 4px;
+  border-radius: 2px;
+  border: 2px solid #110329;
+  background: var(--fl-slot-bg);
+  box-shadow: inset 2px 2px 0 rgba(17, 3, 41, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sprite-box.lg {
+  width: 60px;
+  height: 60px;
+}
+
+.sprite-box.sm {
+  width: 38px;
+  height: 38px;
+  padding: 3px;
+}
+
+.sprite-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+}
+
+.mono {
+  font-family: var(--fl-font-mono);
+}
+
+.stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.16rem 0.48rem;
+  border-radius: 2px;
+  border: 1.5px solid var(--fl-border);
+  background: var(--fl-surface-elevated);
+  color: var(--fl-text);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.stat-pill.positive {
+  color: var(--fl-success);
+  border-color: var(--fl-success);
+}
+
+/* Mini Item Chips (Ingredients, Gifts, Planet Fauna) */
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--fl-text-muted);
+}
+
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.item-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.48rem 0.2rem 0.25rem;
+  border-radius: 2px;
+  border: 1.5px solid var(--fl-border);
+  background: var(--fl-surface-elevated);
+  color: var(--fl-text);
+  font-size: 0.78rem;
+  font-weight: 600;
+  max-inline-size: 100%;
+}
+
+.item-chip img {
+  width: 22px;
+  height: 22px;
+  padding: 1px;
+  border-radius: 2px;
+  background: var(--fl-slot-bg);
+  border: 1px solid #110329;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.item-chip span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gift-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.gift-tile {
+  width: 30px;
+  height: 30px;
+  padding: 2px;
+  border-radius: 2px;
+  border: 2px solid #110329;
+  background: var(--fl-slot-bg);
+  object-fit: contain;
+}
+
+.gift-tile.dislike {
+  background: var(--fl-slot-empty);
+  opacity: 0.85;
+}
+
+/* Crop Pair Header */
+.crop-sprites {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+/* Machine Flow */
+.machine-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: 2px;
+  border: 1.5px solid var(--fl-border);
+  background: var(--fl-surface);
+}
+
+.flow-arrow {
+  font-family: var(--fl-font-mono);
+  font-weight: 700;
+  color: var(--fl-accent);
+}
+
+/* Spawn Zones */
+.zone-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+}
+
+.zone-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.18rem 0.48rem;
+  border-radius: 2px;
+  border: 1.5px solid var(--fl-border);
+  background: var(--fl-surface);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--fl-text);
+}
+
+/* Grouped Sections (Shops, Arca, Upgrades) */
+.group-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.group-panel {
+  padding: 1.1rem;
+  border-radius: var(--fl-radius-md);
+  border: 2px solid var(--fl-border);
+  background: var(--fl-surface-alt);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.group-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 2px solid var(--fl-border);
+}
+
+.group-head h3 {
+  font-size: 1.15rem;
+}
+
+.shop-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 245px), 1fr));
+  grid-auto-rows: max-content;
+  gap: 0.65rem;
+}
+
+.shop-item-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: 2px;
+  border: 2px solid var(--fl-border);
+  background: var(--fl-surface);
+  min-inline-size: 0;
+}
+
+.arca-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 175px), 1fr));
+  grid-auto-rows: max-content;
+  gap: 0.5rem;
+}
+
+.arca-item-tile {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.42rem 0.55rem;
+  border-radius: 2px;
+  border: 2px solid var(--fl-border);
+  background: var(--fl-surface);
+  min-inline-size: 0;
+}
+
+.arca-item-tile.is-owned {
+  border-color: var(--fl-accent);
+  background: var(--fl-accent-soft);
+}
+
+.arca-item-tile img {
+  width: 28px;
+  height: 28px;
+  padding: 2px;
+  border-radius: 2px;
+  background: var(--fl-slot-bg);
+  border: 1.5px solid #110329;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.arca-item-meta {
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.arca-item-name {
+  font-size: 0.82rem;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.upgrade-tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+}
+
+.tier-card {
+  padding: 0.85rem;
+  border-radius: 2px;
+  border: 2px solid var(--fl-border);
+  background: var(--fl-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+@media (max-width: 600px) {
+  .cat-nav {
+    padding: 0.65rem;
+    gap: 0.32rem;
+  }
+
+  .cat-tab {
+    font-size: 0.78rem;
+    padding: 0.32rem 0.55rem;
+  }
+
+  .wiki-toolbar {
+    padding: 0.75rem 0.85rem;
+  }
+
+  .wiki-body {
+    padding: 0.85rem;
+  }
+}

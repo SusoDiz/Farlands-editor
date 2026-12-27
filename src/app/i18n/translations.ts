@@ -1,6 +1,6 @@
 export type AppLang = 'es' | 'en';
 
-export type SeoRouteKey = 'editor' | 'legal' | 'privacy' | 'cookies';
+export type SeoRouteKey = 'editor' | 'wiki' | 'legal' | 'privacy' | 'cookies';
 
 export interface TranslationDict {
   seo: Record<SeoRouteKey, { title: string; description: string }>;
@@ -10,7 +10,7 @@ export interface TranslationDict {
     navAria: string;
     menu: string;
     editor: string;
-    itemsSheet: string;
+    wiki: string;
     github: string;
     privacy: string;
     cookies: string;
@@ -28,8 +28,8 @@ export interface TranslationDict {
     disclaimerAfter: string;
     resourcesAria: string;
     projectHeading: string;
+    wikiLink: string;
     sourceCode: string;
-    itemsTable: string;
     developedBy: string;
     legalAria: string;
     legalHeading: string;
@@ -66,6 +66,7 @@ export interface TranslationDict {
     prefTitle: string;
     prefDescBefore: string;
     prefDescMid: string;
+    prefDescMid2: string;
     prefDescAfter: string;
     analyticsTitle: string;
     analyticsDesc: string;
@@ -334,6 +335,113 @@ export interface TranslationDict {
     backToEditor: string;
     lastUpdated: string;
   };
+  wiki: {
+    badge: string;
+    title: string;
+    lead: string;
+    spoilerGate: {
+      badge: string;
+      title: string;
+      lead: string;
+      detail: string;
+      acceptBtn: string;
+      declineBtn: string;
+    };
+    loading: string;
+    retry: string;
+    searchLabelSr: string;
+    searchPlaceholder: string;
+    clearSearch: string;
+    categoriesAria: string;
+    showingCount: string;
+    loadMore: string;
+    noResults: string;
+    saveSyncHint: string;
+    categories: {
+      items: string;
+      npcs: string;
+      crops: string;
+      cooking: string;
+      crafting: string;
+      machines: string;
+      fish: string;
+      insects: string;
+      shops: string;
+      arca: string;
+      robeets: string;
+      achievements: string;
+      quests: string;
+      upgrades: string;
+      planets: string;
+    };
+    filters: {
+      all: string;
+      romanceableOnly: string;
+      temperate: string;
+      warm: string;
+      cold: string;
+      craftable: string;
+      furnInterior: string;
+      furnExterior: string;
+      permanentShops: string;
+      festivalShops: string;
+      arcaDonations: string;
+      arcaRewards: string;
+      visible: string;
+      hidden: string;
+      storyQuests: string;
+      recurringQuests: string;
+      toolsUpgrades: string;
+      houseUpgrades: string;
+    };
+    labels: {
+      buy: string;
+      sell: string;
+      stackable: string;
+      single: string;
+      romanceable: string;
+      likes: string;
+      dislikes: string;
+      seed: string;
+      daysGrow: string;
+      daysWither: string;
+      yield: string;
+      estProfit: string;
+      cropStandard: string;
+      cropRefill: string;
+      cropMultiple: string;
+      ingredients: string;
+      materials: string;
+      uniqueRecipe: string;
+      chipRequired: string;
+      inArca: string;
+      spawnZones: string;
+      specialEvent: string;
+      rodTier: string;
+      unlimitedStock: string;
+      stockMax: string;
+      uniquePurchase: string;
+      creditsUnit: string;
+      arcaDonatedBadge: string;
+      rewardMilestone: string;
+      specialUnlock: string;
+      obtainedBadge: string;
+      unlockedBadge: string;
+      hiddenBadge: string;
+      clickToReveal: string;
+      clickToHide: string;
+      noTimeLimit: string;
+      daysLimit: string;
+      storyKind: string;
+      recurringKind: string;
+      levelLabel: string;
+      houseUpgradesTitle: string;
+      toolsUpgradesTitle: string;
+      fishOnPlanet: string;
+      insectsOnPlanet: string;
+      none: string;
+    };
+  };
 }
 
 const ES: TranslationDict = {
@@ -342,6 +450,11 @@ const ES: TranslationDict = {
       title: 'Farlands Editor — Editor de Guardado (v1.3.0)',
       description:
         'Editor web no oficial para archivos de guardado (gamedata.dat) de Farlands 1.3.0. Edita inventario, herramientas, nave, granja, relaciones NPC, Arca, Robeets y logros 100% en local.',
+    },
+    wiki: {
+      title: 'Enciclopedia de Farlands 1.3.0 | Farlands Editor',
+      description:
+        'Explora todos los datos de Farlands 1.3.0: 642 ítems, 28 habitantes y regalos, cultivos, recetas de cocina y fabricación, máquinas, pesca, insectos, tiendas, El Arca, Robeets, logros, misiones, mejoras y planetas.',
     },
     legal: {
       title: 'Aviso Legal | Farlands Editor',
@@ -365,7 +478,7 @@ const ES: TranslationDict = {
     navAria: 'Principal',
     menu: 'Menú',
     editor: 'Editor',
-    itemsSheet: 'Tabla de ítems',
+    wiki: 'Enciclopedia',
     github: 'GitHub',
     privacy: 'Privacidad',
     cookies: 'Cookies',
@@ -384,8 +497,8 @@ const ES: TranslationDict = {
       ' ni por los creadores de Farlands. Los sprites y recursos gráficos del juego pertenecen a sus respectivos titulares.',
     resourcesAria: 'Recursos',
     projectHeading: 'Proyecto',
+    wikiLink: 'Enciclopedia 1.3.0',
     sourceCode: 'Código fuente (GPLv3)',
-    itemsTable: 'Tabla de ítems (v1.3.0)',
     developedBy: 'Desarrollado por SusoDiz',
     legalAria: 'Legal',
     legalHeading: 'Información legal',
@@ -423,8 +536,9 @@ const ES: TranslationDict = {
     essentialDescAfter: ') y garantizar el funcionamiento básico de la web.',
     prefTitle: 'Preferencias locales',
     prefDescBefore:
-      'Permite recordar ajustes de interfaz elegidos por ti, como el modo claro u oscuro (',
-    prefDescMid: ') y el idioma (',
+      'Permite recordar ajustes de interfaz elegidos por ti: tema claro u oscuro (',
+    prefDescMid: '), idioma (',
+    prefDescMid2: ') y aceptación del aviso de spoilers de la Enciclopedia (',
     prefDescAfter: ') en localStorage.',
     analyticsTitle: 'Analítica (inactiva actualmente)',
     analyticsDesc:
@@ -701,6 +815,113 @@ const ES: TranslationDict = {
     backToEditor: '← Volver al editor',
     lastUpdated: 'Última actualización: diciembre de 2026',
   },
+  wiki: {
+    badge: 'Base de datos oficial · Farlands 1.3.0',
+    title: 'Enciclopedia de Farlands',
+    lead: 'Consulta de forma rápida y visual los 642 ítems, habitantes y regalos, cultivos, recetas, máquinas, zonas de pesca e insectos, tiendas, El Arca, Robeets, logros, misiones, mejoras y planetas.',
+    spoilerGate: {
+      badge: 'Aviso de spoilers · Farlands 1.3.0',
+      title: 'Esta sección contiene spoilers del juego',
+      lead: 'La Enciclopedia muestra información completa extraída de Farlands 1.3.0: planetas avanzados, habitantes secretos, misiones de historia, recompensas del Arca, recetas, Robeets y logros.',
+      detail: 'Para continuar y explorar el contenido debes aceptar este aviso. Los logros ocultos seguirán difuminados hasta que pulses sobre ellos. Si prefieres evitar spoilers, vuelve al inicio.',
+      acceptBtn: 'Aceptar y entrar en la Enciclopedia',
+      declineBtn: 'Rechazar y volver al inicio',
+    },
+    loading: 'Cargando enciclopedia de Farlands 1.3.0...',
+    retry: 'Reintentar',
+    searchLabelSr: 'Buscar en la categoría actual',
+    searchPlaceholder: 'Buscar por nombre (ES/EN), ID, planeta, NPC o ingrediente...',
+    clearSearch: 'Limpiar',
+    categoriesAria: 'Categorías de la enciclopedia',
+    showingCount: 'Mostrando {shown} de {total}',
+    loadMore: 'Cargar más ({remaining} restantes)',
+    noResults: 'No hay resultados para «{query}» en esta categoría.',
+    saveSyncHint: 'Partida cargada: se resaltan tus elementos ya desbloqueados en El Arca, Robeets y Logros.',
+    categories: {
+      items: 'Ítems',
+      npcs: 'Habitantes',
+      crops: 'Cultivos',
+      cooking: 'Cocina',
+      crafting: 'Fabricación',
+      machines: 'Máquinas',
+      fish: 'Peces',
+      insects: 'Insectos',
+      shops: 'Tiendas',
+      arca: 'El Arca',
+      robeets: 'Robeets',
+      achievements: 'Logros',
+      quests: 'Misiones',
+      upgrades: 'Mejoras',
+      planets: 'Planetas',
+    },
+    filters: {
+      all: 'Todos',
+      romanceableOnly: 'Solo romanceables',
+      temperate: 'Templado',
+      warm: 'Cálido',
+      cold: 'Frío',
+      craftable: 'Fabricable',
+      furnInterior: 'Mob. Interior',
+      furnExterior: 'Mob. Exterior',
+      permanentShops: 'Permanentes',
+      festivalShops: 'Festivales',
+      arcaDonations: 'Donaciones (140)',
+      arcaRewards: 'Recompensas (20)',
+      visible: 'Visibles',
+      hidden: 'Ocultos',
+      storyQuests: 'Historia',
+      recurringQuests: 'Tablón',
+      toolsUpgrades: 'Herramientas',
+      houseUpgrades: 'Casa',
+    },
+    labels: {
+      buy: 'Compra',
+      sell: 'Venta',
+      stackable: 'Apilable',
+      single: 'No apilable',
+      romanceable: 'Romanceable',
+      likes: 'Le encanta',
+      dislikes: 'No le gusta',
+      seed: 'Semilla',
+      daysGrow: '{n} días',
+      daysWither: 'Marchita: {n} d.',
+      yield: 'Producción',
+      estProfit: 'Beneficio est.',
+      cropStandard: 'Estándar',
+      cropRefill: 'Rebrote',
+      cropMultiple: 'Múltiple',
+      ingredients: 'Ingredientes',
+      materials: 'Materiales',
+      uniqueRecipe: 'Receta única',
+      chipRequired: 'Chip requerido',
+      inArca: 'El Arca',
+      spawnZones: 'Dónde encontrarlo',
+      specialEvent: 'Especial / Evento',
+      rodTier: 'Niv. {tier}',
+      unlimitedStock: 'Stock ilimitado',
+      stockMax: 'Máx. {n}',
+      uniquePurchase: 'Compra única',
+      creditsUnit: 'créditos',
+      arcaDonatedBadge: 'Donado',
+      rewardMilestone: 'Hito {pct}%',
+      specialUnlock: 'Desbloqueo especial',
+      obtainedBadge: 'Obtenido',
+      unlockedBadge: 'Desbloqueado',
+      hiddenBadge: 'Oculto',
+      clickToReveal: 'Clic para revelar',
+      clickToHide: 'Clic para ocultar',
+      noTimeLimit: 'Sin límite',
+      daysLimit: '{n} días',
+      storyKind: 'Historia',
+      recurringKind: 'Recurrente',
+      levelLabel: 'Nivel {lvl}',
+      houseUpgradesTitle: 'Ampliaciones de la casa',
+      toolsUpgradesTitle: 'Mejoras de herramientas',
+      fishOnPlanet: 'Peces disponibles',
+      insectsOnPlanet: 'Insectos disponibles',
+      none: 'Ninguno',
+    },
+  },
 };
 
 const EN: TranslationDict = {
@@ -709,6 +930,11 @@ const EN: TranslationDict = {
       title: 'Farlands Editor — Save File Editor (v1.3.0)',
       description:
         'Unofficial web save editor for Farlands 1.3.0 (gamedata.dat). Edit inventory, tools, spaceship, farm, NPC relationships, the Arca museum, Robeets, and achievements 100% locally.',
+    },
+    wiki: {
+      title: 'Farlands 1.3.0 Wiki & Encyclopedia | Farlands Editor',
+      description:
+        'Browse all Farlands 1.3.0 game data: 642 items, 28 villagers & gifts, crops, cooking & crafting recipes, processing machines, fish & insect spawn zones, shops, the Arca, Robeets, achievements, quests, upgrades, and planets.',
     },
     legal: {
       title: 'Legal Notice | Farlands Editor',
@@ -732,7 +958,7 @@ const EN: TranslationDict = {
     navAria: 'Primary',
     menu: 'Menu',
     editor: 'Editor',
-    itemsSheet: 'Items Table',
+    wiki: 'Wiki',
     github: 'GitHub',
     privacy: 'Privacy',
     cookies: 'Cookies',
@@ -751,8 +977,8 @@ const EN: TranslationDict = {
       ' or the creators of Farlands. Game sprites and art assets belong to their respective copyright holders.',
     resourcesAria: 'Resources',
     projectHeading: 'Project',
+    wikiLink: 'Encyclopedia 1.3.0',
     sourceCode: 'Source code (GPLv3)',
-    itemsTable: 'Items table (v1.3.0)',
     developedBy: 'Developed by SusoDiz',
     legalAria: 'Legal',
     legalHeading: 'Legal information',
@@ -790,8 +1016,9 @@ const EN: TranslationDict = {
     essentialDescAfter: ') and keep basic site functionality working.',
     prefTitle: 'Local preferences',
     prefDescBefore:
-      'Allows remembering UI preferences you choose, such as light/dark theme (',
-    prefDescMid: ') and language (',
+      'Allows remembering UI choices you make: light/dark theme (',
+    prefDescMid: '), language (',
+    prefDescMid2: '), and Encyclopedia spoiler notice acceptance (',
     prefDescAfter: ') in localStorage.',
     analyticsTitle: 'Analytics (currently inactive)',
     analyticsDesc:
@@ -1066,6 +1293,113 @@ const EN: TranslationDict = {
   legalCommon: {
     backToEditor: '← Back to editor',
     lastUpdated: 'Last updated: December 2026',
+  },
+  wiki: {
+    badge: 'Official game database · Farlands 1.3.0',
+    title: 'Farlands Encyclopedia',
+    lead: 'Quickly browse all 642 items, villagers & gifts, crops, recipes, processing machines, fishing & bug spawn zones, shops, the Arca, Robeets, achievements, quests, upgrades, and planets.',
+    spoilerGate: {
+      badge: 'Spoiler warning · Farlands 1.3.0',
+      title: 'This section contains game spoilers',
+      lead: 'The Encyclopedia displays complete data extracted from Farlands 1.3.0, including late-game planets, secret villagers, story quests, Arca rewards, recipes, Robeets, and achievements.',
+      detail: 'You must accept this warning to access the Encyclopedia. Hidden achievements remain blurred until you click them. If you prefer to avoid spoilers, return to the home page.',
+      acceptBtn: 'Accept & enter Encyclopedia',
+      declineBtn: 'Decline & return home',
+    },
+    loading: 'Loading Farlands 1.3.0 encyclopedia...',
+    retry: 'Retry',
+    searchLabelSr: 'Search in current category',
+    searchPlaceholder: 'Search by name (EN/ES), ID, planet, NPC, or ingredient...',
+    clearSearch: 'Clear',
+    categoriesAria: 'Encyclopedia categories',
+    showingCount: 'Showing {shown} of {total}',
+    loadMore: 'Load more ({remaining} remaining)',
+    noResults: 'No results found for "{query}" in this category.',
+    saveSyncHint: 'Save loaded: items you already unlocked in The Arca, Robeets, and Achievements are highlighted.',
+    categories: {
+      items: 'Items',
+      npcs: 'Villagers',
+      crops: 'Crops',
+      cooking: 'Cooking',
+      crafting: 'Crafting',
+      machines: 'Machines',
+      fish: 'Fish',
+      insects: 'Insects',
+      shops: 'Shops',
+      arca: 'The Arca',
+      robeets: 'Robeets',
+      achievements: 'Achievements',
+      quests: 'Quests',
+      upgrades: 'Upgrades',
+      planets: 'Planets',
+    },
+    filters: {
+      all: 'All',
+      romanceableOnly: 'Romanceable only',
+      temperate: 'Temperate',
+      warm: 'Warm',
+      cold: 'Cold',
+      craftable: 'Craftable',
+      furnInterior: 'Interior Furn.',
+      furnExterior: 'Exterior Furn.',
+      permanentShops: 'Permanent',
+      festivalShops: 'Festivals',
+      arcaDonations: 'Donations (140)',
+      arcaRewards: 'Rewards (20)',
+      visible: 'Visible',
+      hidden: 'Hidden',
+      storyQuests: 'Story',
+      recurringQuests: 'Board',
+      toolsUpgrades: 'Tools',
+      houseUpgrades: 'House',
+    },
+    labels: {
+      buy: 'Buy',
+      sell: 'Sell',
+      stackable: 'Stackable',
+      single: 'Non-stackable',
+      romanceable: 'Romanceable',
+      likes: 'Favorite gifts',
+      dislikes: 'Disliked gifts',
+      seed: 'Seed',
+      daysGrow: '{n} days',
+      daysWither: 'Withers: {n}d',
+      yield: 'Yield',
+      estProfit: 'Est. profit',
+      cropStandard: 'Standard',
+      cropRefill: 'Regrows',
+      cropMultiple: 'Multi-drop',
+      ingredients: 'Ingredients',
+      materials: 'Materials',
+      uniqueRecipe: 'Unique recipe',
+      chipRequired: 'Chip required',
+      inArca: 'The Arca',
+      spawnZones: 'Where to find',
+      specialEvent: 'Special / Event',
+      rodTier: 'Tier {tier}',
+      unlimitedStock: 'Unlimited stock',
+      stockMax: 'Max {n}',
+      uniquePurchase: 'One-time buy',
+      creditsUnit: 'credits',
+      arcaDonatedBadge: 'Donated',
+      rewardMilestone: '{pct}% Milestone',
+      specialUnlock: 'Special unlock',
+      obtainedBadge: 'Collected',
+      unlockedBadge: 'Unlocked',
+      hiddenBadge: 'Hidden',
+      clickToReveal: 'Click to reveal',
+      clickToHide: 'Click to hide',
+      noTimeLimit: 'No limit',
+      daysLimit: '{n} days',
+      storyKind: 'Story',
+      recurringKind: 'Recurring',
+      levelLabel: 'Level {lvl}',
+      houseUpgradesTitle: 'House expansions',
+      toolsUpgradesTitle: 'Tool upgrades',
+      fishOnPlanet: 'Available fish',
+      insectsOnPlanet: 'Available insects',
+      none: 'None',
+    },
   },
 };
 

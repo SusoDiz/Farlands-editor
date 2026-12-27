@@ -17,6 +17,17 @@ export const routes: Routes = [
     },
   },
   {
+    path: 'wiki',
+    loadComponent: () =>
+      import('./pages/wiki/wiki.component').then((m) => m.WikiPageComponent),
+    data: {
+      seo: {
+        key: 'wiki',
+        canonicalPath: '/wiki',
+      } satisfies RouteSeoData,
+    },
+  },
+  {
     path: 'aviso-legal',
     component: LegalNoticeComponent,
     data: {

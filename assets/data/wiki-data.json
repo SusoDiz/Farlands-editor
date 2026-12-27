@@ -1,0 +1,8152 @@
+{
+  "version": "1.3.0",
+  "npcs": [
+    {
+      "id": 1,
+      "name": "Alisha",
+      "internalName": "Alisha",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": true,
+      "portrait": "game/npcs/alisha.png",
+      "description": "Inteligente y muy aplicada. Hermana mayor de Kiran, hija de Madhur y Uma.",
+      "descriptionEn": "Intelligent and very dedicated. Elder sister of Kiran, daughter of Madhur and Uma.",
+      "likes": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        142,
+        141,
+        303,
+        307,
+        312
+      ],
+      "dislikes": [
+        39,
+        119,
+        120,
+        121,
+        306,
+        12,
+        8,
+        10,
+        7,
+        207,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Eddy",
+      "internalName": "Eddy",
+      "location": "Galea",
+      "locationEn": "Galea",
+      "romanceable": true,
+      "portrait": "game/npcs/eddy.png",
+      "description": "Una bola de nervios con ganas de salir de Galea. Hijo de Grubbert.",
+      "descriptionEn": "A ball of nerves eager to get out of Galea. Son of Grubbert.",
+      "likes": [
+        87,
+        88,
+        90,
+        98,
+        104,
+        105,
+        107,
+        112,
+        114,
+        312
+      ],
+      "dislikes": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Elliot",
+      "internalName": "Elliot",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": true,
+      "portrait": "game/npcs/elliot.png",
+      "description": "Tiene un corazón noble y quiere ayudar a la gente, aunque en el pueblo le rechazan por su apellido. Hijo de Eleonor.",
+      "descriptionEn": "He has a noble heart and wants to help people, although he is rejected in the village because of his parentage. Son of Eleonor.",
+      "likes": [
+        162,
+        160,
+        158,
+        153,
+        148,
+        147,
+        145,
+        302,
+        313,
+        312
+      ],
+      "dislikes": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        7,
+        32,
+        98
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Layla",
+      "internalName": "Layla",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": true,
+      "portrait": "game/npcs/layla.png",
+      "description": "Chica sombría y reservada. Nieta de Nori y Amadeus.",
+      "descriptionEn": "Gloomy and reserved girl. Granddaughter of Nori and Amadeus.",
+      "likes": [
+        37,
+        48,
+        50,
+        52,
+        79,
+        71,
+        328,
+        315,
+        303,
+        312
+      ],
+      "dislikes": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Siona",
+      "internalName": "Siona",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": true,
+      "portrait": "game/npcs/siona.png",
+      "description": "Amable y simpática con todo el mundo. Ayuda a su madre Iriel sirviendo mesas en el bar.",
+      "descriptionEn": "Kind and nice to everyone. She helps her mother Iriel by serving tables at the bar.",
+      "likes": [
+        300,
+        302,
+        303,
+        305,
+        307,
+        308,
+        313,
+        315,
+        317,
+        312
+      ],
+      "dislikes": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        8
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Spike",
+      "internalName": "Spike",
+      "location": "Galea",
+      "locationEn": "Galea",
+      "romanceable": true,
+      "portrait": "game/npcs/spike.png",
+      "description": "Es serio y parece estar siempre preocupado, pero es muy amable. Hijo único de Bonnie y Hank.",
+      "descriptionEn": "He is serious and seems to always be worried, but he is very polite. Only child of Bonnie and Hank.",
+      "likes": [
+        87,
+        88,
+        92,
+        93,
+        101,
+        104,
+        105,
+        107,
+        114,
+        312
+      ],
+      "dislikes": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        18,
+        19,
+        12,
+        42
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Te'Righ",
+      "internalName": "TeRigh",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": true,
+      "portrait": "game/npcs/terigh.png",
+      "description": "Bohemio y desenfadado, le encanta pasar el rato en el parque. Hijo de Te'Kragh.",
+      "descriptionEn": "Bohemian and carefree, he loves to hang out in the park. Son of Te'Kragh.",
+      "likes": [
+        70,
+        60,
+        77,
+        85,
+        100,
+        111,
+        313,
+        318,
+        325,
+        312
+      ],
+      "dislikes": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Zoe",
+      "internalName": "Zoe",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": true,
+      "portrait": "game/npcs/zoe.png",
+      "description": "Tiene muchísima energía y le apasiona forjar espadas y herramientas. Hija adoptiva de Gorg.",
+      "descriptionEn": "She has a lot of energy and is passionate about forging swords and tools. Adopted daughter of Gorg.",
+      "likes": [
+        19,
+        42,
+        41,
+        43,
+        131,
+        48,
+        50,
+        144,
+        151,
+        312
+      ],
+      "dislikes": [
+        27,
+        32,
+        327,
+        328,
+        330,
+        331,
+        174,
+        188,
+        170,
+        143
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Amadeus",
+      "internalName": "Amadeus",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/amadeus.png",
+      "description": "Bromista empedernido. Casado con Nori y abuelo de Layla.",
+      "descriptionEn": "Loves to play jokes on people. Married to Nori and grandfather of Layla.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 3,
+      "name": "Bonnie",
+      "internalName": "Bonnie",
+      "location": "Galea",
+      "locationEn": "Galea",
+      "romanceable": false,
+      "portrait": "game/npcs/bonnie.png",
+      "description": "Lleva el rancho junto a su marido Hank. Es amable y bondadosa. Madre de Spike.",
+      "descriptionEn": "Runs the ranch with her husband Hank. She is kind and caring. Spike's mother.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 4,
+      "name": "Droide",
+      "internalName": "Droide",
+      "location": "Granja / Nave",
+      "locationEn": "Farm / Spaceship",
+      "romanceable": false,
+      "portrait": "game/npcs/droide.png",
+      "description": "Droide de asistencia personal modelo P3T. El anterior dueño de la granja lo dejó abandonado y estropeado.",
+      "descriptionEn": "Personal assistance droid model P3T. The previous owner of the farm left it abandoned and damaged.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 6,
+      "name": "Eleonor",
+      "internalName": "Eleonor",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/eleonor.png",
+      "description": "Dueña de los pozos de agua de Terbin. Es la mujer más rica del pueblo. Madre de Elliot.",
+      "descriptionEn": "Owner of the water supply wells of Terbin. She is the richest woman in town. Mother of Elliot.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 8,
+      "name": "Gorg",
+      "internalName": "Gorg",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/gorg.png",
+      "description": "Herrero de Terbin, con su tamaño podría con cualquiera, pero en realidad es un buenazo. Padre adoptivo de Zoe.",
+      "descriptionEn": "Blacksmith of Terbin, with his size he could take on anyone, but in reality he is a good guy. Zoe's adoptive father.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 9,
+      "name": "Gorman",
+      "internalName": "Gorman",
+      "location": "???",
+      "locationEn": "???",
+      "romanceable": false,
+      "portrait": "game/npcs/gorman.png",
+      "description": "Dueño y fundador de GorCorp, empresa interestelar de comercio, quiere hacerse con los recursos de Terbin a nivel planetario.",
+      "descriptionEn": "Owner and founder of GorCorp, an interstellar trading company, he wants to take over Terbin's resources on a planetary scale.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 10,
+      "name": "Grubbert",
+      "internalName": "Grubbert",
+      "location": "Galea",
+      "locationEn": "Galea",
+      "romanceable": false,
+      "portrait": "game/npcs/grubbert.png",
+      "description": "",
+      "descriptionEn": "",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 11,
+      "name": "Hank",
+      "internalName": "Hank",
+      "location": "Galea",
+      "locationEn": "Galea",
+      "romanceable": false,
+      "portrait": "game/npcs/hank.png",
+      "description": "Lleva el rancho junto a su mujer Bonnie. Parece estar muy descontento con su vida. Padre de Spike.",
+      "descriptionEn": "Runs the ranch with his wife Bonnie. He seems to be very unhappy with his life. Spike's father.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 12,
+      "name": "Hunter",
+      "internalName": "Hunter",
+      "location": "???",
+      "locationEn": "???",
+      "romanceable": false,
+      "portrait": "game/npcs/hunter.png",
+      "description": "Misterioso aventurero de una especie desconocida.",
+      "descriptionEn": "Mysterious adventurer of an unknown species.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 13,
+      "name": "Iriel",
+      "internalName": "Iriel",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/iriel.png",
+      "description": "Dueña y gerente del bar de Terbin, es calmada y sosegada, aunque da un poco de miedo a veces. Madre de Siona.",
+      "descriptionEn": "Owner and manager of Terbin's bar, she is calm and collected, though a bit scary at times. Mother of Siona.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 14,
+      "name": "Kiran",
+      "internalName": "Kiran",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/kiran.png",
+      "description": "Hija menor de la familia de Terbin, es revoltosa y le encantan Iriel y Siona. Hermana de Alisha, hija de Madhur y Uma.",
+      "descriptionEn": "Youngest daughter of Terbin's family, she is mischievous and very fond of Iriel and Siona. Sister of Alisha, daughter of Madhur and Uma.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 15,
+      "name": "LarryBarry",
+      "internalName": "LarryBarry",
+      "location": "???",
+      "locationEn": "???",
+      "romanceable": false,
+      "portrait": "game/npcs/larrybarry.png",
+      "description": "Nunca había conocido a una criatura de esta... ¿Especie?",
+      "descriptionEn": "I have never met a creature of this... Species?",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 17,
+      "name": "Madhur",
+      "internalName": "Madhur",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/madhur.png",
+      "description": "Padre de familia y dueño del colmado de Terbin. Marido de Uma, padre de Alisha y Kiran",
+      "descriptionEn": "Father of the family and owner of Terbin's grocery store. Husband of Uma, father of Alisha and Kiran.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 18,
+      "name": "Droide Médico",
+      "internalName": "Droide Médico",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/droide-medico.png",
+      "description": "Droide médico de Terbin, debe tener algún circuito frito porque se cree humorista.",
+      "descriptionEn": "Medical droid of Terbin, he must have some fried circuit because he thinks he is a comedian.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 19,
+      "name": "Nori",
+      "internalName": "Nori",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/nori.png",
+      "description": "Anciana de Terbin, respetada y querida por todos. Abuela de Layla.",
+      "descriptionEn": "Elder of Terbin, respected and loved by all. Layla's grandmother.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 20,
+      "name": "Oola",
+      "internalName": "Oola",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/oola.png",
+      "description": "Alcalde de Terbin, un Qurbinita alegre y dicharachero. Se desvive por la gente de su pueblo.",
+      "descriptionEn": "Mayor of Terbin, a cheerful and talkative Qurbinite. He goes out of his way for the people of his village.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 23,
+      "name": "Te'Kragh",
+      "internalName": "Te'Kragh",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/te-kragh.png",
+      "description": "Mecánico de Terbin, parece un poco ladino, pero en realidad es un gran profesional.",
+      "descriptionEn": "Village mechanic, he seems a little sly, but in reality he is a great professional. Te'Righ's father.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 25,
+      "name": "Uma",
+      "internalName": "Uma",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/uma.png",
+      "description": "Madre de la familia de Terbin, lleva el colmado junto a su marido Madhur. Madre de Alisha y Kiran.",
+      "descriptionEn": "Mother of Alisha and Kiran. She runs the grocery store with her husband Madhur.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 26,
+      "name": "Vendedor",
+      "internalName": "Vendedor",
+      "location": "???",
+      "locationEn": "???",
+      "romanceable": false,
+      "portrait": "game/npcs/vendedor.png",
+      "description": "El tipo que me vendió la granja y me metió en todo este embrollo.",
+      "descriptionEn": "The guy who sold me the farm and got me into all this mess.",
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": 27,
+      "name": "William",
+      "internalName": "William",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "romanceable": false,
+      "portrait": "game/npcs/william.png",
+      "description": "Médico del pueblo. Es un gran profesional, pero no confía en sus habilidades y es muy introvertido.",
+      "descriptionEn": "Village doctor. He is a great professional, but he does not trust in his abilities and is very introverted.",
+      "likes": [],
+      "dislikes": []
+    }
+  ],
+  "crops": [
+    {
+      "id": 1,
+      "seedId": 15,
+      "harvestId": 16,
+      "growSeason": 0,
+      "days": 2,
+      "stages": 2,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 35
+    },
+    {
+      "id": 2,
+      "seedId": 23,
+      "harvestId": 27,
+      "growSeason": 2,
+      "days": 4,
+      "stages": 4,
+      "daysToDeath": 3,
+      "type": "refill",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 60
+    },
+    {
+      "id": 3,
+      "seedId": 24,
+      "harvestId": 28,
+      "growSeason": 0,
+      "days": 3,
+      "stages": 3,
+      "daysToDeath": 3,
+      "type": "multiple",
+      "yields": [
+        {
+          "qty": 2,
+          "prob": 50
+        },
+        {
+          "qty": 3,
+          "prob": 30
+        },
+        {
+          "qty": 4,
+          "prob": 20
+        }
+      ],
+      "estProfit": 107
+    },
+    {
+      "id": 4,
+      "seedId": 25,
+      "harvestId": 29,
+      "growSeason": 2,
+      "days": 4,
+      "stages": 4,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 350
+    },
+    {
+      "id": 5,
+      "seedId": 26,
+      "harvestId": 30,
+      "growSeason": 1,
+      "days": 4,
+      "stages": 4,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 320
+    },
+    {
+      "id": 6,
+      "seedId": 163,
+      "harvestId": 164,
+      "growSeason": 2,
+      "days": 3,
+      "stages": 3,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 110
+    },
+    {
+      "id": 7,
+      "seedId": 165,
+      "harvestId": 166,
+      "growSeason": 2,
+      "days": 2,
+      "stages": 2,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 50
+    },
+    {
+      "id": 8,
+      "seedId": 167,
+      "harvestId": 168,
+      "growSeason": 2,
+      "days": 4,
+      "stages": 4,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 300
+    },
+    {
+      "id": 9,
+      "seedId": 169,
+      "harvestId": 170,
+      "growSeason": 2,
+      "days": 2,
+      "stages": 2,
+      "daysToDeath": 3,
+      "type": "multiple",
+      "yields": [
+        {
+          "qty": 2,
+          "prob": 50
+        },
+        {
+          "qty": 3,
+          "prob": 30
+        },
+        {
+          "qty": 4,
+          "prob": 20
+        }
+      ],
+      "estProfit": 134
+    },
+    {
+      "id": 10,
+      "seedId": 171,
+      "harvestId": 172,
+      "growSeason": 2,
+      "days": 2,
+      "stages": 2,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 55
+    },
+    {
+      "id": 11,
+      "seedId": 173,
+      "harvestId": 174,
+      "growSeason": 2,
+      "days": 3,
+      "stages": 3,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 100
+    },
+    {
+      "id": 12,
+      "seedId": 175,
+      "harvestId": 176,
+      "growSeason": 1,
+      "days": 2,
+      "stages": 2,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 30
+    },
+    {
+      "id": 13,
+      "seedId": 177,
+      "harvestId": 178,
+      "growSeason": 1,
+      "days": 3,
+      "stages": 3,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 80
+    },
+    {
+      "id": 14,
+      "seedId": 179,
+      "harvestId": 180,
+      "growSeason": 1,
+      "days": 3,
+      "stages": 3,
+      "daysToDeath": 3,
+      "type": "refill",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 80
+    },
+    {
+      "id": 15,
+      "seedId": 181,
+      "harvestId": 182,
+      "growSeason": 1,
+      "days": 4,
+      "stages": 4,
+      "daysToDeath": 3,
+      "type": "multiple",
+      "yields": [
+        {
+          "qty": 2,
+          "prob": 50
+        },
+        {
+          "qty": 3,
+          "prob": 30
+        },
+        {
+          "qty": 4,
+          "prob": 20
+        }
+      ],
+      "estProfit": 80
+    },
+    {
+      "id": 16,
+      "seedId": 183,
+      "harvestId": 184,
+      "growSeason": 1,
+      "days": 4,
+      "stages": 4,
+      "daysToDeath": 3,
+      "type": "refill",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 40
+    },
+    {
+      "id": 17,
+      "seedId": 185,
+      "harvestId": 186,
+      "growSeason": 1,
+      "days": 4,
+      "stages": 4,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 250
+    },
+    {
+      "id": 18,
+      "seedId": 187,
+      "harvestId": 188,
+      "growSeason": 1,
+      "days": 3,
+      "stages": 3,
+      "daysToDeath": 3,
+      "type": "refill",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 70
+    },
+    {
+      "id": 19,
+      "seedId": 189,
+      "harvestId": 190,
+      "growSeason": 0,
+      "days": 3,
+      "stages": 3,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 120
+    },
+    {
+      "id": 20,
+      "seedId": 191,
+      "harvestId": 192,
+      "growSeason": 0,
+      "days": 4,
+      "stages": 4,
+      "daysToDeath": 3,
+      "type": "refill",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 50
+    },
+    {
+      "id": 21,
+      "seedId": 193,
+      "harvestId": 194,
+      "growSeason": 0,
+      "days": 2,
+      "stages": 2,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 15
+    },
+    {
+      "id": 22,
+      "seedId": 195,
+      "harvestId": 196,
+      "growSeason": 0,
+      "days": 2,
+      "stages": 2,
+      "daysToDeath": 3,
+      "type": "multiple",
+      "yields": [
+        {
+          "qty": 2,
+          "prob": 50
+        },
+        {
+          "qty": 3,
+          "prob": 30
+        },
+        {
+          "qty": 4,
+          "prob": 20
+        }
+      ],
+      "estProfit": 112
+    },
+    {
+      "id": 23,
+      "seedId": 197,
+      "harvestId": 198,
+      "growSeason": 0,
+      "days": 3,
+      "stages": 3,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 90
+    },
+    {
+      "id": 24,
+      "seedId": 199,
+      "harvestId": 200,
+      "growSeason": 0,
+      "days": 4,
+      "stages": 4,
+      "daysToDeath": 3,
+      "type": "standard",
+      "yields": [
+        {
+          "qty": 1,
+          "prob": 100
+        }
+      ],
+      "estProfit": 280
+    }
+  ],
+  "recipes": [
+    {
+      "itemId": 336,
+      "category": 0,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 337,
+      "category": 0,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 338,
+      "category": 0,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 5
+        },
+        {
+          "id": 8,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 339,
+      "category": 0,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 340,
+      "category": 0,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 7
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 341,
+      "category": 0,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 342,
+      "category": 0,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 8
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 343,
+      "category": 0,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 10
+        },
+        {
+          "id": 8,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 344,
+      "category": 0,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 345,
+      "category": 0,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 7
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 346,
+      "category": 0,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 347,
+      "category": 0,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 7
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 348,
+      "category": 0,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 349,
+      "category": 0,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 350,
+      "category": 0,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 8
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 351,
+      "category": 0,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 12
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 352,
+      "category": 0,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 8
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 353,
+      "category": 0,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 30
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 354,
+      "category": 0,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 355,
+      "category": 0,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 10
+        },
+        {
+          "id": 8,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 356,
+      "category": 0,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 357,
+      "category": 0,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 358,
+      "category": 0,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 7
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 359,
+      "category": 0,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 360,
+      "category": 0,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 8
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 361,
+      "category": 0,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 362,
+      "category": 0,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 10
+        },
+        {
+          "id": 8,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 363,
+      "category": 0,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 12
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 364,
+      "category": 0,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 365,
+      "category": 0,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 10
+        },
+        {
+          "id": 8,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 366,
+      "category": 0,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 1
+        },
+        {
+          "id": 10,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 367,
+      "category": 0,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 3
+        },
+        {
+          "id": 10,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 368,
+      "category": 0,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 1
+        },
+        {
+          "id": 10,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 369,
+      "category": 0,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 2
+        },
+        {
+          "id": 10,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 370,
+      "category": 0,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 5
+        },
+        {
+          "id": 10,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 371,
+      "category": 0,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 2
+        },
+        {
+          "id": 10,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 372,
+      "category": 0,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 3
+        },
+        {
+          "id": 10,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 373,
+      "category": 0,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 5
+        },
+        {
+          "id": 10,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 374,
+      "category": 0,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 10
+        },
+        {
+          "id": 8,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 375,
+      "category": 0,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 10
+        },
+        {
+          "id": 10,
+          "qty": 20
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 376,
+      "category": 0,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 377,
+      "category": 0,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 382,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 383,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 384,
+      "category": 0,
+      "materials": [
+        {
+          "id": 39,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 385,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 10
+        },
+        {
+          "id": 39,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 386,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 387,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 388,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 7
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 389,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 10
+        },
+        {
+          "id": 39,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 390,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 10
+        },
+        {
+          "id": 39,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 391,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 10
+        },
+        {
+          "id": 18,
+          "qty": 3
+        },
+        {
+          "id": 19,
+          "qty": 3
+        },
+        {
+          "id": 42,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 399,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 10
+        },
+        {
+          "id": 327,
+          "qty": 1
+        },
+        {
+          "id": 329,
+          "qty": 1
+        },
+        {
+          "id": 330,
+          "qty": 1
+        },
+        {
+          "id": 331,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 400,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 401,
+      "category": 0,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 10
+        },
+        {
+          "id": 327,
+          "qty": 3
+        },
+        {
+          "id": 329,
+          "qty": 3
+        },
+        {
+          "id": 330,
+          "qty": 3
+        },
+        {
+          "id": 331,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 402,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 3
+        },
+        {
+          "id": 327,
+          "qty": 1
+        },
+        {
+          "id": 329,
+          "qty": 1
+        },
+        {
+          "id": 330,
+          "qty": 1
+        },
+        {
+          "id": 331,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 403,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 7
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 404,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 3
+        },
+        {
+          "id": 19,
+          "qty": 3
+        },
+        {
+          "id": 327,
+          "qty": 1
+        },
+        {
+          "id": 329,
+          "qty": 1
+        },
+        {
+          "id": 330,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 405,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 3
+        },
+        {
+          "id": 327,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 406,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 2
+        },
+        {
+          "id": 327,
+          "qty": 1
+        },
+        {
+          "id": 329,
+          "qty": 1
+        },
+        {
+          "id": 330,
+          "qty": 1
+        },
+        {
+          "id": 331,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 407,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 10
+        },
+        {
+          "id": 327,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 408,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 473,
+      "category": 0,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 10
+        },
+        {
+          "id": 123,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 474,
+      "category": 0,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 3
+        },
+        {
+          "id": 123,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 475,
+      "category": 0,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 50
+        },
+        {
+          "id": 42,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 476,
+      "category": 0,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 5
+        },
+        {
+          "id": 36,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 477,
+      "category": 0,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 10
+        },
+        {
+          "id": 8,
+          "qty": 10
+        },
+        {
+          "id": 123,
+          "qty": 1
+        },
+        {
+          "id": 122,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 478,
+      "category": 0,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 5
+        },
+        {
+          "id": 122,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 479,
+      "category": 0,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 10
+        },
+        {
+          "id": 123,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 480,
+      "category": 0,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 7
+        },
+        {
+          "id": 123,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 481,
+      "category": 0,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 10
+        },
+        {
+          "id": 123,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 482,
+      "category": 0,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 10
+        },
+        {
+          "id": 123,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 130,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 212,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 213,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 215,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 216,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 217,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 218,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 219,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 220,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 221,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 222,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 4
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 223,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 224,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 225,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 226,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 227,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 228,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 229,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 15
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 230,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 50
+        },
+        {
+          "id": 7,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 231,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 25
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 232,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 233,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 234,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 235,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 275,
+      "category": 1,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 276,
+      "category": 1,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 2
+        },
+        {
+          "id": 117,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 277,
+      "category": 1,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 2
+        },
+        {
+          "id": 10,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 278,
+      "category": 1,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 3
+        },
+        {
+          "id": 53,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 279,
+      "category": 1,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 15
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 280,
+      "category": 1,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 281,
+      "category": 1,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 4
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 282,
+      "category": 1,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 1
+        },
+        {
+          "id": 8,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 283,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 284,
+      "category": 1,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 1
+        },
+        {
+          "id": 117,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 285,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 286,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 287,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 288,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 289,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 290,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 291,
+      "category": 1,
+      "materials": [
+        {
+          "id": 117,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 409,
+      "category": 1,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 10
+        },
+        {
+          "id": 327,
+          "qty": 3
+        },
+        {
+          "id": 329,
+          "qty": 3
+        },
+        {
+          "id": 330,
+          "qty": 3
+        },
+        {
+          "id": 331,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 410,
+      "category": 1,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 3
+        },
+        {
+          "id": 327,
+          "qty": 1
+        },
+        {
+          "id": 329,
+          "qty": 1
+        },
+        {
+          "id": 330,
+          "qty": 1
+        },
+        {
+          "id": 331,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 411,
+      "category": 1,
+      "materials": [
+        {
+          "id": 19,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 412,
+      "category": 1,
+      "materials": [
+        {
+          "id": 322,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 413,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 2
+        },
+        {
+          "id": 328,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 414,
+      "category": 1,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 5
+        },
+        {
+          "id": 327,
+          "qty": 1
+        },
+        {
+          "id": 329,
+          "qty": 1
+        },
+        {
+          "id": 330,
+          "qty": 1
+        },
+        {
+          "id": 331,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 415,
+      "category": 1,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 10
+        },
+        {
+          "id": 329,
+          "qty": 1
+        },
+        {
+          "id": 332,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 416,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 15
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 417,
+      "category": 1,
+      "materials": [
+        {
+          "id": 19,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 418,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 1
+        },
+        {
+          "id": 327,
+          "qty": 1
+        },
+        {
+          "id": 329,
+          "qty": 1
+        },
+        {
+          "id": 330,
+          "qty": 1
+        },
+        {
+          "id": 331,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 431,
+      "category": 1,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 1
+        },
+        {
+          "id": 10,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 432,
+      "category": 1,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 3
+        },
+        {
+          "id": 10,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 433,
+      "category": 1,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 15
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 434,
+      "category": 1,
+      "materials": [
+        {
+          "id": 48,
+          "qty": 10
+        },
+        {
+          "id": 10,
+          "qty": 25
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 435,
+      "category": 1,
+      "materials": [
+        {
+          "id": 430,
+          "qty": 20
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 436,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 437,
+      "category": 1,
+      "materials": [
+        {
+          "id": 430,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 438,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 439,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 1
+        },
+        {
+          "id": 48,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 440,
+      "category": 1,
+      "materials": [
+        {
+          "id": 10,
+          "qty": 1
+        },
+        {
+          "id": 329,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 463,
+      "category": 1,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 20
+        },
+        {
+          "id": 123,
+          "qty": 3
+        },
+        {
+          "id": 122,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 464,
+      "category": 1,
+      "materials": [
+        {
+          "id": 124,
+          "qty": 25
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 465,
+      "category": 1,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 10
+        },
+        {
+          "id": 42,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 466,
+      "category": 1,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 10
+        },
+        {
+          "id": 124,
+          "qty": 20
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 467,
+      "category": 1,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 10
+        },
+        {
+          "id": 122,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 468,
+      "category": 1,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 15
+        },
+        {
+          "id": 122,
+          "qty": 3
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 469,
+      "category": 1,
+      "materials": [
+        {
+          "id": 126,
+          "qty": 1
+        },
+        {
+          "id": 124,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 470,
+      "category": 1,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 471,
+      "category": 1,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 472,
+      "category": 1,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 25
+        },
+        {
+          "id": 125,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 21,
+      "category": 2,
+      "materials": [
+        {
+          "id": 20,
+          "qty": 3
+        },
+        {
+          "id": 7,
+          "qty": 10
+        },
+        {
+          "id": 8,
+          "qty": 10
+        },
+        {
+          "id": 10,
+          "qty": 10
+        }
+      ],
+      "unique": true
+    },
+    {
+      "itemId": 129,
+      "category": 2,
+      "materials": [
+        {
+          "id": 18,
+          "qty": 5
+        },
+        {
+          "id": 19,
+          "qty": 5
+        },
+        {
+          "id": 55,
+          "qty": 5
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 260,
+      "category": 2,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 261,
+      "category": 2,
+      "materials": [
+        {
+          "id": 19,
+          "qty": 5
+        },
+        {
+          "id": 42,
+          "qty": 5
+        },
+        {
+          "id": 55,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 262,
+      "category": 2,
+      "materials": [
+        {
+          "id": 42,
+          "qty": 5
+        },
+        {
+          "id": 41,
+          "qty": 5
+        },
+        {
+          "id": 55,
+          "qty": 15
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 427,
+      "category": 2,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 10
+        },
+        {
+          "id": 117,
+          "qty": 10
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 299,
+      "category": 3,
+      "materials": [
+        {
+          "id": 294,
+          "qty": 1
+        },
+        {
+          "id": 176,
+          "qty": 1
+        },
+        {
+          "id": 28,
+          "qty": 1
+        },
+        {
+          "id": 59,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 300,
+      "category": 3,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 301,
+      "category": 3,
+      "materials": [
+        {
+          "id": 115,
+          "qty": 1
+        },
+        {
+          "id": 298,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 302,
+      "category": 3,
+      "materials": [
+        {
+          "id": 64,
+          "qty": 1
+        },
+        {
+          "id": 182,
+          "qty": 1
+        },
+        {
+          "id": 296,
+          "qty": 1
+        },
+        {
+          "id": 207,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 303,
+      "category": 3,
+      "materials": [
+        {
+          "id": 178,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 304,
+      "category": 3,
+      "materials": [
+        {
+          "id": 297,
+          "qty": 1
+        },
+        {
+          "id": 96,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 305,
+      "category": 3,
+      "materials": [
+        {
+          "id": 192,
+          "qty": 2
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 306,
+      "category": 3,
+      "materials": [
+        {
+          "id": 164,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 307,
+      "category": 3,
+      "materials": [
+        {
+          "id": 188,
+          "qty": 1
+        },
+        {
+          "id": 295,
+          "qty": 1
+        },
+        {
+          "id": 297,
+          "qty": 1
+        },
+        {
+          "id": 335,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 308,
+      "category": 3,
+      "materials": [
+        {
+          "id": 297,
+          "qty": 1
+        },
+        {
+          "id": 296,
+          "qty": 1
+        },
+        {
+          "id": 298,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 309,
+      "category": 3,
+      "materials": [
+        {
+          "id": 56,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 310,
+      "category": 3,
+      "materials": [
+        {
+          "id": 76,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 311,
+      "category": 3,
+      "materials": [
+        {
+          "id": 66,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 312,
+      "category": 3,
+      "materials": [
+        {
+          "id": 297,
+          "qty": 1
+        },
+        {
+          "id": 298,
+          "qty": 1
+        },
+        {
+          "id": 296,
+          "qty": 1
+        },
+        {
+          "id": 29,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 313,
+      "category": 3,
+      "materials": [
+        {
+          "id": 70,
+          "qty": 1
+        },
+        {
+          "id": 297,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 314,
+      "category": 3,
+      "materials": [
+        {
+          "id": 31,
+          "qty": 1
+        },
+        {
+          "id": 119,
+          "qty": 1
+        },
+        {
+          "id": 120,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 315,
+      "category": 3,
+      "materials": [
+        {
+          "id": 294,
+          "qty": 1
+        },
+        {
+          "id": 85,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 316,
+      "category": 3,
+      "materials": [
+        {
+          "id": 8,
+          "qty": 5
+        },
+        {
+          "id": 9,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 317,
+      "category": 3,
+      "materials": [
+        {
+          "id": 186,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    },
+    {
+      "itemId": 318,
+      "category": 3,
+      "materials": [
+        {
+          "id": 207,
+          "qty": 1
+        }
+      ],
+      "unique": false
+    }
+  ],
+  "machines": [
+    {
+      "machine": "Alto Horno",
+      "machineEn": "Blast Furnace",
+      "inputs": [
+        {
+          "id": 40,
+          "qty": 3
+        }
+      ],
+      "outputId": 582,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Alto Horno",
+      "machineEn": "Blast Furnace",
+      "inputs": [
+        {
+          "id": 41,
+          "qty": 3
+        }
+      ],
+      "outputId": 583,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Alto Horno",
+      "machineEn": "Blast Furnace",
+      "inputs": [
+        {
+          "id": 131,
+          "qty": 3
+        }
+      ],
+      "outputId": 584,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Alto Horno",
+      "machineEn": "Blast Furnace",
+      "inputs": [
+        {
+          "id": 43,
+          "qty": 3
+        }
+      ],
+      "outputId": 585,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Biocompresor",
+      "machineEn": "Biocompressor",
+      "inputs": [
+        {
+          "id": 521,
+          "qty": 3
+        }
+      ],
+      "outputId": 527,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 15,
+          "qty": 1
+        }
+      ],
+      "outputId": 603,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 27,
+          "qty": 1
+        }
+      ],
+      "outputId": 604,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 28,
+          "qty": 1
+        }
+      ],
+      "outputId": 605,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 29,
+          "qty": 1
+        }
+      ],
+      "outputId": 606,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 30,
+          "qty": 1
+        }
+      ],
+      "outputId": 607,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 164,
+          "qty": 1
+        }
+      ],
+      "outputId": 608,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 166,
+          "qty": 1
+        }
+      ],
+      "outputId": 609,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 168,
+          "qty": 1
+        }
+      ],
+      "outputId": 610,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 170,
+          "qty": 1
+        }
+      ],
+      "outputId": 611,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 174,
+          "qty": 1
+        }
+      ],
+      "outputId": 612,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 172,
+          "qty": 1
+        }
+      ],
+      "outputId": 613,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 176,
+          "qty": 1
+        }
+      ],
+      "outputId": 614,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 178,
+          "qty": 1
+        }
+      ],
+      "outputId": 615,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 180,
+          "qty": 1
+        }
+      ],
+      "outputId": 616,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 182,
+          "qty": 1
+        }
+      ],
+      "outputId": 617,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 184,
+          "qty": 1
+        }
+      ],
+      "outputId": 618,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 317,
+          "qty": 1
+        }
+      ],
+      "outputId": 619,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 188,
+          "qty": 1
+        }
+      ],
+      "outputId": 620,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 190,
+          "qty": 1
+        }
+      ],
+      "outputId": 621,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 192,
+          "qty": 1
+        }
+      ],
+      "outputId": 622,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 194,
+          "qty": 1
+        }
+      ],
+      "outputId": 623,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 196,
+          "qty": 1
+        }
+      ],
+      "outputId": 624,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 198,
+          "qty": 1
+        }
+      ],
+      "outputId": 625,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Conservador",
+      "machineEn": "Preserver",
+      "inputs": [
+        {
+          "id": 200,
+          "qty": 1
+        }
+      ],
+      "outputId": 626,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Energitrón",
+      "machineEn": "Energitron",
+      "inputs": [
+        {
+          "id": 12,
+          "qty": 1
+        },
+        {
+          "id": 131,
+          "qty": 1
+        }
+      ],
+      "outputId": 127,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Horno",
+      "machineEn": "Furnace",
+      "inputs": [
+        {
+          "id": 18,
+          "qty": 3
+        }
+      ],
+      "outputId": 578,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Horno",
+      "machineEn": "Furnace",
+      "inputs": [
+        {
+          "id": 19,
+          "qty": 3
+        }
+      ],
+      "outputId": 579,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Horno",
+      "machineEn": "Furnace",
+      "inputs": [
+        {
+          "id": 42,
+          "qty": 3
+        }
+      ],
+      "outputId": 580,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Horno",
+      "machineEn": "Furnace",
+      "inputs": [
+        {
+          "id": 55,
+          "qty": 3
+        }
+      ],
+      "outputId": 581,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 7,
+          "qty": 10
+        },
+        {
+          "id": 8,
+          "qty": 10
+        }
+      ],
+      "outputId": 238,
+      "outputQty": 1,
+      "chipId": 238
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 10,
+          "qty": 10
+        },
+        {
+          "id": 124,
+          "qty": 5
+        }
+      ],
+      "outputId": 239,
+      "outputQty": 1,
+      "chipId": 239
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 7,
+          "qty": 20
+        },
+        {
+          "id": 8,
+          "qty": 20
+        }
+      ],
+      "outputId": 271,
+      "outputQty": 1,
+      "chipId": 271
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 10,
+          "qty": 20
+        },
+        {
+          "id": 124,
+          "qty": 10
+        }
+      ],
+      "outputId": 272,
+      "outputQty": 1,
+      "chipId": 272
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 31,
+          "qty": 3
+        },
+        {
+          "id": 121,
+          "qty": 1
+        }
+      ],
+      "outputId": 273,
+      "outputQty": 1,
+      "chipId": 273
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 31,
+          "qty": 5
+        },
+        {
+          "id": 121,
+          "qty": 3
+        }
+      ],
+      "outputId": 274,
+      "outputQty": 1,
+      "chipId": 274
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 117,
+          "qty": 20
+        },
+        {
+          "id": 120,
+          "qty": 3
+        }
+      ],
+      "outputId": 292,
+      "outputQty": 1,
+      "chipId": 292
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 117,
+          "qty": 10
+        },
+        {
+          "id": 119,
+          "qty": 3
+        }
+      ],
+      "outputId": 293,
+      "outputQty": 1,
+      "chipId": 293
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 332,
+          "qty": 10
+        },
+        {
+          "id": 322,
+          "qty": 1
+        }
+      ],
+      "outputId": 392,
+      "outputQty": 1,
+      "chipId": 392
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 332,
+          "qty": 20
+        },
+        {
+          "id": 331,
+          "qty": 3
+        }
+      ],
+      "outputId": 398,
+      "outputQty": 1,
+      "chipId": 398
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 48,
+          "qty": 20
+        },
+        {
+          "id": 10,
+          "qty": 20
+        }
+      ],
+      "outputId": 428,
+      "outputQty": 1,
+      "chipId": 428
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 48,
+          "qty": 10
+        },
+        {
+          "id": 10,
+          "qty": 10
+        }
+      ],
+      "outputId": 429,
+      "outputQty": 1,
+      "chipId": 429
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 125,
+          "qty": 10
+        },
+        {
+          "id": 122,
+          "qty": 3
+        }
+      ],
+      "outputId": 461,
+      "outputQty": 1,
+      "chipId": 461
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 125,
+          "qty": 10
+        },
+        {
+          "id": 123,
+          "qty": 3
+        }
+      ],
+      "outputId": 462,
+      "outputQty": 1,
+      "chipId": 462
+    },
+    {
+      "machine": "Investigador",
+      "machineEn": "Researcher",
+      "inputs": [
+        {
+          "id": 585,
+          "qty": 10
+        },
+        {
+          "id": 586,
+          "qty": 10
+        },
+        {
+          "id": 587,
+          "qty": 10
+        }
+      ],
+      "outputId": 600,
+      "outputQty": 1,
+      "chipId": 600
+    },
+    {
+      "machine": "Polimerizador",
+      "machineEn": "Polymerizer",
+      "inputs": [
+        {
+          "id": 9,
+          "qty": 2
+        },
+        {
+          "id": 12,
+          "qty": 1
+        }
+      ],
+      "outputId": 586,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Polimerizador",
+      "machineEn": "Polymerizer",
+      "inputs": [
+        {
+          "id": 9,
+          "qty": 2
+        },
+        {
+          "id": 124,
+          "qty": 2
+        }
+      ],
+      "outputId": 587,
+      "outputQty": 1,
+      "chipId": 0
+    },
+    {
+      "machine": "Trienergitrón",
+      "machineEn": "Trienergitron",
+      "inputs": [
+        {
+          "id": 12,
+          "qty": 2
+        },
+        {
+          "id": 131,
+          "qty": 1
+        }
+      ],
+      "outputId": 132,
+      "outputQty": 1,
+      "chipId": 0
+    }
+  ],
+  "fish": [
+    {
+      "itemId": 56,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "tier": 1,
+          "pct": 10
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "tier": 1,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 57,
+      "spawns": [
+        {
+          "zone": "Vanadian (A1)",
+          "zoneEn": "Vanadian (A1)",
+          "tier": 1,
+          "pct": 15
+        },
+        {
+          "zone": "Vanadian (C3)",
+          "zoneEn": "Vanadian (C3)",
+          "tier": 1,
+          "pct": 15
+        }
+      ]
+    },
+    {
+      "itemId": 58,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "tier": 1,
+          "pct": 12
+        },
+        {
+          "zone": "Bohr (Mina Piso 50)",
+          "zoneEn": "Bohr (Mine Floor 50)",
+          "tier": 1,
+          "pct": 10
+        },
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "tier": 1,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 59,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "tier": 1,
+          "pct": 10
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "tier": 1,
+          "pct": 10
+        },
+        {
+          "zone": "Goddol (Zona 2)",
+          "zoneEn": "Goddol (Zone 2)",
+          "tier": 1,
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 60,
+      "spawns": [
+        {
+          "zone": "Bohr (Mina Piso 50)",
+          "zoneEn": "Bohr (Mine Floor 50)",
+          "tier": 1,
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 61,
+      "spawns": [
+        {
+          "zone": "Bohr (Mina Piso 50)",
+          "zoneEn": "Bohr (Mine Floor 50)",
+          "tier": 3,
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 62,
+      "spawns": [
+        {
+          "zone": "Bohr (Mina Piso 50)",
+          "zoneEn": "Bohr (Mine Floor 50)",
+          "tier": 2,
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 63,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "tier": 1,
+          "pct": 10
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "tier": 1,
+          "pct": 10
+        },
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "tier": 1,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 64,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "tier": 1,
+          "pct": 10
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "tier": 1,
+          "pct": 10
+        },
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "tier": 1,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 65,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "tier": 2,
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 66,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "tier": 1,
+          "pct": 14
+        }
+      ]
+    },
+    {
+      "itemId": 67,
+      "spawns": [
+        {
+          "zone": "Vanadian (A1)",
+          "zoneEn": "Vanadian (A1)",
+          "tier": 2,
+          "pct": 30
+        },
+        {
+          "zone": "Vanadian (C3)",
+          "zoneEn": "Vanadian (C3)",
+          "tier": 2,
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 68,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "tier": 2,
+          "pct": 15
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "tier": 2,
+          "pct": 15
+        }
+      ]
+    },
+    {
+      "itemId": 69,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "tier": 3,
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 70,
+      "spawns": [
+        {
+          "zone": "Vanadian (A1)",
+          "zoneEn": "Vanadian (A1)",
+          "tier": 3,
+          "pct": 15
+        },
+        {
+          "zone": "Vanadian (C3)",
+          "zoneEn": "Vanadian (C3)",
+          "tier": 3,
+          "pct": 15
+        }
+      ]
+    },
+    {
+      "itemId": 71,
+      "spawns": [
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "tier": 3,
+          "pct": 10
+        },
+        {
+          "zone": "Hafnir (Zona 3)",
+          "zoneEn": "Hafnir (Zone 3)",
+          "tier": 3,
+          "pct": 10
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "tier": 3,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 72,
+      "spawns": [
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "tier": 2,
+          "pct": 45
+        },
+        {
+          "zone": "Hafnir (Zona 3)",
+          "zoneEn": "Hafnir (Zone 3)",
+          "tier": 2,
+          "pct": 45
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "tier": 2,
+          "pct": 45
+        }
+      ]
+    },
+    {
+      "itemId": 73,
+      "spawns": [
+        {
+          "zone": "Darmstad (Mina)",
+          "zoneEn": "Darmstad (Mine)",
+          "tier": 1,
+          "pct": 30
+        },
+        {
+          "zone": "Darmstad (Exterior)",
+          "zoneEn": "Darmstad (Exterior)",
+          "tier": 1,
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 74,
+      "spawns": [
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "tier": 1,
+          "pct": 52
+        },
+        {
+          "zone": "Hafnir (Zona 3)",
+          "zoneEn": "Hafnir (Zone 3)",
+          "tier": 1,
+          "pct": 52
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "tier": 1,
+          "pct": 52
+        }
+      ]
+    },
+    {
+      "itemId": 75,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "tier": 2,
+          "pct": 15
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "tier": 2,
+          "pct": 15
+        }
+      ]
+    },
+    {
+      "itemId": 76,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "tier": 1,
+          "pct": 10
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "tier": 1,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 77,
+      "spawns": [
+        {
+          "zone": "Granja",
+          "zoneEn": "Farm",
+          "tier": 1,
+          "pct": 40
+        },
+        {
+          "zone": "Vanadian (A1)",
+          "zoneEn": "Vanadian (A1)",
+          "tier": 1,
+          "pct": 25
+        },
+        {
+          "zone": "Vanadian (C3)",
+          "zoneEn": "Vanadian (C3)",
+          "tier": 1,
+          "pct": 25
+        }
+      ]
+    },
+    {
+      "itemId": 78,
+      "spawns": [
+        {
+          "zone": "Darmstad (Mina)",
+          "zoneEn": "Darmstad (Mine)",
+          "tier": 3,
+          "pct": 30
+        },
+        {
+          "zone": "Darmstad (Exterior)",
+          "zoneEn": "Darmstad (Exterior)",
+          "tier": 3,
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 79,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "tier": 3,
+          "pct": 20
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "tier": 3,
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 80,
+      "spawns": [
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "tier": 2,
+          "pct": 15
+        },
+        {
+          "zone": "Goddol (Zona 2)",
+          "zoneEn": "Goddol (Zone 2)",
+          "tier": 2,
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 81,
+      "spawns": [
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "tier": 3,
+          "pct": 15
+        }
+      ]
+    },
+    {
+      "itemId": 82,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "tier": 2,
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 83,
+      "spawns": [
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "tier": 1,
+          "pct": 40
+        }
+      ]
+    },
+    {
+      "itemId": 84,
+      "spawns": [
+        {
+          "zone": "Darmstad (Mina)",
+          "zoneEn": "Darmstad (Mine)",
+          "tier": 2,
+          "pct": 30
+        },
+        {
+          "zone": "Darmstad (Exterior)",
+          "zoneEn": "Darmstad (Exterior)",
+          "tier": 2,
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 85,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "tier": 1,
+          "pct": 14
+        },
+        {
+          "zone": "Vanadian (A1)",
+          "zoneEn": "Vanadian (A1)",
+          "tier": 1,
+          "pct": 25
+        },
+        {
+          "zone": "Vanadian (C3)",
+          "zoneEn": "Vanadian (C3)",
+          "tier": 1,
+          "pct": 25
+        },
+        {
+          "zone": "Goddol (Zona 2)",
+          "zoneEn": "Goddol (Zone 2)",
+          "tier": 1,
+          "pct": 50
+        }
+      ]
+    },
+    {
+      "itemId": 138,
+      "spawns": [
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "tier": 2,
+          "pct": 3
+        },
+        {
+          "zone": "Hafnir (Zona 3)",
+          "zoneEn": "Hafnir (Zone 3)",
+          "tier": 2,
+          "pct": 3
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "tier": 2,
+          "pct": 3
+        }
+      ]
+    },
+    {
+      "itemId": 141,
+      "spawns": [
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "tier": 1,
+          "pct": 4
+        },
+        {
+          "zone": "Hafnir (Zona 3)",
+          "zoneEn": "Hafnir (Zone 3)",
+          "tier": 1,
+          "pct": 4
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "tier": 1,
+          "pct": 4
+        }
+      ]
+    },
+    {
+      "itemId": 142,
+      "spawns": [
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "tier": 1,
+          "pct": 1
+        },
+        {
+          "zone": "Hafnir (Zona 3)",
+          "zoneEn": "Hafnir (Zone 3)",
+          "tier": 1,
+          "pct": 1
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "tier": 1,
+          "pct": 1
+        }
+      ]
+    },
+    {
+      "itemId": 201,
+      "spawns": [
+        {
+          "zone": "Granja",
+          "zoneEn": "Farm",
+          "tier": 1,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 202,
+      "spawns": [
+        {
+          "zone": "Granja",
+          "zoneEn": "Farm",
+          "tier": 1,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 203,
+      "spawns": [
+        {
+          "zone": "Granja",
+          "zoneEn": "Farm",
+          "tier": 1,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 204,
+      "spawns": [
+        {
+          "zone": "Granja",
+          "zoneEn": "Farm",
+          "tier": 1,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 205,
+      "spawns": [
+        {
+          "zone": "Granja",
+          "zoneEn": "Farm",
+          "tier": 2,
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 206,
+      "spawns": [
+        {
+          "zone": "Granja",
+          "zoneEn": "Farm",
+          "tier": 2,
+          "pct": 10
+        }
+      ]
+    }
+  ],
+  "insects": [
+    {
+      "itemId": 86,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "pct": 20
+        },
+        {
+          "zone": "Darmstad (Exterior)",
+          "zoneEn": "Darmstad (Exterior)",
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 87,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "pct": 40
+        }
+      ]
+    },
+    {
+      "itemId": 88,
+      "spawns": [
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "pct": 20
+        },
+        {
+          "zone": "Goddol (Zona 2)",
+          "zoneEn": "Goddol (Zone 2)",
+          "pct": 20
+        },
+        {
+          "zone": "Goddol (Zona 3)",
+          "zoneEn": "Goddol (Zone 3)",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 89,
+      "spawns": [
+        {
+          "zone": "Hafnir (Zona 1)",
+          "zoneEn": "Hafnir (Zone 1)",
+          "pct": 40
+        },
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "pct": 40
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "pct": 40
+        }
+      ]
+    },
+    {
+      "itemId": 90,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "pct": 15
+        },
+        {
+          "zone": "Galea (Zona 3)",
+          "zoneEn": "Galea (Zone 3)",
+          "pct": 15
+        }
+      ]
+    },
+    {
+      "itemId": 91,
+      "spawns": [
+        {
+          "zone": "Terbin (Pueblo)",
+          "zoneEn": "Terbin (Town)",
+          "pct": 20
+        },
+        {
+          "zone": "InteriorNave",
+          "zoneEn": "InteriorNave",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 92,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 93,
+      "spawns": [
+        {
+          "zone": "Terbin (Pueblo)",
+          "zoneEn": "Terbin (Town)",
+          "pct": 30
+        },
+        {
+          "zone": "InteriorNave",
+          "zoneEn": "InteriorNave",
+          "pct": 30
+        },
+        {
+          "zone": "Vanadian (A1)",
+          "zoneEn": "Vanadian (A1)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (A2)",
+          "zoneEn": "Vanadian (A2)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (A3-A4)",
+          "zoneEn": "Vanadian (A3-A4)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (B1)",
+          "zoneEn": "Vanadian (B1)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (B2-C2)",
+          "zoneEn": "Vanadian (B2-C2)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (B3)",
+          "zoneEn": "Vanadian (B3)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (C1)",
+          "zoneEn": "Vanadian (C1)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (C3)",
+          "zoneEn": "Vanadian (C3)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (C4)",
+          "zoneEn": "Vanadian (C4)",
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 94,
+      "spawns": [
+        {
+          "zone": "Hafnir (Zona 1)",
+          "zoneEn": "Hafnir (Zone 1)",
+          "pct": 2
+        },
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "pct": 2
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "pct": 2
+        },
+        {
+          "zone": "Darmstad (Exterior)",
+          "zoneEn": "Darmstad (Exterior)",
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 95,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "pct": 10
+        },
+        {
+          "zone": "Hafnir (Zona 1)",
+          "zoneEn": "Hafnir (Zone 1)",
+          "pct": 8
+        },
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "pct": 8
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "pct": 8
+        }
+      ]
+    },
+    {
+      "itemId": 96,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 97,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "pct": 20
+        },
+        {
+          "zone": "Galea (Zona 3)",
+          "zoneEn": "Galea (Zone 3)",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 98,
+      "spawns": [
+        {
+          "zone": "Terbin (Pueblo)",
+          "zoneEn": "Terbin (Town)",
+          "pct": 20
+        },
+        {
+          "zone": "InteriorNave",
+          "zoneEn": "InteriorNave",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 99,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "pct": 5
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "pct": 5
+        },
+        {
+          "zone": "Galea (Zona 3)",
+          "zoneEn": "Galea (Zone 3)",
+          "pct": 5
+        }
+      ]
+    },
+    {
+      "itemId": 100,
+      "spawns": [
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "pct": 30
+        },
+        {
+          "zone": "Goddol (Zona 2)",
+          "zoneEn": "Goddol (Zone 2)",
+          "pct": 30
+        },
+        {
+          "zone": "Goddol (Zona 3)",
+          "zoneEn": "Goddol (Zone 3)",
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 101,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "pct": 15
+        },
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "pct": 20
+        },
+        {
+          "zone": "Goddol (Zona 2)",
+          "zoneEn": "Goddol (Zone 2)",
+          "pct": 20
+        },
+        {
+          "zone": "Goddol (Zona 3)",
+          "zoneEn": "Goddol (Zone 3)",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 102,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "pct": 20
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "pct": 20
+        },
+        {
+          "zone": "Galea (Zona 3)",
+          "zoneEn": "Galea (Zone 3)",
+          "pct": 20
+        },
+        {
+          "zone": "Vanadian (A1)",
+          "zoneEn": "Vanadian (A1)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (A2)",
+          "zoneEn": "Vanadian (A2)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (A3-A4)",
+          "zoneEn": "Vanadian (A3-A4)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (B1)",
+          "zoneEn": "Vanadian (B1)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (B2-C2)",
+          "zoneEn": "Vanadian (B2-C2)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (B3)",
+          "zoneEn": "Vanadian (B3)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (C1)",
+          "zoneEn": "Vanadian (C1)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (C3)",
+          "zoneEn": "Vanadian (C3)",
+          "pct": 10
+        },
+        {
+          "zone": "Vanadian (C4)",
+          "zoneEn": "Vanadian (C4)",
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 103,
+      "spawns": [
+        {
+          "zone": "Hafnir (Zona 1)",
+          "zoneEn": "Hafnir (Zone 1)",
+          "pct": 30
+        },
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "pct": 30
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 104,
+      "spawns": [
+        {
+          "zone": "Galea (Zona 1)",
+          "zoneEn": "Galea (Zone 1)",
+          "pct": 40
+        },
+        {
+          "zone": "Galea (Zona 2)",
+          "zoneEn": "Galea (Zone 2)",
+          "pct": 40
+        },
+        {
+          "zone": "Galea (Zona 3)",
+          "zoneEn": "Galea (Zone 3)",
+          "pct": 40
+        }
+      ]
+    },
+    {
+      "itemId": 105,
+      "spawns": [
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "pct": 20
+        },
+        {
+          "zone": "Goddol (Zona 2)",
+          "zoneEn": "Goddol (Zone 2)",
+          "pct": 20
+        },
+        {
+          "zone": "Goddol (Zona 3)",
+          "zoneEn": "Goddol (Zone 3)",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 106,
+      "spawns": [
+        {
+          "zone": "Darmstad (Exterior)",
+          "zoneEn": "Darmstad (Exterior)",
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 107,
+      "spawns": [
+        {
+          "zone": "Goddol (Zona 1)",
+          "zoneEn": "Goddol (Zone 1)",
+          "pct": 10
+        },
+        {
+          "zone": "Goddol (Zona 2)",
+          "zoneEn": "Goddol (Zone 2)",
+          "pct": 10
+        },
+        {
+          "zone": "Goddol (Zona 3)",
+          "zoneEn": "Goddol (Zone 3)",
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 108,
+      "spawns": [
+        {
+          "zone": "Terbin (Pueblo)",
+          "zoneEn": "Terbin (Town)",
+          "pct": 10
+        },
+        {
+          "zone": "InteriorNave",
+          "zoneEn": "InteriorNave",
+          "pct": 10
+        }
+      ]
+    },
+    {
+      "itemId": 109,
+      "spawns": [
+        {
+          "zone": "Vanadian (A1)",
+          "zoneEn": "Vanadian (A1)",
+          "pct": 30
+        },
+        {
+          "zone": "Vanadian (A2)",
+          "zoneEn": "Vanadian (A2)",
+          "pct": 30
+        },
+        {
+          "zone": "Vanadian (A3-A4)",
+          "zoneEn": "Vanadian (A3-A4)",
+          "pct": 30
+        },
+        {
+          "zone": "Vanadian (B1)",
+          "zoneEn": "Vanadian (B1)",
+          "pct": 30
+        },
+        {
+          "zone": "Vanadian (B2-C2)",
+          "zoneEn": "Vanadian (B2-C2)",
+          "pct": 30
+        },
+        {
+          "zone": "Vanadian (B3)",
+          "zoneEn": "Vanadian (B3)",
+          "pct": 30
+        },
+        {
+          "zone": "Vanadian (C1)",
+          "zoneEn": "Vanadian (C1)",
+          "pct": 30
+        },
+        {
+          "zone": "Vanadian (C3)",
+          "zoneEn": "Vanadian (C3)",
+          "pct": 30
+        },
+        {
+          "zone": "Vanadian (C4)",
+          "zoneEn": "Vanadian (C4)",
+          "pct": 30
+        }
+      ]
+    },
+    {
+      "itemId": 110,
+      "spawns": [
+        {
+          "zone": "Vanadian (A1)",
+          "zoneEn": "Vanadian (A1)",
+          "pct": 20
+        },
+        {
+          "zone": "Vanadian (A2)",
+          "zoneEn": "Vanadian (A2)",
+          "pct": 20
+        },
+        {
+          "zone": "Vanadian (A3-A4)",
+          "zoneEn": "Vanadian (A3-A4)",
+          "pct": 20
+        },
+        {
+          "zone": "Vanadian (B1)",
+          "zoneEn": "Vanadian (B1)",
+          "pct": 20
+        },
+        {
+          "zone": "Vanadian (B2-C2)",
+          "zoneEn": "Vanadian (B2-C2)",
+          "pct": 20
+        },
+        {
+          "zone": "Vanadian (B3)",
+          "zoneEn": "Vanadian (B3)",
+          "pct": 20
+        },
+        {
+          "zone": "Vanadian (C1)",
+          "zoneEn": "Vanadian (C1)",
+          "pct": 20
+        },
+        {
+          "zone": "Vanadian (C3)",
+          "zoneEn": "Vanadian (C3)",
+          "pct": 20
+        },
+        {
+          "zone": "Vanadian (C4)",
+          "zoneEn": "Vanadian (C4)",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 111,
+      "spawns": [
+        {
+          "zone": "Hafnir (Zona 1)",
+          "zoneEn": "Hafnir (Zone 1)",
+          "pct": 20
+        },
+        {
+          "zone": "Hafnir (Zona 2)",
+          "zoneEn": "Hafnir (Zone 2)",
+          "pct": 20
+        },
+        {
+          "zone": "Hafnir (Zona 4)",
+          "zoneEn": "Hafnir (Zone 4)",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 112,
+      "spawns": [
+        {
+          "zone": "Terbin (Pueblo)",
+          "zoneEn": "Terbin (Town)",
+          "pct": 20
+        },
+        {
+          "zone": "InteriorNave",
+          "zoneEn": "InteriorNave",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 113,
+      "spawns": []
+    },
+    {
+      "itemId": 114,
+      "spawns": [
+        {
+          "zone": "Bohr (Exterior)",
+          "zoneEn": "Bohr (Exterior)",
+          "pct": 20
+        }
+      ]
+    },
+    {
+      "itemId": 115,
+      "spawns": [
+        {
+          "zone": "Darmstad (Exterior)",
+          "zoneEn": "Darmstad (Exterior)",
+          "pct": 30
+        }
+      ]
+    }
+  ],
+  "shops": [
+    {
+      "id": "bobshop",
+      "kind": "permanent",
+      "name": "Bob (Vendedor de Vanadian)",
+      "nameEn": "Bob (Vanadian Merchant)",
+      "location": "Vanadian",
+      "locationEn": "Vanadian",
+      "items": [
+        {
+          "itemId": 379,
+          "price": 2500,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 381,
+          "price": 2500,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 144,
+          "price": 200,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 25,
+          "price": 50,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 26,
+          "price": 50,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 163,
+          "price": 30,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 193,
+          "price": 50,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 195,
+          "price": 50,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 187,
+          "price": 25,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 448,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 126,
+          "price": 5,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 143,
+          "price": 250,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 145,
+          "price": 295,
+          "maxStock": 0,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "bonnieshop",
+      "kind": "permanent",
+      "name": "Bonnie (Rancho y establos)",
+      "nameEn": "Bonnie (Ranch & Barns)",
+      "location": "Galea",
+      "locationEn": "Galea",
+      "items": [
+        {
+          "itemId": 590,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 8,
+          "price": 5,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 522,
+          "price": 1000,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 523,
+          "price": 1000,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 524,
+          "price": 1000,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 335,
+          "price": 100,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 515,
+          "price": 300,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 518,
+          "price": 200,
+          "maxStock": 0,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "gorgshop",
+      "kind": "permanent",
+      "name": "Gorg (Herrería)",
+      "nameEn": "Gorg (Blacksmith)",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "items": [
+        {
+          "itemId": 378,
+          "price": 1000,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 380,
+          "price": 1000,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 19,
+          "price": 100,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 10,
+          "price": 10,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 12,
+          "price": 50,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 18,
+          "price": 50,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 42,
+          "price": 150,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 457,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "grubbert",
+      "kind": "permanent",
+      "name": "Grubbert (Construcción y establos)",
+      "nameEn": "Grubbert (Construction & Barns)",
+      "location": "Galea",
+      "locationEn": "Galea",
+      "items": [
+        {
+          "itemId": 7,
+          "price": 10,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 117,
+          "price": 25,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 125,
+          "price": 50,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 332,
+          "price": 100,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 419,
+          "price": 500,
+          "maxStock": 0,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "irielshop",
+      "kind": "permanent",
+      "name": "Iriel (Bar de Terbin)",
+      "nameEn": "Iriel (Terbin Bar)",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "items": [
+        {
+          "itemId": 307,
+          "price": 250,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 318,
+          "price": 20,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 484,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 486,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 487,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 488,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 489,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 490,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 492,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 493,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 494,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 497,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "madhurshop",
+      "kind": "permanent",
+      "name": "Madhur (Colmado / Semillas)",
+      "nameEn": "Madhur (Grocery / Seeds)",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "items": [
+        {
+          "itemId": 426,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 601,
+          "price": 250,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 15,
+          "price": 10,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 24,
+          "price": 15,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 191,
+          "price": 25,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 197,
+          "price": 10,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 199,
+          "price": 20,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 175,
+          "price": 5,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 177,
+          "price": 10,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 181,
+          "price": 15,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 183,
+          "price": 25,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 185,
+          "price": 20,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 23,
+          "price": 25,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 165,
+          "price": 5,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 167,
+          "price": 20,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 169,
+          "price": 15,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 173,
+          "price": 10,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 294,
+          "price": 60,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 295,
+          "price": 80,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 296,
+          "price": 120,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 297,
+          "price": 40,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 298,
+          "price": 50,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 450,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 526,
+          "price": 300,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 5,
+          "price": 100,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 6,
+          "price": 100,
+          "maxStock": 0,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "tekraghshop",
+      "kind": "permanent",
+      "name": "Te'Kragh (Mecánico)",
+      "nameEn": "Te'Kragh (Mechanic)",
+      "location": "Terbin",
+      "locationEn": "Terbin",
+      "items": [
+        {
+          "itemId": 127,
+          "price": 300,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 132,
+          "price": 750,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 55,
+          "price": 30,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 40,
+          "price": 100,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 41,
+          "price": 150,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 43,
+          "price": 200,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 451,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 430,
+          "price": 100,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 577,
+          "price": 3000,
+          "maxStock": 0,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "1c-cookingday",
+      "kind": "festival",
+      "name": "Día de la Cocina",
+      "nameEn": "Cooking Day Shop",
+      "location": "Clima Templado",
+      "locationEn": "Temperate",
+      "items": [
+        {
+          "itemId": 447,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 312,
+          "price": 75,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 495,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 313,
+          "price": 95,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 496,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 315,
+          "price": 125,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 498,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "1b-founderday",
+      "kind": "festival",
+      "name": "Día del Fundador",
+      "nameEn": "Founder's Day Shop",
+      "location": "Clima Templado",
+      "locationEn": "Temperate",
+      "items": [
+        {
+          "itemId": 452,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 446,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 455,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 162,
+          "price": 695,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 159,
+          "price": 495,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 153,
+          "price": 690,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 150,
+          "price": 325,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 148,
+          "price": 148,
+          "maxStock": 0,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "2c-silithuseclipse",
+      "kind": "festival",
+      "name": "Eclipse de Silithus",
+      "nameEn": "Silithus Eclipse Shop",
+      "location": "Clima Cálido",
+      "locationEn": "Warm",
+      "items": [
+        {
+          "itemId": 460,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 147,
+          "price": 990,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 152,
+          "price": 235,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 161,
+          "price": 245,
+          "maxStock": 0,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "3c-nightfestival",
+      "kind": "festival",
+      "name": "Festival Nocturno",
+      "nameEn": "Night Festival Shop",
+      "location": "Clima Frío",
+      "locationEn": "Cold",
+      "items": [
+        {
+          "itemId": 458,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 158,
+          "price": 395,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 157,
+          "price": 250,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 154,
+          "price": 325,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 151,
+          "price": 55,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 149,
+          "price": 600,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 483,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 485,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 491,
+          "price": 300,
+          "maxStock": 1,
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "1a-rainfestival",
+      "kind": "festival",
+      "name": "Festival de la Lluvia",
+      "nameEn": "Rain Festival Shop",
+      "location": "Clima Templado",
+      "locationEn": "Temperate",
+      "items": [
+        {
+          "itemId": 454,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 444,
+          "price": 100,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 318,
+          "price": 50,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 155,
+          "price": 350,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 160,
+          "price": 60,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 156,
+          "price": 60,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 44,
+          "price": 60,
+          "maxStock": 0,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "2b-solstice",
+      "kind": "festival",
+      "name": "Solsticio",
+      "nameEn": "Solstice Shop",
+      "location": "Clima Cálido",
+      "locationEn": "Warm",
+      "items": [
+        {
+          "itemId": 499,
+          "price": 50,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 500,
+          "price": 80,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 501,
+          "price": 120,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 502,
+          "price": 30,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 503,
+          "price": 60,
+          "maxStock": 0,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "3a-christmas",
+      "kind": "festival",
+      "name": "Tienda Festiva / Navidad",
+      "nameEn": "Holiday / Christmas Shop",
+      "location": "Clima Frío",
+      "locationEn": "Cold",
+      "items": [
+        {
+          "itemId": 449,
+          "price": 1000,
+          "maxStock": 1,
+          "unique": true
+        },
+        {
+          "itemId": 393,
+          "price": 650,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 394,
+          "price": 2000,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 395,
+          "price": 500,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 396,
+          "price": 150,
+          "maxStock": 0,
+          "unique": false
+        },
+        {
+          "itemId": 397,
+          "price": 100,
+          "maxStock": 0,
+          "unique": false
+        }
+      ]
+    }
+  ],
+  "arcaRewards": [
+    {
+      "percent": 5,
+      "eventId": 1,
+      "itemId": 588,
+      "amount": 1
+    },
+    {
+      "percent": 10,
+      "eventId": 2,
+      "itemId": 0,
+      "amount": 1
+    },
+    {
+      "percent": 15,
+      "eventId": 3,
+      "itemId": 577,
+      "amount": 1
+    },
+    {
+      "percent": 20,
+      "eventId": 4,
+      "itemId": 420,
+      "amount": 1
+    },
+    {
+      "percent": 25,
+      "eventId": 5,
+      "itemId": 599,
+      "amount": 1
+    },
+    {
+      "percent": 30,
+      "eventId": 6,
+      "itemId": 591,
+      "amount": 1
+    },
+    {
+      "percent": 35,
+      "eventId": 7,
+      "itemId": 181,
+      "amount": 10
+    },
+    {
+      "percent": 40,
+      "eventId": 8,
+      "itemId": 0,
+      "amount": 1
+    },
+    {
+      "percent": 45,
+      "eventId": 9,
+      "itemId": 575,
+      "amount": 1
+    },
+    {
+      "percent": 50,
+      "eventId": 10,
+      "itemId": 421,
+      "amount": 1
+    },
+    {
+      "percent": 55,
+      "eventId": 11,
+      "itemId": 169,
+      "amount": 10
+    },
+    {
+      "percent": 60,
+      "eventId": 12,
+      "itemId": 0,
+      "amount": 1
+    },
+    {
+      "percent": 65,
+      "eventId": 13,
+      "itemId": 589,
+      "amount": 1
+    },
+    {
+      "percent": 70,
+      "eventId": 14,
+      "itemId": 453,
+      "amount": 1
+    },
+    {
+      "percent": 75,
+      "eventId": 15,
+      "itemId": 592,
+      "amount": 1
+    },
+    {
+      "percent": 80,
+      "eventId": 16,
+      "itemId": 0,
+      "amount": 1
+    },
+    {
+      "percent": 85,
+      "eventId": 17,
+      "itemId": 594,
+      "amount": 1
+    },
+    {
+      "percent": 90,
+      "eventId": 18,
+      "itemId": 0,
+      "amount": 1
+    },
+    {
+      "percent": 95,
+      "eventId": 19,
+      "itemId": 459,
+      "amount": 1
+    },
+    {
+      "percent": 100,
+      "eventId": 20,
+      "itemId": 570,
+      "amount": 1
+    }
+  ],
+  "quests": [
+    {
+      "id": 0,
+      "kind": "story",
+      "client": "Tutorial",
+      "title": "Misión de historia #0",
+      "titleEn": "Story quest #0",
+      "description": "Recoge las herramientas dentro de tu casa",
+      "descriptionEn": "Collect the tools inside your house",
+      "daysLimit": 0,
+      "reqs": [],
+      "credits": 0
+    },
+    {
+      "id": 1,
+      "kind": "story",
+      "client": "Tutorial",
+      "title": "Misión de historia #1",
+      "titleEn": "Story quest #1",
+      "description": "Consigue los materiales para arreglar el droide",
+      "descriptionEn": "Get the materials to repair the droid",
+      "daysLimit": 0,
+      "reqs": [
+        {
+          "itemId": 7,
+          "qty": 10
+        },
+        {
+          "itemId": 10,
+          "qty": 10
+        },
+        {
+          "itemId": 8,
+          "qty": 10
+        },
+        {
+          "itemId": 20,
+          "qty": 3
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "id": 2,
+      "kind": "story",
+      "client": "Tutorial",
+      "title": "Misión de historia #2",
+      "titleEn": "Story quest #2",
+      "description": "Fabrica la pieza de recambio",
+      "descriptionEn": "Craft the replacement part",
+      "daysLimit": 0,
+      "reqs": [],
+      "credits": 0
+    },
+    {
+      "id": 3,
+      "kind": "story",
+      "client": "Tutorial",
+      "title": "Misión de historia #3",
+      "titleEn": "Story quest #3",
+      "description": "Arregla el droide",
+      "descriptionEn": "Repair the droid",
+      "daysLimit": 0,
+      "reqs": [],
+      "credits": 0
+    },
+    {
+      "id": 4,
+      "kind": "story",
+      "client": "Tutorial",
+      "title": "Misión de historia #4",
+      "titleEn": "Story quest #4",
+      "description": "Visita Terbin",
+      "descriptionEn": "Visit Terbin",
+      "daysLimit": 0,
+      "reqs": [],
+      "credits": 0
+    },
+    {
+      "id": 5,
+      "kind": "story",
+      "client": "Tutorial",
+      "title": "Misión de historia #5",
+      "titleEn": "Story quest #5",
+      "description": "Habla con el alcalde en el ayuntamiento",
+      "descriptionEn": "Talk to the mayor at the town hall",
+      "daysLimit": 0,
+      "reqs": [],
+      "credits": 0
+    },
+    {
+      "id": 6,
+      "kind": "story",
+      "client": "Tutorial",
+      "title": "Misión de historia #6",
+      "titleEn": "Story quest #6",
+      "description": "Entra en el portal y conoce a los Empíreos",
+      "descriptionEn": "Enter the portal and meet the Empyreans",
+      "daysLimit": 0,
+      "reqs": [],
+      "credits": 0
+    },
+    {
+      "id": 7,
+      "kind": "recurring",
+      "client": "Amadeus",
+      "title": "El pez con lengua de alga",
+      "titleEn": "The fish with a seaweed tongue",
+      "description": "Dicen que hay un pez en Galea que parece un alga, siempre he querido verlo y recompensaré a quien me lo traiga.",
+      "descriptionEn": "They say there is a fish in Galea that looks like seaweed. I have always wanted to see one and I will reward whoever brings it to me.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 56,
+          "qty": 1
+        }
+      ],
+      "credits": 150
+    },
+    {
+      "id": 8,
+      "kind": "recurring",
+      "client": "Amadeus",
+      "title": "Medusas bioluminiscentes",
+      "titleEn": "Bioluminescent jellyfish",
+      "description": "En las profundidades de Bohr habita un tipo de medusa que brilla en la oscuridad. ¡Me encantaría ver una!",
+      "descriptionEn": "In the depths of Bohr lives a kind of jellyfish that glows in the dark. I would love to see one!",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 60,
+          "qty": 1
+        }
+      ],
+      "credits": 140
+    },
+    {
+      "id": 9,
+      "kind": "recurring",
+      "client": "Amadeus",
+      "title": "El pez más raro del sistema",
+      "titleEn": "The rarest fish in the system",
+      "description": "El pez más raro que puede encontrarse en todo SR755 nada en la lava de Hafnir, o eso me han dicho. Hará falta una caña muy buena para pescarlo.",
+      "descriptionEn": "The rarest fish in all of SR755 swims in the lava of Hafnir, or so I have been told. It will take a very good fishing rod to catch it.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 71,
+          "qty": 1
+        }
+      ],
+      "credits": 500
+    },
+    {
+      "id": 10,
+      "kind": "recurring",
+      "client": "Nori",
+      "title": "Hormigas para el terrario",
+      "titleEn": "Ants for the terrarium",
+      "description": "Quiero regalarle un terrario a Layla, ¿alguien podría conseguir algunas hormigas coloridas de Galea? Yo me encargaré del resto.",
+      "descriptionEn": "I want to give Layla a terrarium. Could someone get some colorful ants from Galea? I will take care of the rest.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 102,
+          "qty": 3
+        }
+      ],
+      "credits": 225
+    },
+    {
+      "id": 11,
+      "kind": "recurring",
+      "client": "Nori",
+      "title": "El insecto brillante",
+      "titleEn": "The shiny insect",
+      "description": "Dicen que en Hafnir y Darmstad puede encontrarse una cigarra que brilla como el diamante, me encantaría ver una.",
+      "descriptionEn": "They say that in Hafnir and Darmstad you can find a cicada that shines like a diamond. I would love to see one.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 94,
+          "qty": 1
+        }
+      ],
+      "credits": 500
+    },
+    {
+      "id": 12,
+      "kind": "recurring",
+      "client": "Nori",
+      "title": "Polillas traviesas",
+      "titleEn": "Mischievous moths",
+      "description": "Una polilla de algodón traviesa me está robando los calcetines, si alguien puede capturarla le daré una buena lección.",
+      "descriptionEn": "A mischievous cotton moth keeps stealing my socks. If someone can catch it, I will teach it a good lesson.",
+      "daysLimit": 1,
+      "reqs": [
+        {
+          "itemId": 91,
+          "qty": 1
+        }
+      ],
+      "credits": 120
+    },
+    {
+      "id": 13,
+      "kind": "recurring",
+      "client": "Gorg",
+      "title": "Necesito cobre",
+      "titleEn": "I need copper",
+      "description": "Me he quedado sin cobre. Necesito que alguien me traiga más para poder seguir trabajando.",
+      "descriptionEn": "I have run out of copper. I need someone to bring me more so I can keep working.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 18,
+          "qty": 10
+        }
+      ],
+      "credits": 600
+    },
+    {
+      "id": 14,
+      "kind": "recurring",
+      "client": "Gorg",
+      "title": "Falta carbón",
+      "titleEn": "Running out of coal",
+      "description": "La reserva de carbón está casi vacía. Necesito que alguien me traiga más para evitar que pare la forja.",
+      "descriptionEn": "The coal supply is almost empty. I need someone to bring me more so the forge does not have to stop.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 12,
+          "qty": 5
+        }
+      ],
+      "credits": 150
+    },
+    {
+      "id": 15,
+      "kind": "recurring",
+      "client": "Gorg",
+      "title": "No me queda madera",
+      "titleEn": "I’m out of wood",
+      "description": "Zoe ha gastado toda la madera Galeana que tenía para sus inventos. Necesito más para poder seguir trabajando.",
+      "descriptionEn": "Zoe has used up all the Galean wood she had for her inventions. I need more so I can keep working.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 117,
+          "qty": 15
+        }
+      ],
+      "credits": 250
+    },
+    {
+      "id": 16,
+      "kind": "recurring",
+      "client": "Iriel",
+      "title": "Ingredientes para estofado de setas",
+      "titleEn": "Ingredients for mushroom stew",
+      "description": "Esta semana quería hacer estofado de setas, pero me he dado cuenta de que se me han acabado.",
+      "descriptionEn": "I wanted to make mushroom stew this week, but I just realized I have run out of mushrooms.",
+      "daysLimit": 2,
+      "reqs": [
+        {
+          "itemId": 31,
+          "qty": 3
+        }
+      ],
+      "credits": 130
+    },
+    {
+      "id": 17,
+      "kind": "recurring",
+      "client": "Iriel",
+      "title": "Agua de coco",
+      "titleEn": "Coconut water",
+      "description": "Dicen que en Vanadian hay cocos rellenos de un agua muy dulce, me encantaría ver si puedo utilizar ese agua para algún cóctel.",
+      "descriptionEn": "They say there are coconuts in Vanadian filled with very sweet water. I would love to see if I can use it in a cocktail.",
+      "daysLimit": 6,
+      "reqs": [
+        {
+          "itemId": 123,
+          "qty": 1
+        }
+      ],
+      "credits": 300
+    },
+    {
+      "id": 18,
+      "kind": "recurring",
+      "client": "Iriel",
+      "title": "La mejor tarta",
+      "titleEn": "The best cake",
+      "description": "Me he propuesto hacer la mejor tarta que Terbin haya probado nunca, y el último ingrediente que me falta es un Huevo de Squicken de la calidad más alta.",
+      "descriptionEn": "I have decided to make the best cake Terbin has ever tasted, and the last ingredient I need is a top quality Squicken Egg.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 514,
+          "qty": 1
+        }
+      ],
+      "credits": 225
+    },
+    {
+      "id": 19,
+      "kind": "recurring",
+      "client": "Uma",
+      "title": "Sillas nuevas",
+      "titleEn": "New chairs",
+      "description": "Las sillas de casa están un poco viejas y va siendo hora de cambiarlas, si alguien tiene 4 sillas, las compraré por un buen dinero.",
+      "descriptionEn": "The chairs at home are getting a little old and it is time to replace them. If anyone has 4 chairs, I will pay good money for them.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 339,
+          "qty": 4
+        }
+      ],
+      "credits": 60
+    },
+    {
+      "id": 20,
+      "kind": "recurring",
+      "client": "Uma",
+      "title": "Un peluche para Kiran",
+      "titleEn": "A plushie for Kiran",
+      "description": "El set de muebles de Galea incluye un peluche enorme, me encantaría regalárselo a Kiran por su cumpleaños.",
+      "descriptionEn": "The Galea furniture set includes a huge plushie. I would love to give it to Kiran for his birthday.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 353,
+          "qty": 1
+        }
+      ],
+      "credits": 300
+    },
+    {
+      "id": 21,
+      "kind": "recurring",
+      "client": "Uma",
+      "title": "Gnomos para el jardín",
+      "titleEn": "Gnomes for the garden",
+      "description": "Nuestro jardín está un poco vacío, creo que un par de gnomos de jardín quedarían bien para decorar.",
+      "descriptionEn": "Our garden is looking a little empty. I think a couple of garden gnomes would look good as decoration.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 228,
+          "qty": 2
+        }
+      ],
+      "credits": 250
+    },
+    {
+      "id": 22,
+      "kind": "recurring",
+      "client": "Madhur",
+      "title": "Quiero hacer una macedonia",
+      "titleEn": "I want to make a fruit salad",
+      "description": "Aunque solo crece en la estación templada, la fruta temporal es muy dulce y con ella puedo hacer una macedonia muy rica que encanta a toda la familia.",
+      "descriptionEn": "Even though Temporary Fruit only grows during the temperate season, it is very sweet and I can use it to make a delicious fruit salad that the whole family loves.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 16,
+          "qty": 5
+        }
+      ],
+      "credits": 338
+    },
+    {
+      "id": 23,
+      "kind": "recurring",
+      "client": "Madhur",
+      "title": "Galletas para mis hijas",
+      "titleEn": "Cookies for my daughters",
+      "description": "Cuando hace calor pueden cultivarse galletas, a las niñas les fascina que vengan de una verdura, y siempre me están pidiendo más.",
+      "descriptionEn": "Cookies can be grown when the weather is hot. The girls love that they come from a vegetable and they are always asking me for more.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 178,
+          "qty": 5
+        }
+      ],
+      "credits": 675
+    },
+    {
+      "id": 24,
+      "kind": "recurring",
+      "client": "Madhur",
+      "title": "Cuadrachofas al vapor",
+      "titleEn": "Steamed Squerichokes",
+      "description": "Para la estación fría, estoy aprendiendo nuevas recetas de cocina, y he visto una que utiliza cuadrachofas, sería genial tener unas pocas.",
+      "descriptionEn": "For the cold season, I am learning new recipes and I found one that uses Squerichokes. It would be great to have a few.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 174,
+          "qty": 5
+        }
+      ],
+      "credits": 1000
+    },
+    {
+      "id": 25,
+      "kind": "recurring",
+      "client": "Kiran",
+      "title": "¡Quiero pastel!",
+      "titleEn": "I want cake!",
+      "description": "Iriel hace un pastel muy rico y mamá no quiere comprar más, pero yo quiero comerme un trozo de pastel.",
+      "descriptionEn": "Iriel makes a delicious cake and Mom does not want to buy any more, but I want to eat a piece of cake.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 307,
+          "qty": 1
+        }
+      ],
+      "credits": 200
+    },
+    {
+      "id": 26,
+      "kind": "recurring",
+      "client": "Kiran",
+      "title": "¿A qué sabe el té?",
+      "titleEn": "What does tea taste like?",
+      "description": "Nunca he probado el té, no sé si me gusta, pero quiero probarlo.",
+      "descriptionEn": "I have never tried tea. I do not know if I like it, but I want to try it.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 316,
+          "qty": 1
+        }
+      ],
+      "credits": 100
+    },
+    {
+      "id": 27,
+      "kind": "recurring",
+      "client": "Kiran",
+      "title": "¡¡GALLETAS HORNEADAS!!",
+      "titleEn": "BAKED COOKIES!!",
+      "description": "Las galletas están muy ricas, y si las horneas están todavía más ricas. Quiero comer galletas horneadas.",
+      "descriptionEn": "Cookies are delicious, and they are even better when you bake them. I want to eat baked cookies.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 303,
+          "qty": 3
+        }
+      ],
+      "credits": 200
+    },
+    {
+      "id": 28,
+      "kind": "recurring",
+      "client": "Te'Kragh",
+      "title": "Arreglar la junta de la trócola",
+      "titleEn": "Fix the pulley joint",
+      "description": "Un cliente me ha llegado con una nave que tiene mal la junta de la trócola, pero es un modelo rarísimo que usa oro en varias partes.",
+      "descriptionEn": "A customer brought me a ship with a faulty pulley joint, but it is a very rare model that uses gold in several parts.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 42,
+          "qty": 3
+        }
+      ],
+      "credits": 500
+    },
+    {
+      "id": 29,
+      "kind": "recurring",
+      "client": "Te'Kragh",
+      "title": "Alineamiento del inversor del cigüeñal",
+      "titleEn": "Crankshaft inverter alignment",
+      "description": "Nunca había visto un inversor del cigüeñal tan desalineado, necesitaré bastante celestio para el recambio, y le costará bien caro.",
+      "descriptionEn": "I have never seen a crankshaft inverter this badly misaligned. I will need plenty of Celestium for the replacement, and it is going to cost them a lot.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 55,
+          "qty": 5
+        }
+      ],
+      "credits": 150
+    },
+    {
+      "id": 30,
+      "kind": "recurring",
+      "client": "Te'Kragh",
+      "title": "Corregir el circuito del colector de vacío",
+      "titleEn": "Fix the vacuum manifold circuit",
+      "description": "El colector de vacío de la nave que estoy arreglando está para tirar, pero yo creo que con algo de chatarra puedo hacerle un apaño y cobrárselo como nuevo.",
+      "descriptionEn": "The vacuum manifold on the ship I am repairing is ready for the scrap heap, but I think I can patch it up with some scrap and charge for it as if it were new.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 430,
+          "qty": 5
+        }
+      ],
+      "credits": 200
+    },
+    {
+      "id": 31,
+      "kind": "recurring",
+      "client": "Eleonor",
+      "title": "Un anillo de esmeralda",
+      "titleEn": "An emerald ring",
+      "description": "Quiero encargar un anillo hecho con esmeralda. Que alguien me traiga una.",
+      "descriptionEn": "I want to order a ring made with emerald. Someone bring me one.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 38,
+          "qty": 1
+        }
+      ],
+      "credits": 250
+    },
+    {
+      "id": 32,
+      "kind": "recurring",
+      "client": "Eleonor",
+      "title": "Luminita para las buenas energías",
+      "titleEn": "Luminite for good vibes",
+      "description": "La luminita genera buenas energías, quiero ponerme una en la mesita de noche, ya sabéis qué hacer.",
+      "descriptionEn": "Luminite gives off good energy. I want one on my bedside table. You know what to do.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 47,
+          "qty": 1
+        }
+      ],
+      "credits": 150
+    },
+    {
+      "id": 33,
+      "kind": "recurring",
+      "client": "Eleonor",
+      "title": "NECESITO Bismuto",
+      "titleEn": "I NEED Bismuth",
+      "description": "He visto en una revista un collar de bismuto, y no puedo ser la única que no tiene uno. Traedme bismuto con urgencia.",
+      "descriptionEn": "I saw a bismuth necklace in a magazine, and I cannot be the only one without one. Bring me bismuth urgently.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 50,
+          "qty": 1
+        }
+      ],
+      "credits": 500
+    },
+    {
+      "id": 34,
+      "kind": "recurring",
+      "client": "William",
+      "title": "Rosas para un ungüento",
+      "titleEn": "Roses for an ointment",
+      "description": "Tengo mucho trabajo en la clínica y me he quedado sin rosas de Terbin, que se utilizan en muchos remedios, agradecería que alguien recogiese unas cuantas.",
+      "descriptionEn": "I have a lot of work at the clinic and I have run out of roses from Terbin, which are used in many remedies. I would appreciate it if someone could gather a few.",
+      "daysLimit": 2,
+      "reqs": [
+        {
+          "itemId": 32,
+          "qty": 5
+        }
+      ],
+      "credits": 300
+    },
+    {
+      "id": 35,
+      "kind": "recurring",
+      "client": "William",
+      "title": "Pelusa medicinal",
+      "titleEn": "Medicinal fluff",
+      "description": "El pelaje de la murlusa puede utilizarse para muchos remedios, sería genial tener un poco en la clínica.",
+      "descriptionEn": "Murluse’s Fur can be used in many remedies. It would be great to have some at the clinic.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 39,
+          "qty": 3
+        }
+      ],
+      "credits": 300
+    },
+    {
+      "id": 36,
+      "kind": "recurring",
+      "client": "William",
+      "title": "Antiséptico natural",
+      "titleEn": "Natural antiseptic",
+      "description": "En Goddol crece una planta llamada tulipán fantasma, que según he podido leer, sirve para crear un antiséptico muy bueno.",
+      "descriptionEn": "A plant called the Phantom Tulip grows in Goddol and, from what I have read, it can be used to make a very good antiseptic.",
+      "daysLimit": 4,
+      "reqs": [
+        {
+          "itemId": 328,
+          "qty": 2
+        }
+      ],
+      "credits": 200
+    },
+    {
+      "id": 37,
+      "kind": "recurring",
+      "client": "Droide Médico",
+      "title": "Decoración terapéutica",
+      "titleEn": "Therapeutic decoration",
+      "description": "El ayudante William parece estresado, decorar la clínica con algunas flores de planetas del sistema le ayudará a relajar su mente y mejorar su trabajo.",
+      "descriptionEn": "Assistant William seems stressed. Decorating the clinic with some flowers from planets around the system will help relax his mind and improve his work.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 116,
+          "qty": 1
+        },
+        {
+          "itemId": 327,
+          "qty": 1
+        }
+      ],
+      "credits": 500
+    },
+    {
+      "id": 38,
+      "kind": "recurring",
+      "client": "Droide Médico",
+      "title": "Sonidos irritantes",
+      "titleEn": "Annoying sounds",
+      "description": "El ayudante William parece somnoliento, si introduzco insectos ruidosos en su habitáculo mejorará su capacidad de atención.",
+      "descriptionEn": "Assistant William seems sleepy. If I put some noisy insects in his quarters, it will improve his ability to pay attention.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 111,
+          "qty": 1
+        },
+        {
+          "itemId": 103,
+          "qty": 1
+        },
+        {
+          "itemId": 97,
+          "qty": 1
+        }
+      ],
+      "credits": 1500
+    },
+    {
+      "id": 39,
+      "kind": "recurring",
+      "client": "Droide Médico",
+      "title": "Materiales de valor incalculable",
+      "titleEn": "Priceless materials",
+      "description": "Estoy realizando un proyecto secreto y requiero de una serie de recursos de valor incalculable y que no pueden conseguirse en Terbin. No hagáis preguntas.",
+      "descriptionEn": "I am working on a secret project and require a number of priceless resources that cannot be obtained in Terbin. Do not ask questions.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 204,
+          "qty": 1
+        },
+        {
+          "itemId": 203,
+          "qty": 1
+        },
+        {
+          "itemId": 201,
+          "qty": 1
+        }
+      ],
+      "credits": 600
+    },
+    {
+      "id": 40,
+      "kind": "recurring",
+      "client": "Oola",
+      "title": "Limpieza de Terbin",
+      "titleEn": "Cleaning Terbin",
+      "description": "Las hierbas están creciendo más de lo que deberían, si pudiese alguien despejar un poco los caminos, sería genial.",
+      "descriptionEn": "The grass is growing more than it should. If someone could clear the paths a little, that would be great.",
+      "daysLimit": 1,
+      "reqs": [
+        {
+          "itemId": 8,
+          "qty": 20
+        }
+      ],
+      "credits": 100
+    },
+    {
+      "id": 41,
+      "kind": "recurring",
+      "client": "Oola",
+      "title": "Despejar las laderas",
+      "titleEn": "Clearing the hillsides",
+      "description": "El pueblo está ubicado en una depresión del terreno, lo que significa que a veces hay desprendimientos de rocas en las laderas y deberían retirarse.",
+      "descriptionEn": "The town is located in a depression in the terrain, which means rocks sometimes fall from the slopes and should be cleared away.",
+      "daysLimit": 1,
+      "reqs": [
+        {
+          "itemId": 124,
+          "qty": 20
+        }
+      ],
+      "credits": 100
+    },
+    {
+      "id": 42,
+      "kind": "recurring",
+      "client": "Oola",
+      "title": "Plaga de cactus",
+      "titleEn": "Cactus infestation",
+      "description": "Los cactus se están multiplicando y tendríamos que frenarlos, con arrancar unos cuantos ya es suficiente para frenarlos un poco.",
+      "descriptionEn": "The cacti are multiplying and we need to stop them. Pulling out a few should be enough to slow them down a little.",
+      "daysLimit": 1,
+      "reqs": [
+        {
+          "itemId": 207,
+          "qty": 5
+        }
+      ],
+      "credits": 112
+    },
+    {
+      "id": 43,
+      "kind": "recurring",
+      "client": "Alisha",
+      "title": "Estudio de Hafnir",
+      "titleEn": "Study of Hafnir",
+      "description": "Estoy haciendo un estudio de la civilización que habitaba Hafnir, quizás es un poco delicado, pero... ¿Podría alguien traerme un cráneo? Debería haber muchos en la lava.",
+      "descriptionEn": "I am studying the civilization that once lived on Hafnir. This may be a little delicate, but... Could someone bring me a skull? There should be plenty in the lava.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 142,
+          "qty": 1
+        }
+      ],
+      "credits": 38
+    },
+    {
+      "id": 44,
+      "kind": "recurring",
+      "client": "Alisha",
+      "title": "Me comería una pizza",
+      "titleEn": "I could go for a pizza",
+      "description": "Hace un montón que no como pizza, y es mi comida favorita.",
+      "descriptionEn": "I have not had pizza in ages, and it is my favorite food.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 312,
+          "qty": 1
+        }
+      ],
+      "credits": 300
+    },
+    {
+      "id": 45,
+      "kind": "recurring",
+      "client": "Alisha",
+      "title": "Huesos misteriosos",
+      "titleEn": "Mysterious bones",
+      "description": "En la lava de Hafnir hay montones de huesos desconocidos, me gustaría estudiar alguno.",
+      "descriptionEn": "There are piles of unknown bones in the lava of Hafnir. I would like to study some.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 141,
+          "qty": 1
+        }
+      ],
+      "credits": 250
+    },
+    {
+      "id": 46,
+      "kind": "recurring",
+      "client": "Te'Righ",
+      "title": "El pez más punky",
+      "titleEn": "The most punk fish",
+      "description": "Tío. El pulpunky mola un montón, viven en Vanadian y hace falta una caña muy buena para pescarlos, pero me encantaría tener uno.",
+      "descriptionEn": "Dude. The Octopunk is so cool. They live in Vanadian and you need a really good fishing rod to catch them, but I would love to have one.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 70,
+          "qty": 1
+        }
+      ],
+      "credits": 300
+    },
+    {
+      "id": 47,
+      "kind": "recurring",
+      "client": "Te'Righ",
+      "title": "Me flipan las arañas",
+      "titleEn": "I love spiders",
+      "description": "Goddol es mazo-colorido y por ahí vive una araña que me turbo-flipa. ¿Puede alguien traerme una?",
+      "descriptionEn": "Goddol is insanely colorful and there is a spider living there that I am completely obsessed with. Can someone bring me one?",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 100,
+          "qty": 1
+        }
+      ],
+      "credits": 300
+    },
+    {
+      "id": 48,
+      "kind": "recurring",
+      "client": "Te'Righ",
+      "title": "Me bebería un zumo de cactus",
+      "titleEn": "I could drink a cactus juice",
+      "description": "Con el calor que está haciendo, ¿sabes lo que apetece? Un zumo de cactus bien fresquito.",
+      "descriptionEn": "With all this heat, do you know what sounds good? A nice cold cactus juice.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 318,
+          "qty": 1
+        }
+      ],
+      "credits": 50
+    },
+    {
+      "id": 49,
+      "kind": "recurring",
+      "client": "Elliot",
+      "title": "Recurdo de la infancia",
+      "titleEn": "A childhood memory",
+      "description": "Recuerdo que de niño tenía unos juegos de un bicho azul que se movía rápido, ¿quedará algún recuerdo de aquella criatura? Puede que en Darmstad haya algo.",
+      "descriptionEn": "I remember having games as a kid about a blue creature that moved really fast. Could there still be some keepsake of that creature? There might be something in Darmstad.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 153,
+          "qty": 1
+        }
+      ],
+      "credits": 500
+    },
+    {
+      "id": 50,
+      "kind": "recurring",
+      "client": "Elliot",
+      "title": "Cocina casera familiar",
+      "titleEn": "Family home cooking",
+      "description": "Dicen que el estofado es una comida familiar, pero nunca lo he probado. Me encantaría hacerlo.",
+      "descriptionEn": "They say stew is a family meal, but I have never tried it. I would love to make some.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 302,
+          "qty": 1
+        }
+      ],
+      "credits": 1200
+    },
+    {
+      "id": 51,
+      "kind": "recurring",
+      "client": "Elliot",
+      "title": "Artefacto misterioso",
+      "titleEn": "Mysterious artifact",
+      "description": "Un vendedor ambulante ha venido a Terbin con artefactos, y uno de ellos era un orbe que dijo haber encontrado en Darmstad.",
+      "descriptionEn": "A traveling merchant came to Terbin with some artifacts, and one of them was an orb that he said he had found in Darmstad.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 160,
+          "qty": 1
+        }
+      ],
+      "credits": 300
+    },
+    {
+      "id": 52,
+      "kind": "recurring",
+      "client": "Layla",
+      "title": "Mineral morado",
+      "titleEn": "Purple mineral",
+      "description": "¿Has visto lo guay que es la Kassimerita? Me encantaría tener una lámpara de ese color.",
+      "descriptionEn": "Have you seen how cool Kassimerite is? I would love to have a lamp that color.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 48,
+          "qty": 5
+        }
+      ],
+      "credits": 250
+    },
+    {
+      "id": 53,
+      "kind": "recurring",
+      "client": "Layla",
+      "title": "Rocas moradas",
+      "titleEn": "Purple rocks",
+      "description": "La singularita tiene unos colores muy guapos, creo que abunda en las minas de Hafnir.",
+      "descriptionEn": "Singularite has such cool colors. I think there is plenty of it in the mines of Hafnir.",
+      "daysLimit": 6,
+      "reqs": [
+        {
+          "itemId": 52,
+          "qty": 1
+        }
+      ],
+      "credits": 200
+    },
+    {
+      "id": 54,
+      "kind": "recurring",
+      "client": "Layla",
+      "title": "Tengo antojo de sushi",
+      "titleEn": "I’m craving sushi",
+      "description": "Hace mucho que no como sushi y es una de mis comidas preferidas.",
+      "descriptionEn": "I have not had sushi in a long time and it is one of my favorite foods.",
+      "daysLimit": 3,
+      "reqs": [
+        {
+          "itemId": 315,
+          "qty": 1
+        }
+      ],
+      "credits": 900
+    },
+    {
+      "id": 55,
+      "kind": "recurring",
+      "client": "Siona",
+      "title": "Una Bohrcheta, por favor",
+      "titleEn": "A Bohr skewer, please",
+      "description": "Me encantaría comerme una Bohrcheta recién hecha, están tan ricas.",
+      "descriptionEn": "I would love to eat a freshly made Bohr skewer. They are so delicious.",
+      "daysLimit": 4,
+      "reqs": [
+        {
+          "itemId": 300,
+          "qty": 1
+        }
+      ],
+      "credits": 200
+    },
+    {
+      "id": 56,
+      "kind": "recurring",
+      "client": "Siona",
+      "title": "Comparar recetas",
+      "titleEn": "Comparing recipes",
+      "description": "Estoy aprendiendo a hacer pastel de carne, pero en cada casa se hace distinto, ¿podría alguien hacer uno y comparamos?",
+      "descriptionEn": "I am learning to make meat pie, but every household makes it differently. Could someone make one so we can compare?",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 308,
+          "qty": 1
+        }
+      ],
+      "credits": 800
+    },
+    {
+      "id": 57,
+      "kind": "recurring",
+      "client": "Siona",
+      "title": "Icosandía fresquita",
+      "titleEn": "A nice fresh Icomelon",
+      "description": "La icosandía fresquita es lo mejor para el verano, solo hay un problema: no tengo icosandía.",
+      "descriptionEn": "A nice cold Icomelon is the best thing for summer. There is just one problem: I do not have any Icomelon.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 317,
+          "qty": 1
+        }
+      ],
+      "credits": 300
+    },
+    {
+      "id": 58,
+      "kind": "recurring",
+      "client": "Zoe",
+      "title": "Me falta cronio para un proyecto",
+      "titleEn": "I need some Cronium for a project",
+      "description": "Estoy enfrascada en un proyecto ULTRA-SECRETO y necesito cronio. ¡Va a ser flipante!",
+      "descriptionEn": "I am working on an ULTRA SECRET project and I need Cronium. It is going to be awesome!",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 41,
+          "qty": 3
+        }
+      ],
+      "credits": 350
+    },
+    {
+      "id": 59,
+      "kind": "recurring",
+      "client": "Zoe",
+      "title": "El mineral más raro",
+      "titleEn": "The rarest mineral",
+      "description": "Cuesta mucho conseguir Mitrilo, y el poco que tenemos en Terbin se vende muy caro. Si alguien me pudiese traer un poco sería genial.",
+      "descriptionEn": "Mytril is very hard to get, and the little we have in Terbin is extremely expensive. If someone could bring me some, that would be great.",
+      "daysLimit": 7,
+      "reqs": [
+        {
+          "itemId": 43,
+          "qty": 3
+        }
+      ],
+      "credits": 600
+    },
+    {
+      "id": 60,
+      "kind": "recurring",
+      "client": "Zoe",
+      "title": "Comparación de escudos",
+      "titleEn": "Shield comparison",
+      "description": "He hecho varios escudos, pero creo que en Galea hay tirados algunos viejos. Necesito verlos para aprender cómo los construían hace años.",
+      "descriptionEn": "I have made several shields, but I think there are some old ones lying around in Galea. I need to see them to learn how they were built years ago.",
+      "daysLimit": 5,
+      "reqs": [
+        {
+          "itemId": 151,
+          "qty": 1
+        }
+      ],
+      "credits": 250
+    }
+  ],
+  "toolUpgrades": [
+    {
+      "key": "hatchet",
+      "name": "Hacha",
+      "nameEn": "Axe",
+      "tiers": [
+        {
+          "tier": 1,
+          "itemId": 240,
+          "price": 500,
+          "materials": [
+            {
+              "id": 581,
+              "qty": 1
+            },
+            {
+              "id": 117,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora un poco la efectividad del hacha",
+          "descriptionEn": "Slightly improves axe effectiveness"
+        },
+        {
+          "tier": 2,
+          "itemId": 241,
+          "price": 2000,
+          "materials": [
+            {
+              "id": 579,
+              "qty": 3
+            },
+            {
+              "id": 125,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora bastante la efectividad del hacha",
+          "descriptionEn": "Improves axe effectiveness a lot"
+        },
+        {
+          "tier": 3,
+          "itemId": 242,
+          "price": 5000,
+          "materials": [
+            {
+              "id": 583,
+              "qty": 5
+            },
+            {
+              "id": 332,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora mucho la efectividad del hacha",
+          "descriptionEn": "Improves axe effectiveness a lot"
+        },
+        {
+          "tier": 4,
+          "itemId": 243,
+          "price": 50000,
+          "materials": [
+            {
+              "id": 580,
+              "qty": 3
+            },
+            {
+              "id": 585,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora al máximo la efectividad del hacha",
+          "descriptionEn": "Improves axe effectiveness to the maximum"
+        }
+      ]
+    },
+    {
+      "key": "hoe",
+      "name": "Azada",
+      "nameEn": "Hoe",
+      "tiers": [
+        {
+          "tier": 1,
+          "itemId": 248,
+          "price": 500,
+          "materials": [
+            {
+              "id": 581,
+              "qty": 1
+            },
+            {
+              "id": 117,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora un poco la efectividad de la azada",
+          "descriptionEn": "Slightly improves the effectiveness of the hoe"
+        },
+        {
+          "tier": 2,
+          "itemId": 249,
+          "price": 2000,
+          "materials": [
+            {
+              "id": 579,
+              "qty": 3
+            },
+            {
+              "id": 125,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora bastante la efectividad de la azada",
+          "descriptionEn": "Improves the effectiveness of the hoe a lot"
+        },
+        {
+          "tier": 3,
+          "itemId": 250,
+          "price": 5000,
+          "materials": [
+            {
+              "id": 583,
+              "qty": 5
+            },
+            {
+              "id": 332,
+              "qty": 10
+            },
+            {
+              "id": 7,
+              "qty": 8
+            }
+          ],
+          "description": "Mejora mucho la efectividad de la azada",
+          "descriptionEn": "Greatly improves the effectiveness of the hoe"
+        },
+        {
+          "tier": 4,
+          "itemId": 251,
+          "price": 50000,
+          "materials": [
+            {
+              "id": 580,
+              "qty": 3
+            },
+            {
+              "id": 585,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora al máximo la efectividad de la azada",
+          "descriptionEn": "Improves the effectiveness of the hoe to the maximum"
+        }
+      ]
+    },
+    {
+      "key": "pickaxe",
+      "name": "Pico",
+      "nameEn": "Pickaxe",
+      "tiers": [
+        {
+          "tier": 1,
+          "itemId": 244,
+          "price": 500,
+          "materials": [
+            {
+              "id": 581,
+              "qty": 1
+            },
+            {
+              "id": 117,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora un poco la efectividad del pico",
+          "descriptionEn": "Slightly improves the effectiveness of the pickaxe"
+        },
+        {
+          "tier": 2,
+          "itemId": 245,
+          "price": 2000,
+          "materials": [
+            {
+              "id": 579,
+              "qty": 3
+            },
+            {
+              "id": 125,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora bastante la efectividad del pico",
+          "descriptionEn": "Improves the effectiveness of the pickaxe a lot"
+        },
+        {
+          "tier": 3,
+          "itemId": 246,
+          "price": 5000,
+          "materials": [
+            {
+              "id": 583,
+              "qty": 5
+            },
+            {
+              "id": 332,
+              "qty": 10
+            },
+            {
+              "id": 7,
+              "qty": 8
+            }
+          ],
+          "description": "Mejora mucho la efectividad del pico",
+          "descriptionEn": "Greatly improved pick effectiveness"
+        },
+        {
+          "tier": 4,
+          "itemId": 247,
+          "price": 50000,
+          "materials": [
+            {
+              "id": 580,
+              "qty": 3
+            },
+            {
+              "id": 585,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora al máximo efectividad del pico",
+          "descriptionEn": "Maximum improvement of pick effectiveness"
+        }
+      ]
+    },
+    {
+      "key": "sickle",
+      "name": "Hoz",
+      "nameEn": "Sickle",
+      "tiers": [
+        {
+          "tier": 1,
+          "itemId": 252,
+          "price": 500,
+          "materials": [
+            {
+              "id": 581,
+              "qty": 1
+            },
+            {
+              "id": 117,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora un poco la efectividad de la hoz",
+          "descriptionEn": "Slightly improves the effectiveness of the sickle"
+        },
+        {
+          "tier": 2,
+          "itemId": 253,
+          "price": 2000,
+          "materials": [
+            {
+              "id": 579,
+              "qty": 3
+            },
+            {
+              "id": 125,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora bastante la efectividad de la hoz",
+          "descriptionEn": "Sickle effectiveness greatly improved"
+        },
+        {
+          "tier": 3,
+          "itemId": 254,
+          "price": 5000,
+          "materials": [
+            {
+              "id": 583,
+              "qty": 5
+            },
+            {
+              "id": 332,
+              "qty": 10
+            },
+            {
+              "id": 7,
+              "qty": 8
+            }
+          ],
+          "description": "Mejora mucho la efectividad de la hoz",
+          "descriptionEn": "Much improved sickle effectiveness"
+        },
+        {
+          "tier": 4,
+          "itemId": 255,
+          "price": 50000,
+          "materials": [
+            {
+              "id": 580,
+              "qty": 3
+            },
+            {
+              "id": 585,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora al máximo la efectividad de la hoz",
+          "descriptionEn": "Improves the effectiveness of the sickle to the maximum"
+        }
+      ]
+    },
+    {
+      "key": "wateringCan",
+      "name": "Regadera",
+      "nameEn": "Watering Can",
+      "tiers": [
+        {
+          "tier": 1,
+          "itemId": 256,
+          "price": 500,
+          "materials": [
+            {
+              "id": 581,
+              "qty": 1
+            },
+            {
+              "id": 117,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora un poco la efectividad de la regadera",
+          "descriptionEn": "Slightly improves the effectiveness of the watering can"
+        },
+        {
+          "tier": 2,
+          "itemId": 257,
+          "price": 2000,
+          "materials": [
+            {
+              "id": 579,
+              "qty": 3
+            },
+            {
+              "id": 125,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora bastante la efectividad de la regadera",
+          "descriptionEn": "Improves the effectiveness of the watering can a lot"
+        },
+        {
+          "tier": 3,
+          "itemId": 258,
+          "price": 5000,
+          "materials": [
+            {
+              "id": 583,
+              "qty": 5
+            },
+            {
+              "id": 332,
+              "qty": 10
+            },
+            {
+              "id": 7,
+              "qty": 8
+            }
+          ],
+          "description": "Mejora mucho la efectividad de la regadera",
+          "descriptionEn": "Greatly improves the effectiveness of the watering can"
+        },
+        {
+          "tier": 4,
+          "itemId": 259,
+          "price": 50000,
+          "materials": [
+            {
+              "id": 580,
+              "qty": 3
+            },
+            {
+              "id": 585,
+              "qty": 10
+            }
+          ],
+          "description": "Mejora al máximo la efectividad de la regadera",
+          "descriptionEn": "Improves the effectiveness of the watering can to the maximum"
+        }
+      ]
+    }
+  ],
+  "houseUpgrades": [
+    {
+      "tier": 1,
+      "name": "Nivel 1 — Casa reparada",
+      "nameEn": "Level 1 — Repaired house",
+      "price": 5000,
+      "materials": [
+        {
+          "id": 7,
+          "qty": 50
+        },
+        {
+          "id": 117,
+          "qty": 50
+        },
+        {
+          "id": 10,
+          "qty": 150
+        }
+      ],
+      "description": "",
+      "descriptionEn": ""
+    },
+    {
+      "tier": 2,
+      "name": "Nivel 2 — Habitación este",
+      "nameEn": "Level 2 — East room",
+      "price": 20000,
+      "materials": [
+        {
+          "id": 125,
+          "qty": 200
+        },
+        {
+          "id": 117,
+          "qty": 200
+        },
+        {
+          "id": 10,
+          "qty": 300
+        }
+      ],
+      "description": "",
+      "descriptionEn": ""
+    },
+    {
+      "tier": 3,
+      "name": "Nivel 3 — Habitación oeste",
+      "nameEn": "Level 3 — West room",
+      "price": 50000,
+      "materials": [
+        {
+          "id": 332,
+          "qty": 300
+        },
+        {
+          "id": 117,
+          "qty": 300
+        },
+        {
+          "id": 10,
+          "qty": 500
+        }
+      ],
+      "description": "",
+      "descriptionEn": ""
+    }
+  ],
+  "planets": [
+    {
+      "slug": "granja",
+      "name": "Granja",
+      "nameEn": "Farm",
+      "icon": "game/planets/granja.png",
+      "description": "En ese planetoide destartalado se encuentra la granja donde vives actualmente, ha visto mejores días, aunque tiene mucho potencial.",
+      "descriptionEn": "On that run-down planetoid sits the farm where you currently live. It’s seen better days but has a lot of potential.",
+      "fishIds": [
+        77
+      ],
+      "bugIds": []
+    },
+    {
+      "slug": "terbin",
+      "name": "Terbin",
+      "nameEn": "Terbin",
+      "icon": "game/planets/terbin.png",
+      "description": "Un asentamiento se estableció en Terbin hace muchos años, en su momento estaba lleno de vida, aunque ahora no es más que la sombra de lo que un día fue.",
+      "descriptionEn": "A settlement was established in Terbin many years ago. It was once full of life, but is now only a shadow of its former self.",
+      "fishIds": [],
+      "bugIds": [
+        91,
+        93,
+        98,
+        108,
+        112
+      ]
+    },
+    {
+      "slug": "bohr",
+      "name": "Bohr",
+      "nameEn": "Bohr",
+      "icon": "game/planets/bohr.png",
+      "description": "Una luna apenas explorada, la superficie está cubierta de unos hongos que no aparecen en ningún otro lugar del universo. Los escáneres muestran un intrincado sistema de cavernas en el interior.",
+      "descriptionEn": "A barely explored moon. The surface is covered with fungi that appear nowhere else in the universe. Scans show an intricate system of caverns in the interior.",
+      "fishIds": [
+        58,
+        60,
+        61,
+        62,
+        65,
+        66,
+        69,
+        82,
+        85
+      ],
+      "bugIds": [
+        87,
+        92,
+        95,
+        96,
+        114
+      ]
+    },
+    {
+      "slug": "galea",
+      "name": "Galea",
+      "nameEn": "Galea",
+      "icon": "game/planets/galea.png",
+      "description": "Un planeta pantanoso con una vegetación muy densa. En Galea viven algunas especies superiores que se adaptan mejor a su clima que los humanos.",
+      "descriptionEn": "A swampy planet with very dense vegetation. Some superior species live on Galea and are better adapted to its climate than humans.",
+      "fishIds": [
+        56,
+        59,
+        63,
+        64,
+        68,
+        75,
+        76,
+        79
+      ],
+      "bugIds": [
+        86,
+        90,
+        97,
+        99,
+        101,
+        102,
+        104
+      ]
+    },
+    {
+      "slug": "hafnir",
+      "name": "Hafnir",
+      "nameEn": "Hafnir",
+      "icon": "game/planets/hafnir.png",
+      "description": "Un puñado de rocas flotando juntas en el espacio, es un milagro que no se hayan desperdigado todas. En Hafnir puede encontrarse minerales muy útiles, aunque es dificil acceder a ellos.",
+      "descriptionEn": "A bunch of rocks floating together in space. It’s a wonder they didn’t all scatter. Very useful minerals can be found in Hafnir, though it’s difficult to access them.",
+      "fishIds": [
+        71,
+        72,
+        74
+      ],
+      "bugIds": [
+        89,
+        94,
+        95,
+        103,
+        111
+      ]
+    },
+    {
+      "slug": "vanadian",
+      "name": "Vanadian",
+      "nameEn": "Vanadian",
+      "icon": "game/planets/vanadian.png",
+      "description": "Un planeta desértico, parece haber restos de alguna civilización antigua, aunque lo que ahora queda son kilómetros de arena y poco más.",
+      "descriptionEn": "A desert planet. There seem to be remnants of an ancient civilization, though nothing much remains—just miles of sand.",
+      "fishIds": [
+        57,
+        67,
+        70,
+        77,
+        85
+      ],
+      "bugIds": [
+        93,
+        102,
+        109,
+        110
+      ]
+    },
+    {
+      "slug": "goddol",
+      "name": "Goddol",
+      "nameEn": "Goddol",
+      "icon": "game/planets/goddol.png",
+      "description": "Colorido, tropical y único, la flora y la fauna de Goddol son incomparables.",
+      "descriptionEn": "Colorful, tropical, and unique, Goddol’s flora and fauna are incomparable.",
+      "fishIds": [
+        58,
+        59,
+        63,
+        64,
+        80,
+        81,
+        83,
+        85
+      ],
+      "bugIds": [
+        88,
+        100,
+        101,
+        105,
+        107
+      ]
+    },
+    {
+      "slug": "darmstad",
+      "name": "Darmstad",
+      "nameEn": "Darmstad",
+      "icon": "game/planets/darmstad.png",
+      "description": "Planeta con propiedades extrañas, la falta de oxígeno en algunas zonas elimina el pigmento del entorno. Se recomienda precaución.",
+      "descriptionEn": "Planet with strange properties, the lack of oxygen in some areas removes pigment from the environment. Caution is advised.",
+      "fishIds": [
+        73,
+        78,
+        84
+      ],
+      "bugIds": [
+        86,
+        94,
+        106,
+        115
+      ]
+    }
+  ]
+}

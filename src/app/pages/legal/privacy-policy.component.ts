@@ -44,8 +44,8 @@ import { I18nService } from '../../services/i18n.service';
               </li>
               <li>
                 <strong>Local storage (<code>localStorage</code>):</strong> we only store in your own browser your
-                cookie panel choice and, if accepted, your light/dark theme and language preferences. See full details
-                in our <a routerLink="/cookies">Cookie Policy</a>.
+                cookie panel choice and, if accepted, your light/dark theme, language, and Encyclopedia spoiler
+                warning acknowledgment. See full details in our <a routerLink="/cookies">Cookie Policy</a>.
               </li>
             </ul>
           </section>
@@ -119,8 +119,9 @@ import { I18nService } from '../../services/i18n.service';
               </li>
               <li>
                 <strong>Almacenamiento local (<code>localStorage</code>):</strong> únicamente guardamos en tu propio
-                navegador tu elección del panel de cookies y, si lo aceptas, tus preferencias de tema claro/oscuro e
-                idioma. Consulta el detalle completo en la <a routerLink="/cookies">Política de Cookies</a>.
+                navegador tu elección del panel de cookies y, si lo aceptas, tus preferencias de tema claro/oscuro,
+                idioma y aceptación del aviso de spoilers de la Enciclopedia. Consulta el detalle completo en la
+                <a routerLink="/cookies">Política de Cookies</a>.
               </li>
             </ul>
           </section>

@@ -33,17 +33,11 @@ import { I18nService } from '../../services/i18n.service';
           <h3>{{ i18n.d().footer.projectHeading }}</h3>
           <ul>
             <li>
-              <a href="https://github.com/SusoDiz/Farlands-editor" target="_blank" rel="noopener noreferrer">
-                {{ i18n.d().footer.sourceCode }}
-              </a>
+              <a routerLink="/wiki">{{ i18n.d().footer.wikiLink }}</a>
             </li>
             <li>
-              <a
-                href="https://docs.google.com/spreadsheets/d/15reWPHZkrPr34OjQt4jRrPiqW9fmDadvvbx33Y6ojQ8/edit?usp=sharing"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {{ i18n.d().footer.itemsTable }}
+              <a href="https://github.com/SusoDiz/Farlands-editor" target="_blank" rel="noopener noreferrer">
+                {{ i18n.d().footer.sourceCode }}
               </a>
             </li>
             <li>

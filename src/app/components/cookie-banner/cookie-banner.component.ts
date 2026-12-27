@@ -90,7 +90,7 @@ import { IconComponent } from '../icon/icon.component';
               />
             </div>
             <p class="fl-hint">
-              {{ i18n.d().cookiesBanner.prefDescBefore }}<code>color-scheme</code>{{ i18n.d().cookiesBanner.prefDescMid }}<code>farlands_lang</code>{{ i18n.d().cookiesBanner.prefDescAfter }}
+              {{ i18n.d().cookiesBanner.prefDescBefore }}<code>color-scheme</code>{{ i18n.d().cookiesBanner.prefDescMid }}<code>farlands_lang</code>{{ i18n.d().cookiesBanner.prefDescMid2 }}<code>farlands_wiki_spoilers_v1</code>{{ i18n.d().cookiesBanner.prefDescAfter }}
             </p>
           </label>
 

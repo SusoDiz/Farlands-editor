@@ -40,6 +40,7 @@ export class ConsentService {
     try {
       localStorage.removeItem('color-scheme');
       localStorage.removeItem('farlands_lang');
+      localStorage.removeItem('farlands_wiki_spoilers_v1');
     } catch {
       // ignore
     }
@@ -57,6 +58,7 @@ export class ConsentService {
       try {
         localStorage.removeItem('color-scheme');
         localStorage.removeItem('farlands_lang');
+        localStorage.removeItem('farlands_wiki_spoilers_v1');
       } catch {
         // ignore
       }

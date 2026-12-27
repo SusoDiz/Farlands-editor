@@ -27,7 +27,19 @@ export type IconName =
   | 'sun'
   | 'moon'
   | 'menu'
-  | 'external';
+  | 'external'
+  | 'book'
+  | 'fish'
+  | 'bug'
+  | 'store'
+  | 'utensils'
+  | 'hammer'
+  | 'cog'
+  | 'scroll'
+  | 'home'
+  | 'alert'
+  | 'eye'
+  | 'eye-off';
 
 /**
  * 16x16 pixel-art SVG icons (shape-rendering="crispEdges") matching Farlands'
@@ -128,6 +140,42 @@ export type IconName =
         }
         @case ('external') {
           <path d="M9 2h5v5h-2V5h-1v1h-1v1H9v1H8v1H6V7h1V6h1V5h1V4h1V2H9zM2 4h5v2H4v6h6V9h2v5H2V4z" />
+        }
+        @case ('book') {
+          <path d="M2 3h5v1h2V3h5v10H9v1H7v-1H2V3zm2 2v6h3V5H4zm5 0v6h3V5H9z" />
+        }
+        @case ('fish') {
+          <path d="M7 4h4v1h2v2h2v2h-2v2h-2v1H7v-1H5v-1H3v2H1V5h2v2h2V6h2V4zm3 2v2h2V6h-2z" />
+        }
+        @case ('bug') {
+          <path d="M6 2h4v2H6V2zM4 5h8v1h2v2h-2v2h2v2h-2v2H4v-2H2v-2h2V8H2V6h2V5zm3 2v5h2V7H7z" />
+        }
+        @case ('store') {
+          <path d="M2 2h12v3h1v2h-2v7H3V7H1V5h1V2zm2 2v1h8V4H4zm1 4v4h3V8H5zm5 0v4h1V8h-1z" />
+        }
+        @case ('utensils') {
+          <path d="M3 2h1v4h1V2h1v4h1V2h1v5H6v7H5V7H3V2zm7 0h3v6h-1v6h-2V2z" />
+        }
+        @case ('hammer') {
+          <path d="M4 2h7v1h2v3h-2v1H9v7H7V7H4V2zm2 2v1h5V4H6z" />
+        }
+        @case ('cog') {
+          <path d="M7 1h2v2h2V2h2v2h-1v2h2v2h-2v2h1v2h-2v-1H9v2H7v-2H5v1H3v-2h1v-2H2V6h2V4H3V2h2v1h2V1zm0 5v4h2V6H7z" />
+        }
+        @case ('scroll') {
+          <path d="M3 2h10v3h-1v8h1v1H3v-2h1V5H3V2zm3 3v1h4V5H6zm0 2v1h4V7H6zm0 2v1h3V9H6z" />
+        }
+        @case ('home') {
+          <path d="M7 2h2v1h2v2h2v2h1v2h-2v5H4V9H2V7h1V5h2V3h2V2zm0 7v3h2V9H7z" />
+        }
+        @case ('alert') {
+          <path d="M7 2h2v2h1v2h1v2h1v2h1v2h1v2H2v-2h1v-2h1V8h1V6h1V4h1V2zm0 4v4h2V6H7zm0 5v2h2v-2H7z" />
+        }
+        @case ('eye') {
+          <path d="M5 4h6v1h2v1h1v1h1v2h-1v1h-1v1h-2v1H5v-1H3v-1H2V9H1V7h1V6h1V5h2V4zm1 2v1H5v2h1v1h4V9h1V7h-1V6H6zm1 1h2v2H7V7z" />
+        }
+        @case ('eye-off') {
+          <path d="M2 2h2v2h2v1h5v1h2v1h1v2h-1v1h-1v1h2v2h-2v-2h-1v1H5v-1H3v-1H2V9H1V7h1V6h2V4H2V2zm4 4v1h1v1h2v1h1V7H9V6H6z" />
         }
       }
     </svg>

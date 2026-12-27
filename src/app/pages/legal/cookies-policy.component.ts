@@ -72,6 +72,13 @@ import { I18nService } from '../../services/i18n.service';
                     <td>Remembers your chosen interface language (Spanish or English).</td>
                     <td>Persistent (removed if you reject optional preferences)</td>
                   </tr>
+                  <tr>
+                    <td><code>farlands_wiki_spoilers_v1</code></td>
+                    <td>First-party (<code>localStorage</code>)</td>
+                    <td>Preferences (optional)</td>
+                    <td>Remembers that you accepted the spoiler warning before entering the Encyclopedia (<code>/wiki</code>).</td>
+                    <td>Persistent (removed if you reject optional preferences)</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
@@ -160,6 +167,13 @@ import { I18nService } from '../../services/i18n.service';
                     <td>Propia (<code>localStorage</code>)</td>
                     <td>Preferencias (opcional)</td>
                     <td>Recordar el idioma elegido para la interfaz (español o inglés).</td>
+                    <td>Persistente (se elimina si rechazas las preferencias opcionales)</td>
+                  </tr>
+                  <tr>
+                    <td><code>farlands_wiki_spoilers_v1</code></td>
+                    <td>Propia (<code>localStorage</code>)</td>
+                    <td>Preferencias (opcional)</td>
+                    <td>Recordar que has aceptado el aviso de spoilers para acceder a la Enciclopedia (<code>/wiki</code>).</td>
                     <td>Persistente (se elimina si rechazas las preferencias opcionales)</td>
                   </tr>
                 </tbody>

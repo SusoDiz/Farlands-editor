@@ -25,7 +25,7 @@ import { I18nService } from '../../services/i18n.service';
             <ul>
               <li><strong>Author website:</strong>&#32;<a href="https://susodiz.com" target="_blank" rel="noopener noreferrer">https://susodiz.com</a></li>
               <li><strong>Official repository:</strong>&#32;<a href="https://github.com/SusoDiz/Farlands-editor" target="_blank" rel="noopener noreferrer">github.com/SusoDiz/Farlands-editor</a></li>
-              <li><strong>Purpose:</strong>&#32;Community web tool to locally edit save files (<code>gamedata.dat</code>) for the video game Farlands.</li>
+              <li><strong>Purpose:</strong>&#32;Community web tool to locally edit save files (<code>gamedata.dat</code>) and browse the encyclopedia for the video game Farlands.</li>
             </ul>
           </section>
 
@@ -66,7 +66,7 @@ import { I18nService } from '../../services/i18n.service';
           <section>
             <h2>4. Third-party links</h2>
             <p>
-              This site contains links to external resources (GitHub, Google Sheets, JanduSoft, susodiz.com). The
+              This site contains links to external resources (GitHub, JanduSoft, susodiz.com). The
               owner exercises no control over those external sites and assumes no responsibility for their content or
               privacy policies.
             </p>
@@ -95,7 +95,7 @@ import { I18nService } from '../../services/i18n.service';
             <ul>
               <li><strong>Sitio web del autor:</strong>&#32;<a href="https://susodiz.com" target="_blank" rel="noopener noreferrer">https://susodiz.com</a></li>
               <li><strong>Repositorio oficial:</strong>&#32;<a href="https://github.com/SusoDiz/Farlands-editor" target="_blank" rel="noopener noreferrer">github.com/SusoDiz/Farlands-editor</a></li>
-              <li><strong>Finalidad:</strong>&#32;Herramienta web comunitaria para editar localmente partidas guardadas (<code>gamedata.dat</code>) del videojuego Farlands.</li>
+              <li><strong>Finalidad:</strong>&#32;Herramienta web comunitaria para editar localmente partidas guardadas (<code>gamedata.dat</code>) y consultar la enciclopedia del videojuego Farlands.</li>
             </ul>
           </section>
 
@@ -136,7 +136,7 @@ import { I18nService } from '../../services/i18n.service';
           <section>
             <h2>4. Enlaces a terceros</h2>
             <p>
-              Este sitio contiene enlaces a recursos externos (GitHub, Google Sheets, JanduSoft, susodiz.com). El
+              Este sitio contiene enlaces a recursos externos (GitHub, JanduSoft, susodiz.com). El
               titular no ejerce control sobre dichos sitios externos ni asume responsabilidad por sus contenidos o
               políticas de privacidad.
             </p>
